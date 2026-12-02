@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180">
+  <g id="soil"><rect x="20" y="138" width="200" height="38" rx="8" fill="#a16207" stroke="#64748b" stroke-width="2.5"/>
+    <path d="M20 142 Q120 134 220 142" fill="none" stroke="#854d0e" stroke-width="2"/></g>
+  <g id="root" fill="none" stroke="#fde68a" stroke-width="5" stroke-linecap="round">
+    <rect x="70" y="142" width="100" height="30" fill="#000" fill-opacity="0" stroke="none"/>
+    <path d="M110 140 Q90 152 72 170"/><path d="M130 140 Q150 152 170 168"/><path d="M120 142 L120 172"/>
+    <path d="M114 144 Q104 160 98 172"/><path d="M126 144 Q136 160 142 172"/></g>
+  <g id="branch">
+    <g fill="none" stroke="#64748b" stroke-width="16" stroke-linecap="round"><path d="M114 72 L72 44"/><path d="M126 72 L168 44"/></g>
+    <g fill="none" stroke="#92400e" stroke-width="11" stroke-linecap="round"><path d="M114 72 L72 44"/><path d="M126 72 L168 44"/></g></g>
+  <g id="trunk"><path d="M100 140 L108 64 L132 64 L140 140 Z" fill="#92400e" stroke="#64748b" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M116 90 L116 126 M126 100 L126 120" stroke="#78350f" stroke-width="2" stroke-linecap="round"/></g>
+  <g id="leaf" fill="#22c55e" stroke="#64748b" stroke-width="2.5">
+    <ellipse cx="60" cy="40" rx="15" ry="10" transform="rotate(-20 60 40)"/>
+    <ellipse cx="70" cy="24" rx="10" ry="15" transform="rotate(-25 70 24)"/>
+    <ellipse cx="50" cy="58" rx="14" ry="9" transform="rotate(20 50 58)"/>
+    <ellipse cx="86" cy="22" rx="9" ry="14" transform="rotate(15 86 22)"/>
+    <ellipse cx="180" cy="40" rx="15" ry="10" transform="rotate(20 180 40)"/>
+    <ellipse cx="170" cy="24" rx="10" ry="15" transform="rotate(25 170 24)"/>
+    <ellipse cx="190" cy="58" rx="14" ry="9" transform="rotate(-20 190 58)"/>
+    <ellipse cx="154" cy="22" rx="9" ry="14" transform="rotate(-15 154 22)"/>
+    <ellipse cx="110" cy="44" rx="10" ry="15" transform="rotate(-15 110 44)"/>
+    <ellipse cx="130" cy="44" rx="10" ry="15" transform="rotate(15 130 44)"/>
+    <ellipse cx="120" cy="22" rx="10" ry="15"/></g>
+</svg>

@@ -1,0 +1,7 @@
+[
+{"set":"taste","type":"taste","items":[1011001,1011041,1011081]},
+{"set":"listen_quest","type":"quest","section":"s1","items":[1011002,1011005,1011012,1011016,1011019],"time":{"perItem":25}},
+{"set":"syllables_quest","type":"quest","section":"s4","items":[1011062,1011064,1011069,1011070,1011075],"time":{"perItem":25}},
+{"set":"sound_models_check","type":"test","section":"s2","items":[1011021,1011025,1011029,1011033,1011036,1011039,1011040],"pass":{"score":0.7}},
+{"set":"sound_or_letter_check","type":"test","section":"s5","items":[1011081,1011082,1011083,1011085,1011091,1011092,1011095,1011097],"pass":{"score":0.7}}
+]

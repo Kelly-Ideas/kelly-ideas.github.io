@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180">
+<defs>
+<clipPath id="b"><path d="M30 56 Q36 170 120 170 Q204 170 210 56 Z"/></clipPath>
+</defs>
+<g stroke="#64748b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M30 56 Q36 170 120 170 Q204 170 210 56 Z" fill="#eef6fb"/>
+<rect x="20" y="96" width="200" height="80" fill="#93c5fd" stroke="none" clip-path="url(#b)"/>
+<path d="M120 78 Q104 66 92 74 Q78 84 82 104 Q88 128 108 128 Q114 126 120 128 Q126 126 132 128 Q152 128 158 104 Q162 84 148 74 Q136 66 120 78 Z" fill="#ef4444"/>
+<path d="M120 78 Q119 66 124 58" fill="none" stroke="#92400e" stroke-width="3"/>
+<path d="M124 64 Q136 52 148 58 Q138 70 124 64 Z" fill="#4ade80" stroke-width="2"/>
+<path d="M96 84 Q92 92 94 100" fill="none" stroke="#fca5a5" stroke-width="4"/>
+<path d="M34 96 L206 96" fill="none" stroke="#3e7bfa"/>
+<path d="M30 56 Q36 170 120 170 Q204 170 210 56 Z" fill="none"/>
+<path d="M58 112 L60 146" fill="none" stroke="#e0f2fe" stroke-width="4"/>
+</g>
+</svg>

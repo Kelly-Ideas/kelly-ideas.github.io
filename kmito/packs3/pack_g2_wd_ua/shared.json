@@ -1,0 +1,16 @@
+{
+ "stork_note": {
+  "type": "reading",
+  "text": "Лелека — великий білий птах із чорними краями крил, довгими червоними ногами й червоним дзьобом. Навесні лелеки прилітають із теплих країв і в'ють великі гнізда на стовпах і дахах. Вони ловлять жаб і комах. Восени, коли стає холодно, лелеки відлітають у теплі краї, аж до Африки.",
+  "translations": {
+   "en": "The stork is a big white bird with black wing edges, long red legs and a red beak. In spring storks come back from warm lands and build big nests on poles and roofs. They catch frogs and insects. In autumn, when it gets cold, storks fly away to warm lands, as far as Africa."
+  }
+ },
+ "crafts_note": {
+  "type": "reading",
+  "text": "Колись у селах жили майстри. Гончар копав глину, ліпив із неї глечики на гончарному крузі, сушив їх і випалював у печі. Коваль розжарював залізо в горні, бо гаряче залізо м'якше, і кував із нього підкови. Ткаля сиділа за верстатом і переплітала нитки: так виходили рушники й килими.",
+  "translations": {
+   "en": "Long ago craftspeople lived in the villages. A potter dug up clay, shaped jugs from it on a potter's wheel, dried them and fired them in a kiln. A blacksmith heated iron in the forge, because hot iron is softer, and forged horseshoes from it. A weaver sat at a loom and crossed threads over and under: that is how towels and carpets were made."
+  }
+ }
+}

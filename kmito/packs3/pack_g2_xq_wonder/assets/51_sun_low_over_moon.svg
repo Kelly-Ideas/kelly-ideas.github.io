@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180">
+<g stroke="#64748b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+<polygon points="30,20 31.1,22.5 33.8,22.8 31.7,24.6 32.4,27.2 30,25.8 27.6,27.2 28.3,24.6 26.2,22.8 28.9,22.5" fill="#fcd34d" stroke-width="1.2"/><polygon points="200,16 201.1,18.5 203.8,18.8 201.7,20.6 202.4,23.2 200,21.8 197.6,23.2 198.3,20.6 196.2,18.8 198.9,18.5" fill="#fcd34d" stroke-width="1.2"/><polygon points="150,46.5 150.9,48.7 153.3,48.9 151.5,50.5 152.1,52.8 150,51.6 147.9,52.8 148.5,50.5 146.7,48.9 149.1,48.7" fill="#fcd34d" stroke-width="1.2"/><polygon points="226,66.5 226.9,68.7 229.3,68.9 227.5,70.5 228.1,72.8 226,71.6 223.9,72.8 224.5,70.5 222.7,68.9 225.1,68.7" fill="#fcd34d" stroke-width="1.2"/><polygon points="116,19 116.8,20.9 118.9,21.1 117.3,22.4 117.8,24.4 116,23.4 114.2,24.4 114.7,22.4 113.1,21.1 115.2,20.9" fill="#fcd34d" stroke-width="1.2"/>
+<path d="M106 118L116 118M102.6 132.8L111.6 137.1M93.2 144.6L99.4 152.4M79.6 151.1L81.8 160.9M64.4 151.1L62.2 160.9M50.8 144.6L44.6 152.4M41.4 132.8L32.4 137.1M38 118L28 118M41.4 103.2L32.4 98.9M50.8 91.4L44.6 83.6M64.4 84.9L62.2 75.1M79.6 84.9L81.8 75.1M93.2 91.4L99.4 83.6M102.6 103.2L111.6 98.9" fill="none" stroke="#f59e0b" stroke-width="2.5"/><circle cx="72" cy="118" r="30" fill="#fcd34d" stroke-width="2.5"/>
+<path d="M2 122 Q120 108 238 122 L238 176 L2 176 Z" fill="#cbd5e1"/>
+<ellipse cx="50" cy="150" rx="22" ry="6" fill="#94a3b8" stroke-width="1.5"/>
+<ellipse cx="170" cy="138" rx="18" ry="5" fill="#94a3b8" stroke-width="1.5"/>
+<ellipse cx="128" cy="164" rx="26" ry="7" fill="#94a3b8" stroke-width="1.5"/>
+<ellipse cx="216" cy="160" rx="14" ry="4.5" fill="#94a3b8" stroke-width="1.5"/>
+</g>
+</svg>

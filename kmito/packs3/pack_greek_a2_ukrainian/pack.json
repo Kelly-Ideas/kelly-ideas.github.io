@@ -1,0 +1,38 @@
+{
+  "format": 3,
+  "id": "pack_greek_a2_ukrainian",
+  "version": "1.0.1",
+  "status": "live",
+  "inApp": true,
+  "subject": "COURSE",
+  "audience": {
+    "age": "ADULTS_PRO"
+  },
+  "languages": {
+    "text": [
+      "uk"
+    ],
+    "content": "el",
+    "teaches": "el",
+    "stage": 1,
+    "fallback": true
+  },
+  "defaults": {
+    "kinds": [
+      "choice"
+    ],
+    "skill": "VOCABULARY",
+    "scoring": "all"
+  },
+  "features": {
+    "course": {}
+  },
+  "look": {
+    "accent": "category/vocabulary",
+    "accentHex": "#06B6D4",
+    "icon": "vocabulary"
+  },
+  "credits": {
+    "author": "Kmito Language Lab"
+  }
+}

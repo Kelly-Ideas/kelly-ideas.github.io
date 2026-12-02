@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180">
+<g stroke="#64748b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+<line x1="4" y1="172" x2="236" y2="172" stroke-width="2"/>
+<path d="M80 82 L96 52 L104 52" fill="none" stroke="#f472b6" stroke-width="5"/>
+<path d="M80 82 L96 52 L104 52" fill="none" stroke-width="1.2"/>
+<path d="M30 82 L40 72 L102 72 L92 82 Z" fill="#bbf7d0"/>
+<path d="M92 82 L102 72 L102 162 L92 172 Z" fill="#16a34a"/>
+<rect x="30" y="82" width="62" height="90" fill="#4ade80"/>
+<circle cx="61" cy="131.5" r="16.1" fill="#fb923c"/>
+<path d="M61 115.4 Q69 105.4 75 109.4 Q67 117.4 61 115.4 Z" fill="#22c55e" stroke-width="2"/>
+<path d="M50.9 30 L60 72" fill="none" stroke-width="1.5"/>
+<path d="M42.9 30 L53.9 16 L74.1 16 Q77.1 16 77.1 19 L77.1 41 Q77.1 44 74.1 44 L53.9 44 Z" fill="#fef9c3"/>
+<circle cx="50.9" cy="30" r="2.3" fill="#f8fafc" stroke-width="1.5"/>
+<path d="M60.9 22.5 L69.1 22.5 L63.8 37.5" fill="none" stroke="#334155" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M128 161.3 Q128 112 178 112 Q228 112 228 161.3 Q178 173.2 128 161.3 Z" fill="#e0a458"/>
+<path d="M143 130.7 Q178 117.1 213 130.7" fill="none" stroke="#fde7c2" stroke-width="4"/>
+<ellipse cx="158" cy="144.3" rx="2.6" ry="1.6" fill="#fef3c7" stroke="none"/>
+<ellipse cx="173" cy="149.4" rx="2.6" ry="1.6" fill="#fef3c7" stroke="none"/>
+<ellipse cx="190.5" cy="142.6" rx="2.6" ry="1.6" fill="#fef3c7" stroke="none"/>
+<ellipse cx="203" cy="151.1" rx="2.6" ry="1.6" fill="#fef3c7" stroke="none"/>
+<ellipse cx="178" cy="132.4" rx="2.6" ry="1.6" fill="#fef3c7" stroke="none"/>
+<ellipse cx="148" cy="154.5" rx="2.6" ry="1.6" fill="#fef3c7" stroke="none"/>
+<path d="M168.9 66 L178 112" fill="none" stroke-width="1.5"/>
+<path d="M160.9 66 L171.9 52 L192.1 52 Q195.1 52 195.1 55 L195.1 77 Q195.1 80 192.1 80 L171.9 80 Z" fill="#fef9c3"/>
+<circle cx="168.9" cy="66" r="2.3" fill="#f8fafc" stroke-width="1.5"/>
+<path d="M180.1 72.8 C184.2 74.2 187.1 69.8 187.1 63.8 C187.1 60.0 185.5 58.5 183.0 58.5 C180.1 58.5 178.9 60.8 178.9 63.8 C178.9 67.2 180.5 68.5 182.8 68.5 C185.1 68.5 186.7 66.8 187.0 64.5" fill="none" stroke="#334155" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+
+</g>
+</svg>

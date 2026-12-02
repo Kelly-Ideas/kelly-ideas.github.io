@@ -1,0 +1,5 @@
+[
+{"set":"taste","type":"taste","items":[1021018,1021019,1021021]},
+{"set":"e_y_sprint","type":"quest","section":"s4","items":[1021057,1021058,1021059,1021060,1021061],"time":{"perItem":25}},
+{"set":"voiced_check","type":"test","section":"s6","items":[1021087,1021088,1021089,1021090,1021091,1021099,1021100],"pass":{"score":0.7}}
+]

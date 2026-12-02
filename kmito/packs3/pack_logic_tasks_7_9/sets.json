@@ -1,0 +1,5 @@
+[
+{"set":"taste","type":"taste","items":[4714,4731,4744]},
+{"set":"secret_numbers_quest","type":"quest","section":"s2","items":[4704,4705,4711,4712,4738],"time":{"perItem":25}},
+{"set":"lines_fences_check","type":"test","section":"s3","items":[4707,4741,4742,4744,4745,4709,4778,4710],"pass":{"score":0.7}}
+]

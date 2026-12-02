@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180">
+<g stroke="#64748b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M4 172L236 172" fill="none" stroke-width="2"/>
+<path d="M16 14L4 22L4 166L16 172Z" fill="#cbd5e1"/>
+<rect x="16" y="10" width="88" height="160" rx="6" fill="#e2e8f0"/>
+<rect x="24" y="18" width="72" height="144" fill="#e0f2fe" stroke-width="2"/>
+<path d="M24 62L96 62" fill="none"/>
+<path d="M24 116L96 116" fill="none"/>
+<path d="M60 33L60 47" fill="none" stroke="#60a5fa" stroke-width="1.8"/>
+<path d="M66.1 36.5L53.9 43.5" fill="none" stroke="#60a5fa" stroke-width="1.8"/>
+<path d="M66.1 43.5L53.9 36.5" fill="none" stroke="#60a5fa" stroke-width="1.8"/>
+<ellipse cx="60" cy="108" rx="26" ry="7" fill="#f8fafc"/>
+<ellipse cx="60" cy="107" rx="18" ry="4" fill="#bfdbfe" stroke="none"/>
+<ellipse cx="48" cy="104" rx="5.5" ry="3.6" fill="#b45309" stroke-width="1.5"/>
+<ellipse cx="58" cy="102" rx="5.5" ry="3.6" fill="#b45309" stroke-width="1.5"/>
+<ellipse cx="68" cy="104" rx="5.5" ry="3.6" fill="#b45309" stroke-width="1.5"/>
+<ellipse cx="74" cy="101" rx="5.5" ry="3.6" fill="#b45309" stroke-width="1.5"/>
+<ellipse cx="62" cy="98" rx="5.5" ry="3.6" fill="#b45309" stroke-width="1.5"/>
+<path d="M52 94Q49.5 98 52 100Q54.5 98 52 94Z" fill="#93c5fd" stroke-width="1.2"/>
+<path d="M70 93Q67.5 97 70 99Q72.5 97 70 93Z" fill="#93c5fd" stroke-width="1.2"/>
+<rect x="136" y="124" width="8" height="48" fill="#c0843e" stroke-width="2"/>
+<rect x="212" y="124" width="8" height="48" fill="#c0843e" stroke-width="2"/>
+<rect x="126" y="114" width="104" height="12" rx="3" fill="#d9a066"/>
+<ellipse cx="178" cy="108" rx="26" ry="7" fill="#f8fafc"/>
+<ellipse cx="178" cy="107" rx="18" ry="4" fill="#bfdbfe" stroke="none"/>
+<ellipse cx="166" cy="104" rx="5.5" ry="3.6" fill="#b45309" stroke-width="1.5"/>
+<ellipse cx="176" cy="102" rx="5.5" ry="3.6" fill="#b45309" stroke-width="1.5"/>
+<ellipse cx="186" cy="104" rx="5.5" ry="3.6" fill="#b45309" stroke-width="1.5"/>
+<ellipse cx="192" cy="101" rx="5.5" ry="3.6" fill="#b45309" stroke-width="1.5"/>
+<ellipse cx="180" cy="98" rx="5.5" ry="3.6" fill="#b45309" stroke-width="1.5"/>
+<path d="M170 94Q167.5 98 170 100Q172.5 98 170 94Z" fill="#93c5fd" stroke-width="1.2"/>
+<path d="M188 93Q185.5 97 188 99Q190.5 97 188 93Z" fill="#93c5fd" stroke-width="1.2"/>
+</g>
+</svg>

@@ -1,0 +1,53 @@
+{
+  "format": 3,
+  "id": "pack_g1_sc_stuff_sky",
+  "version": "1.0.0",
+  "status": "live",
+  "inApp": true,
+  "subject": "SCIENCE",
+  "audience": {
+    "age": "AGES_7_9",
+    "grade": 1
+  },
+  "languages": {
+    "text": [
+      "en",
+      "uk"
+    ],
+    "fallback": false
+  },
+  "defaults": {
+    "skill": "PHYSICS",
+    "scoring": "all"
+  },
+  "sections": [
+    {
+      "id": "s1"
+    },
+    {
+      "id": "s2"
+    },
+    {
+      "id": "s3"
+    },
+    {
+      "id": "s4"
+    },
+    {
+      "id": "s5"
+    }
+  ],
+  "features": {
+    "recall": {},
+    "taste": {
+      "set": "taste"
+    }
+  },
+  "look": {
+    "accent": "category/physics",
+    "icon": "nature"
+  },
+  "credits": {
+    "author": "Kmito library"
+  }
+}

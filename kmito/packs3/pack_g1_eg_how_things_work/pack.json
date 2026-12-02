@@ -1,0 +1,53 @@
+{
+  "format": 3,
+  "id": "pack_g1_eg_how_things_work",
+  "version": "1.2.0",
+  "status": "live",
+  "inApp": true,
+  "subject": "ENGINEERING",
+  "audience": {
+    "age": "AGES_7_9",
+    "grade": 1
+  },
+  "languages": {
+    "text": [
+      "en",
+      "uk"
+    ],
+    "fallback": false
+  },
+  "defaults": {
+    "skill": "PHYSICS",
+    "scoring": "all"
+  },
+  "sections": [
+    {
+      "id": "s1"
+    },
+    {
+      "id": "s2"
+    },
+    {
+      "id": "s3"
+    },
+    {
+      "id": "s4"
+    },
+    {
+      "id": "s5"
+    }
+  ],
+  "features": {
+    "taste": {
+      "set": "taste"
+    },
+    "recall": {}
+  },
+  "look": {
+    "accent": "category/physics",
+    "icon": "physics"
+  },
+  "credits": {
+    "author": "Kmito library"
+  }
+}

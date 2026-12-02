@@ -1,0 +1,23 @@
+{
+ "plants_water_note": {
+  "type": "reading",
+  "text": "Roots absorb water from the soil. Stems carry water up to the leaves and flowers, and green leaves use sunlight to make food.",
+  "translations": {
+   "uk": "Корені вбирають воду з ґрунту. Стебло піднімає її до листків і квіток, а зелені листки на світлі утворюють поживу для рослини."
+  }
+ },
+ "fossil_clues_note": {
+  "type": "reading",
+  "text": "A fossil is what is left of a living thing from long ago, kept in rock. When a dead animal or plant is buried in mud or sand, over millions of years the mud turns to rock. A fossil tells us what lived in that place and what the place was like then.",
+  "translations": {
+   "uk": "Скам'янілість — це те, що лишилося від давньої живої істоти й збереглося в камені. Коли мертву тварину чи рослину засипає мул або пісок, за мільйони років мул стає каменем. Скам'янілість розповідає, хто жив у тому місці і яким воно тоді було."
+  }
+ },
+ "bones_muscles_note": {
+  "type": "reading",
+  "text": "Bones meet at joints, such as the elbow and the knee, and that is where your body bends. Muscles are joined to bones. A muscle can only pull: when it works, it pulls the bone after it.",
+  "translations": {
+   "uk": "Кістки з'єднуються в суглобах, як-от лікоть і коліно, і саме там тіло згинається. М'язи прикріплені до кісток. М'яз уміє лише тягнути: коли він працює, то тягне за собою кістку."
+  }
+ }
+}

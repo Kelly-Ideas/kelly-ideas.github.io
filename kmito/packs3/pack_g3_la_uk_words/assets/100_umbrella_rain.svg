@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180">
+<g stroke="#64748b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M40 30 Q40 12 62 14 Q70 2 88 8 Q104 2 110 18 Q126 18 124 32 Z" fill="#cbd5e1"/>
+<path d="M150 24 Q150 8 170 10 Q178 0 194 6 Q210 2 214 16 Q228 18 226 30 Z" fill="#cbd5e1"/>
+<g stroke="#38bdf8" stroke-width="2.5">
+<line x1="34" y1="46" x2="30" y2="58"/><line x1="58" y1="44" x2="54" y2="56"/><line x1="24" y1="76" x2="20" y2="88"/><line x1="46" y1="90" x2="42" y2="102"/>
+<line x1="198" y1="44" x2="194" y2="56"/><line x1="220" y1="62" x2="216" y2="74"/><line x1="206" y1="90" x2="202" y2="102"/><line x1="226" y1="110" x2="222" y2="122"/>
+<line x1="22" y1="120" x2="18" y2="132"/><line x1="214" y1="138" x2="210" y2="150"/>
+<line x1="100" y1="34" x2="96" y2="46"/><line x1="160" y1="34" x2="156" y2="46"/>
+</g>
+<path d="M60 92 Q66 48 120 46 Q174 48 180 92 Q168 84 156 92 Q144 84 132 92 Q120 84 108 92 Q96 84 84 92 Q72 84 60 92 Z" fill="#ef4444"/>
+<line x1="120" y1="46" x2="120" y2="40"/>
+<path d="M120 92 L120 150 Q120 162 108 160 Q100 158 102 150" fill="none" stroke-width="3.5"/>
+<path d="M84 162 Q120 156 156 162" fill="none" stroke="#38bdf8"/>
+</g>
+</svg>

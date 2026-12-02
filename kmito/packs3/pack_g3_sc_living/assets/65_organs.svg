@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180">
+<g stroke="#64748b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M120 4 C142 4 150 20 150 34 C150 48 140 58 132 60 L132 66 L164 74 C176 78 180 86 182 98 L190 150 L176 152 L166 104 L162 104 L160 178 L80 178 L78 104 L74 104 L64 152 L50 150 L58 98 C60 86 64 78 76 74 L108 66 L108 60 C100 58 90 48 90 34 C90 20 98 4 120 4 Z" fill="#fde2c4"/>
+<g id="part-brain"><path d="M100 30 C100 14 140 14 140 30 C140 40 132 44 120 44 C108 44 100 40 100 30 Z" fill="#f4a7b9"/><path d="M110 24 q4 6 0 12 M120 20 q-4 8 0 16 M130 24 q-4 6 0 12" fill="none" stroke="#be6b84" stroke-width="1.5"/></g>
+<g id="part-lungs"><path d="M114 80 C96 80 84 96 84 116 C84 128 92 130 112 124 Z" fill="#f9a8a8"/><path d="M134 80 C150 82 158 98 158 116 C158 128 150 130 138 124 C142 112 140 96 134 80 Z" fill="#f9a8a8"/></g>
+<path d="M120 66 L120 82" fill="none" stroke="#94a3b8" stroke-width="4"/>
+<path id="part-heart" d="M114 100 C114 92 124 90 126 98 C128 90 140 92 138 102 C136 110 130 116 126 120 C120 114 114 108 114 100 Z" fill="#dc2626"/>
+<path id="part-stomach" d="M128 134 C146 128 156 136 152 148 C148 160 128 160 118 156 C110 152 112 144 120 144 C128 144 130 140 128 134 Z" fill="#fbbf24"/>
+</g>
+</svg>

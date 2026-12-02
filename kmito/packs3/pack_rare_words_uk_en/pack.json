@@ -1,0 +1,53 @@
+{
+  "format": 3,
+  "id": "pack_rare_words_uk_en",
+  "version": "1.0.1",
+  "status": "live",
+  "inApp": true,
+  "subject": "READING",
+  "audience": {
+    "age": "ADULTS_PRO"
+  },
+  "languages": {
+    "text": [
+      "uk",
+      "en"
+    ],
+    "together": [
+      {
+        "lang": "uk",
+        "role": "main"
+      },
+      {
+        "lang": "en",
+        "role": "second"
+      }
+    ],
+    "layout": "stacked",
+    "card": [
+      "de"
+    ],
+    "fallback": true
+  },
+  "defaults": {
+    "kinds": [
+      "choice"
+    ],
+    "skill": "VOCABULARY",
+    "scoring": "all",
+    "weight": 2
+  },
+  "features": {
+    "taste": {
+      "set": "taste"
+    }
+  },
+  "look": {
+    "accent": "category/vocabulary",
+    "accentHex": "#8B5CF6",
+    "icon": "vocabulary"
+  },
+  "credits": {
+    "author": "Kmito"
+  }
+}

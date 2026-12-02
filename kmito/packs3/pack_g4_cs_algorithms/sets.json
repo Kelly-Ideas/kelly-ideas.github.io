@@ -1,0 +1,5 @@
+[
+{"set":"taste","type":"taste","items":[1042405,1042448,1042481]},
+{"set":"codes_quest","type":"quest","section":"s3","items":[1042443,1042447,1042448,1042453,1042457],"time":{"perItem":25}},
+{"set":"internet_test","type":"test","section":"s4","items":[1042465,1042467,1042468,1042471,1042472,1042476,1042477,1042478],"pass":{"score":0.7}}
+]

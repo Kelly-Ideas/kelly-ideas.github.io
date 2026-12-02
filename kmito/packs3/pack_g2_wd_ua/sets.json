@@ -1,0 +1,7 @@
+[
+{"set":"taste","type":"taste","items":[1022601,1022602,1022604]},
+{"set":"hryvnia_quest","type":"quest","section":"s4","items":[1022659,1022663,1022665,1022671,1022674],"time":{"perItem":25}},
+{"set":"symbols_check","type":"test","section":"s1","items":[1022602,1022604,1022606,1022610,1022616,1022617,1022691],"pass":{"score":0.7}},
+{"set":"stork_group","type":"group","section":"s2","items":[1022629,1022630,1022695],"stimulus":"stork_note","order":"fixed"},
+{"set":"crafts_group","type":"group","section":"s3","items":[1022647,1022655,1022657,1022698],"stimulus":"crafts_note","order":"fixed"}
+]

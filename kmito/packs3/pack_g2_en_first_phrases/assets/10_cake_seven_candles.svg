@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180">
+<g stroke="#64748b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="120" cy="160" rx="98" ry="12" fill="#cbd5e1"/>
+<rect x="42" y="96" width="156" height="60" rx="6" fill="#f9a8d4"/>
+<path d="M42 102Q42 96 48 96L192 96Q198 96 198 102L198 112Q179 124 159 112Q140 124 120 112Q101 124 81 112Q62 124 42 112Z" fill="#fdf2f8"/>
+<path d="M44 136L196 136" fill="none" stroke="#db2777" stroke-width="3"/>
+<rect x="56" y="66" width="8" height="30" rx="2" fill="#60a5fa"/>
+<path d="M60 44 Q67 54 60 61 Q53 54 60 44 Z" fill="#fb923c" stroke-width="2"/>
+<path d="M60 51 Q63 56 60 59 Q57 56 60 51 Z" fill="#fde047" stroke="none"/>
+<rect x="76" y="66" width="8" height="30" rx="2" fill="#facc15"/>
+<path d="M80 44 Q87 54 80 61 Q73 54 80 44 Z" fill="#fb923c" stroke-width="2"/>
+<path d="M80 51 Q83 56 80 59 Q77 56 80 51 Z" fill="#fde047" stroke="none"/>
+<rect x="96" y="66" width="8" height="30" rx="2" fill="#4ade80"/>
+<path d="M100 44 Q107 54 100 61 Q93 54 100 44 Z" fill="#fb923c" stroke-width="2"/>
+<path d="M100 51 Q103 56 100 59 Q97 56 100 51 Z" fill="#fde047" stroke="none"/>
+<rect x="116" y="66" width="8" height="30" rx="2" fill="#f472b6"/>
+<path d="M120 44 Q127 54 120 61 Q113 54 120 44 Z" fill="#fb923c" stroke-width="2"/>
+<path d="M120 51 Q123 56 120 59 Q117 56 120 51 Z" fill="#fde047" stroke="none"/>
+<rect x="136" y="66" width="8" height="30" rx="2" fill="#60a5fa"/>
+<path d="M140 44 Q147 54 140 61 Q133 54 140 44 Z" fill="#fb923c" stroke-width="2"/>
+<path d="M140 51 Q143 56 140 59 Q137 56 140 51 Z" fill="#fde047" stroke="none"/>
+<rect x="156" y="66" width="8" height="30" rx="2" fill="#facc15"/>
+<path d="M160 44 Q167 54 160 61 Q153 54 160 44 Z" fill="#fb923c" stroke-width="2"/>
+<path d="M160 51 Q163 56 160 59 Q157 56 160 51 Z" fill="#fde047" stroke="none"/>
+<rect x="176" y="66" width="8" height="30" rx="2" fill="#4ade80"/>
+<path d="M180 44 Q187 54 180 61 Q173 54 180 44 Z" fill="#fb923c" stroke-width="2"/>
+<path d="M180 51 Q183 56 180 59 Q177 56 180 51 Z" fill="#fde047" stroke="none"/>
+</g>
+</svg>

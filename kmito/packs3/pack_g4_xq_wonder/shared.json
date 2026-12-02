@@ -1,0 +1,16 @@
+{
+ "blue_whale": {
+  "type": "reading",
+  "text": "The blue whale is the biggest animal alive today. A grown-up blue whale can be about 30 m long and weigh more than 100,000 kg. A baby blue whale, a calf, is born already as heavy as two or three cars.",
+  "translations": {
+   "uk": "Синій кит — найбільша з нині живих тварин. Дорослий синій кит може мати приблизно 30 м завдовжки й важити понад 100 000 кг. Маля синього кита, китеня, народжується вже таким важким, як два-три авто."
+  }
+ },
+ "blood_factory": {
+  "type": "reading",
+  "text": "Red blood cells carry oxygen all around your body. Old ones wear out, so your body makes new ones all the time, day and night: about 2 million every second.",
+  "translations": {
+   "uk": "Червоні клітини крові розносять кисень по всьому тілу. Старі зношуються, тож тіло весь час, удень і вночі, виробляє нові: приблизно 2 мільйони щосекунди."
+  }
+ }
+}

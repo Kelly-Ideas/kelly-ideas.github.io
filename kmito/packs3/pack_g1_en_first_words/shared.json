@@ -1,0 +1,16 @@
+{
+ "farm_visit": {
+  "type": "reading",
+  "text": "Tom is at the farm. He sees a cow, a pig and a duck.",
+  "translations": {
+   "uk": "Том на фермі. Він бачить cow, pig і duck."
+  }
+ },
+ "mia_at_home": {
+  "type": "reading",
+  "text": "Mia is at home. Mum has an apple and milk for her.",
+  "translations": {
+   "uk": "Мія вдома. Мама дає їй apple і milk."
+  }
+ }
+}

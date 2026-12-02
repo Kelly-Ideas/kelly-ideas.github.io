@@ -1,0 +1,7 @@
+[
+{"set":"taste","type":"taste","items":[1060413,1060449,1060409]},
+{"set":"circuit_quest","type":"quest","section":"s3","items":[1060441,1060442,1060445,1060452,1060457],"time":{"perItem":25}},
+{"set":"chemistry_check","type":"test","section":"s4","items":[1060461,1060462,1060465,1060467,1060471,1060473,1060476,1060477],"pass":{"score":0.7}},
+{"set":"pendulum_group","type":"group","section":"s1","items":[1060410,1060411,1060412],"stimulus":"pendulum_lab","order":"fixed"},
+{"set":"ramp_group","type":"group","section":"s1","items":[1060414,1060413,1060420],"stimulus":"ramp_lab","order":"fixed"}
+]

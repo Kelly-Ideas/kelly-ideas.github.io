@@ -1,0 +1,9 @@
+[
+{"set":"taste","type":"taste","items":[1013002,1013041,1013063]},
+{"set":"road_quest","type":"quest","section":"s2","items":[1013021,1013022,1013030,1013031,1013037],"time":{"perItem":20}},
+{"set":"coins_quest","type":"quest","section":"s4","items":[1013061,1013062,1013063,1013068,1013075],"time":{"perItem":30}},
+{"set":"health_check","type":"test","section":"s3","items":[1013041,1013043,1013044,1013049,1013055,1013056,1013058,1013059],"pass":{"score":0.7}},
+{"set":"online_check","type":"test","section":"s5","items":[1013081,1013082,1013083,1013088,1013089,1013091,1013096,1013100],"pass":{"score":0.7}},
+{"set":"shop_group","type":"group","section":"s4","items":[1013064,1013065],"stimulus":"shop_story","order":"fixed"},
+{"set":"tablet_group","type":"group","section":"s5","items":[1013088,1013092],"stimulus":"tablet_story","order":"fixed"}
+]

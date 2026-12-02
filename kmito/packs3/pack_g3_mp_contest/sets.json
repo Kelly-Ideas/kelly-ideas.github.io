@@ -1,0 +1,5 @@
+[
+{"set":"taste","type":"taste","items":[1030801,1030803,1030808]},
+{"set":"backwards_quest","type":"quest","section":"s3","items":[1030841,1030842,1030843,1030845,1030857],"time":{"perItem":25}},
+{"set":"counting_check","type":"test","section":"s2","items":[1030821,1030827,1030830,1030834,1030835,1030836,1030837],"pass":{"score":0.7}}
+]

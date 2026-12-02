@@ -1,0 +1,5 @@
+[
+{"set":"taste","type":"taste","items":[3042,3027,3053]},
+{"set":"maths_sprint","type":"quest","section":"s1","items":[3001,3007,3034,3035,3038],"time":{"perItem":25}},
+{"set":"nature_check","type":"test","section":"s4","items":[3009,3057,3058,3060,3061,3064,3066,3067],"pass":{"score":0.7}}
+]

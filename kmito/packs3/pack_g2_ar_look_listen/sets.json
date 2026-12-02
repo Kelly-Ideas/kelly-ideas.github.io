@@ -1,0 +1,5 @@
+[
+{"set":"taste","type":"taste","items":[1022801,1022811,1022819]},
+{"set":"rhythm_quest","type":"quest","section":"s4","items":[1022851,1022852,1022853,1022859,1022860],"time":{"perItem":25}},
+{"set":"colour_check","type":"test","section":"s1","items":[1022801,1022802,1022803,1022804,1022807,1022808,1022811,1022815],"pass":{"score":0.7}}
+]

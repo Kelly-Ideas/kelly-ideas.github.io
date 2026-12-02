@@ -1,0 +1,21 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180">
+  <g stroke="#64748b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="20" y="66" width="200" height="110" rx="8" fill="#a16207"/>
+    <path d="M20 70 Q120 60 220 70" fill="none" stroke="#854d0e" stroke-width="2"/>
+    <g id="part-root" fill="none" stroke="#fde68a" stroke-width="5">
+      <rect x="100" y="118" width="40" height="56" fill="#000" fill-opacity="0" stroke="none"/>
+      <path d="M120 118 L120 168"/><path d="M120 134 Q106 144 98 160"/><path d="M120 134 Q134 144 142 158"/>
+      <path d="M120 150 Q112 156 108 168"/><path d="M120 150 Q128 158 132 168"/>
+    </g>
+    <g id="part-shoot">
+      <rect x="104" y="12" width="40" height="90" fill="#000" fill-opacity="0" stroke="none"/>
+      <path d="M120 104 L120 40 Q120 22 134 26" fill="none" stroke="#64748b" stroke-width="10"/>
+      <path d="M120 104 L120 40 Q120 22 134 26" fill="none" stroke="#bef264" stroke-width="6"/>
+      <path d="M134 26 Q150 14 160 26 Q146 36 134 26 Z" fill="#d9f99d"/>
+    </g>
+    <g id="part-seed" fill="#e0b07a">
+      <path d="M118 98 Q92 86 86 104 Q84 122 104 122 Q114 120 118 110 Z"/>
+      <path d="M122 98 Q148 86 154 104 Q156 122 136 122 Q126 120 122 110 Z"/>
+    </g>
+  </g>
+</svg>

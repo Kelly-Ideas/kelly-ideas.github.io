@@ -1,0 +1,10 @@
+{
+ "school_week": {
+  "type": "reading",
+  "text": "I go to school from Monday to Friday. Saturday and Sunday are my days at home. I play with my dog."
+ },
+ "lunch_time": {
+  "type": "reading",
+  "text": "It is lunch time! Tom, Ann and Max are at the table. There are apples, bananas, carrots, eggs and milk. Who likes what?"
+ }
+}

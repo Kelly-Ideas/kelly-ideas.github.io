@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180">
+<g id="part-sea"><path d="M128,4 H230 Q236,4 236,10 V170 Q236,176 230,176 H110 C130,150 98,120 118,95 C140,70 108,40 128,4 Z" fill="#5aa9e6" stroke="#64748b" stroke-width="2.5" stroke-linejoin="round"/></g>
+<g id="part-land"><path d="M10,4 H128 C108,40 140,70 118,95 C98,120 130,150 110,176 H10 Q4,176 4,170 V10 Q4,4 10,4 Z" fill="#8cc56f" stroke="#64748b" stroke-width="2.5" stroke-linejoin="round"/></g>
+<g id="part-lake"><ellipse cx="50" cy="48" rx="26" ry="17" fill="#5aa9e6" stroke="#64748b" stroke-width="2.5"/></g>
+<g id="part-river"><path d="M30,150 C50,136 66,152 86,132 S102,114 112,111" fill="none" stroke="#64748b" stroke-width="18" stroke-linecap="butt"/>
+<circle cx="30" cy="150" r="9" fill="#64748b"/>
+<path d="M30,150 C50,136 66,152 86,132 S102,114 112,111 L128,107" fill="none" stroke="#5aa9e6" stroke-width="13" stroke-linecap="butt"/>
+<circle cx="30" cy="150" r="6.5" fill="#5aa9e6"/>
+<circle cx="116" cy="109" r="8" fill="#5aa9e6"/></g>
+<g id="part-island"><path d="M164,58 C166,44 196,40 206,52 C214,62 204,76 188,76 C172,77 162,70 164,58 Z" fill="#8cc56f" stroke="#64748b" stroke-width="2.5" stroke-linejoin="round"/></g>
+</svg>

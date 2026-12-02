@@ -1,0 +1,5 @@
+[
+{"set":"taste","type":"taste","items":[1032801,1032802,1032808]},
+{"set":"near_far_quest","type":"quest","section":"s3","items":[1032841,1032842,1032844,1032846,1032849],"time":{"perItem":25}},
+{"set":"colour_check","type":"test","section":"s1","items":[1032801,1032802,1032803,1032808,1032812,1032813,1032815],"pass":{"score":0.7}}
+]

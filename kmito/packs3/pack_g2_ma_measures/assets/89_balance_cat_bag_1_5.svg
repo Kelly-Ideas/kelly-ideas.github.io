@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 136">
+<g stroke="#64748b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+<g transform="translate(0 -44)">
+<path d="M92 172 L148 172 L136 160 L104 160 Z" fill="#94a3b8"/>
+<rect x="115" y="142" width="10" height="18" fill="#cbd5e1"/>
+<rect x="53" y="130" width="6" height="12" fill="#cbd5e1" stroke-width="2"/>
+<rect x="181" y="130" width="6" height="12" fill="#cbd5e1" stroke-width="2"/>
+<rect x="50" y="138" width="140" height="9" rx="4" fill="#94a3b8"/>
+<circle cx="120" cy="142" r="5" fill="#f8fafc" stroke-width="2"/>
+<path d="M4 126 L108 126 L101 133 L11 133 Z" fill="#fde68a"/>
+<path d="M132 126 L236 126 L229 133 L139 133 Z" fill="#fde68a"/>
+<path d="M120 138 L120 120" fill="none" stroke-width="3"/>
+<path d="M56 122 Q74 124 72 102" fill="none" stroke="#64748b" stroke-width="9"/>
+<path d="M56 122 Q74 124 72 102" fill="none" stroke="#f59e0b" stroke-width="4.5"/>
+<path d="M20 126 Q18 92 40 90 Q62 92 60 126 Z" fill="#f59e0b"/>
+<path d="M25 80 L26 60 L37 71 Z" fill="#f59e0b"/>
+<path d="M55 80 L54 60 L43 71 Z" fill="#f59e0b"/>
+<circle cx="40" cy="80" r="15" fill="#f59e0b"/>
+<circle cx="34" cy="78" r="2" fill="#64748b" stroke="none"/>
+<circle cx="46" cy="78" r="2" fill="#64748b" stroke="none"/>
+<path d="M37 85 L40 87 L43 85" fill="none" stroke-width="1.5"/>
+<path d="M32 112 L32 126 M48 112 L48 126" fill="none" stroke-width="1.5"/>
+<path d="M82 97.9 Q69 106.2 73 120 Q73 126 79 126 L97 126 Q103 126 103 120 Q107 106.2 94 97.9 Z" fill="#d9b98c"/>
+<path d="M82 97.9 L79 90 L97 90 L94 97.9 Z" fill="#d9b98c"/>
+<path d="M80.8 97.2 L95.2 97.2" fill="none" stroke="#b45309" stroke-width="3"/>
+<path d="M85.7 108.9 L88.8 106.2 L88.8 119.9 M85.7 119.9 L91.8 119.9" fill="none" stroke="#334155" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M175 83 Q175 67.9 184 67.9 Q193 67.9 193 83" fill="none" stroke-width="4.5"/>
+<path d="M159 126 L209 126 L202 82 L166 82 Z" fill="#cbd5e1"/>
+<path d="M189.1 94.8 L179.4 94.8 L178.6 104.7 C182.8 101.4 190.0 103.1 190.0 110.2 C190.0 117.2 182.2 117.9 178.2 114.1" fill="none" stroke="#334155" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+</svg>

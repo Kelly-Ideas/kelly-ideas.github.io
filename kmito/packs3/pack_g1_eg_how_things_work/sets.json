@@ -1,0 +1,7 @@
+[
+{"set":"taste","type":"taste","items":[1012202,1012204,1012212]},
+{"set":"rolling_quest","type":"quest","section":"s2","items":[1012221,1012225,1012230,1012232,1012239],"time":{"perItem":25}},
+{"set":"materials_check","type":"test","section":"s4","items":[1012261,1012262,1012264,1012270,1012273,1012277,1012279],"pass":{"score":0.7}},
+{"set":"paper_folds","type":"group","section":"s3","items":[1012247,1012248,1012258],"stimulus":"paper_folds","order":"fixed"},
+{"set":"paper_boat","type":"group","section":"s5","items":[1012287,1012284,1012290],"stimulus":"paper_boat","order":"fixed"}
+]

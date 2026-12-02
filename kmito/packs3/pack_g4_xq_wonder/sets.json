@@ -1,0 +1,7 @@
+[
+{"set":"taste","type":"taste","items":[1043453,1043404,1043496]},
+{"set":"whale_group","type":"group","section":"s1","items":[1043415,1043416,1043417,1043418],"stimulus":"blue_whale","order":"fixed"},
+{"set":"million_quest","type":"quest","section":"s1","items":[1043401,1043403,1043404,1043407,1043408],"time":{"perItem":25}},
+{"set":"blood_group","type":"group","section":"s2","items":[1043423,1043424,1043425],"stimulus":"blood_factory","order":"fixed"},
+{"set":"body_check","type":"test","section":"s2","items":[1043421,1043422,1043426,1043427,1043428,1043431,1043433,1043435],"pass":{"score":0.7}}
+]

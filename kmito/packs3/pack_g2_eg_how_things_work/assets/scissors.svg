@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180">
+<g stroke="#64748b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+<g id="part-blade">
+<path d="M112 92 L226 34 L230 40 L122 100 Z" fill="#cbd5e1"/>
+<path d="M112 88 L226 146 L222 152 L108 98 Z" fill="#e2e8f0"/>
+</g>
+<g id="part-holes">
+<path d="M112 92 L76 112" stroke="#64748b" stroke-width="12"/>
+<path d="M112 92 L76 112" stroke="#3e7bfa" stroke-width="7"/>
+<path d="M112 88 L76 68" stroke="#64748b" stroke-width="12"/>
+<path d="M112 88 L76 68" stroke="#3e7bfa" stroke-width="7"/>
+<ellipse cx="52" cy="124" rx="28" ry="18" fill="none" stroke="#64748b" stroke-width="13"/>
+<ellipse cx="52" cy="124" rx="28" ry="18" fill="none" stroke="#3e7bfa" stroke-width="8"/>
+<ellipse cx="52" cy="56" rx="28" ry="18" fill="none" stroke="#64748b" stroke-width="13"/>
+<ellipse cx="52" cy="56" rx="28" ry="18" fill="none" stroke="#3e7bfa" stroke-width="8"/>
+</g>
+<g id="part-pin">
+<circle cx="114" cy="90" r="8" fill="#94a3b8"/>
+<circle cx="114" cy="90" r="3" fill="#475569" stroke="none"/>
+</g>
+</g>
+</svg>

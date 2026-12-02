@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180">
+<g stroke="#64748b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M64 60 L64 24 Q64 6 82 6 L158 6 Q176 6 176 24 L176 60 Z" fill="#1e3a8a"/>
+<rect x="64" y="60" width="112" height="40" fill="#3b82f6"/>
+<rect x="64" y="100" width="112" height="50" fill="#bfdbfe"/>
+<path d="M64 150 L176 150 L176 160 Q176 176 158 176 L82 176 Q64 176 64 160 Z" fill="#86efac"/>
+<polygon points="80,16.8 81,19 83.2,20 81,21 80,23.2 79,21 76.8,20 79,19" fill="#facc15" stroke-width="1"/>
+<polygon points="100,40.8 101,43 103.2,44 101,45 100,47.2 99,45 96.8,44 99,43" fill="#facc15" stroke-width="1"/>
+<polygon points="160,18.8 161,21 163.2,22 161,23 160,25.2 159,23 156.8,22 159,21" fill="#facc15" stroke-width="1"/>
+<polygon points="146,44.8 147,47 149.2,48 147,49 146,51.2 145,49 142.8,48 145,47" fill="#facc15" stroke-width="1"/>
+<polygon points="122,10.8 123,13 125.2,14 123,15 122,17.2 121,15 118.8,14 121,13" fill="#facc15" stroke-width="1"/>
+<g transform="translate(130 108) rotate(-90)"><path d="M-34 0 L-34 -14 Q-34 -20 -28 -20 L-18 -20 L-10 -34 L10 -34 L20 -20 L28 -20 Q34 -20 34 -13 L34 0 Z" fill="#ef4444"/><path d="M-7 -22 L-2 -31 L4 -31 L4 -22 Z M8 -22 L8 -31 L11 -31 L17 -22 Z" fill="#f8fafc" stroke-width="1.8"/><circle cx="-18" cy="1" r="8" fill="#334155"/><circle cx="18" cy="1" r="8" fill="#334155"/><circle cx="-18" cy="1" r="3" fill="#cbd5e1" stroke-width="1.5"/><circle cx="18" cy="1" r="3" fill="#cbd5e1" stroke-width="1.5"/></g>
+<path d="M82 6 L158 6 Q176 6 176 24 L176 160 Q176 176 158 176 L82 176 Q64 176 64 160 L64 24 Q64 6 82 6 Z" fill="none" stroke-width="3"/>
+</g>
+</svg>

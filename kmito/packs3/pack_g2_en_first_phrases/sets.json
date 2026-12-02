@@ -1,0 +1,7 @@
+[
+{"set":"taste","type":"taste","items":[1021401,1021402,1021406]},
+{"set":"where_quest","type":"quest","section":"s5","items":[1021469,1021470,1021471,1021472,1021479],"time":{"perItem":25}},
+{"set":"hello_check","type":"test","section":"s1","items":[1021401,1021402,1021406,1021407,1021410,1021413,1021416],"pass":{"score":0.7}},
+{"set":"my_room_group","type":"group","section":"s5","items":[1021479,1021473,1021480],"stimulus":"my_room","order":"fixed"},
+{"set":"late_group","type":"group","section":"s6","items":[1021493,1021494,1021491,1021488],"stimulus":"late_for_class","order":"fixed"}
+]

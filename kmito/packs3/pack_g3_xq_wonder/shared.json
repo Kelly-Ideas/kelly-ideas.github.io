@@ -1,0 +1,16 @@
+{
+ "storm_count": {
+  "type": "reading",
+  "text": "A storm is far away. You see a flash of lightning and start to count the seconds: one, two, three… Then the thunder rumbles. Sound travels about 1 km in 3 seconds.",
+  "translations": {
+   "uk": "Гроза далеко. Ти бачиш спалах блискавки й починаєш лічити секунди: раз, два, три… Потім гуркоче грім. Звук пролітає приблизно 1 км за 3 секунди."
+  }
+ },
+ "moon_neighbor": {
+  "type": "reading",
+  "text": "The Moon is our nearest neighbor in space. It pulls things down about 6 times more weakly than the Earth. And each year it moves about 4 cm farther away from us.",
+  "translations": {
+   "uk": "Місяць — наш найближчий сусід у космосі. Він притягує речі приблизно в 6 разів слабше, ніж Земля. А ще щороку він віддаляється від нас приблизно на 4 см."
+  }
+ }
+}

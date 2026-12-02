@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+<g stroke="#64748b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+<line x1="2" y1="150" x2="238" y2="150" stroke="#94a3b8" stroke-width="3"/>
+<path d="M97 150 Q97 127 107.5 124 Q112 123 118 125 Q127 128 127 150 Z" fill="#94a3b8"/>
+<polygon points="67,133.6 179.5,109.7 180.9,116.5 68.5,140.4" fill="#c0843e"/>
+<rect x="5" y="57.6" width="76" height="76" rx="3" fill="#d9a066"/>
+<rect x="12" y="64.6" width="62" height="62" fill="#e7bf8c" stroke-width="2"/>
+<line x1="14" y1="124.6" x2="72" y2="66.6" stroke="#64748b" stroke-width="7"/>
+<line x1="14" y1="124.6" x2="72" y2="66.6" stroke="#d9a066" stroke-width="3"/>
+<g transform="translate(171.5 110.7) rotate(18)">
+<line x1="0" y1="-14" x2="0" y2="-90" stroke="#64748b" stroke-width="20"/>
+<line x1="0" y1="-14" x2="0" y2="-90" stroke="#3e7bfa" stroke-width="15"/>
+<path d="M-15 -4 Q-16 -20 -2 -21 L8 -21 Q16 -20 16 -10 L16 -4 Q16 0 12 0 L-11 0 Q-15 0 -15 -4 Z" fill="#f2c9a0"/>
+<path d="M-8 -9 L-8 -1 M-1 -9 L-1 -1 M6 -9 L6 -1" stroke-width="1.5"/>
+</g>
+</g>
+</svg>

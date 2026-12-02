@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180">
+<g stroke="#64748b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+<line x1="2" y1="150" x2="238" y2="150" stroke="#94a3b8" stroke-width="3"/>
+<rect x="8" y="132" width="12" height="18" rx="3" fill="#f4a3b8"/>
+<rect x="17" y="132" width="9" height="18" fill="#cbd5e1"/>
+<rect x="26" y="132" width="46" height="18" fill="#f5c542"/>
+<line x1="28" y1="141" x2="70" y2="141" stroke-width="1.5"/>
+<polygon points="72,132 94,141 72,150" fill="#f2c9a0"/>
+<polygon points="87,138 94,141 87,144" fill="#334155" stroke-width="1.2"/>
+<g id="part-tiny">
+<circle cx="118" cy="145" r="5" fill="#475569"/><circle cx="118" cy="145" r="2.0" fill="#cbd5e1" stroke-width="1.5"/>
+</g>
+<g id="part-middle">
+<circle cx="150" cy="141" r="9" fill="#475569"/><circle cx="150" cy="141" r="3.2" fill="#cbd5e1" stroke-width="1.5"/>
+</g>
+<g id="part-big">
+<circle cx="200" cy="124" r="26" fill="#475569"/><circle cx="200" cy="124" r="9.4" fill="#cbd5e1" stroke-width="1.5"/>
+</g>
+<g transform="translate(40 -30)">
+<path d="M14 84 L14 70 Q14 62 22 62 L44 62 L58 40 L98 40 L112 62 L124 62 Q132 62 132 70 L132 84 Q132 92 124 92 L22 92 Q14 92 14 84 Z" fill="#e5484d"/>
+<path d="M63 60 L72 46 L84 46 L84 60 Z M90 60 L90 46 L95 46 L104 60 Z" fill="#bfe3f7" stroke-width="2"/>
+</g>
+</g>
+</svg>

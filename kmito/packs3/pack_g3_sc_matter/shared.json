@@ -1,0 +1,16 @@
+{
+ "magnet_note": {
+  "type": "reading",
+  "text": "Every bar magnet has two ends, called N and S. Bring two magnets close, and they either pull together or push apart.",
+  "translations": {
+   "uk": "Кожен прямий магніт має два кінці — полюси N і S. Якщо наблизити два магніти, вони або притягуються, або відштовхуються."
+  }
+ },
+ "moon_note": {
+  "type": "reading",
+  "text": "Watch the Moon for four weeks. Some nights it is round, some nights it is a thin curve, and some nights you cannot see it at all.",
+  "translations": {
+   "uk": "Поспостерігай за Місяцем чотири тижні. Деякими ночами він круглий, деякими — тоненький серпик, а деякими його зовсім не видно."
+  }
+ }
+}

@@ -1,0 +1,7 @@
+[
+{"set":"taste","type":"taste","items":[1012801,1012841,1012861]},
+{"set":"colours_quest","type":"quest","section":"s1","items":[1012801,1012802,1012813,1012814,1012815],"time":{"perItem":20}},
+{"set":"rhythm_quest","type":"quest","section":"s4","items":[1012861,1012862,1012863,1012875,1012877],"time":{"perItem":25}},
+{"set":"pictures_quest","type":"quest","section":"s5","items":[1012888,1012889,1012890,1012898,1012900],"time":{"perItem":25}},
+{"set":"instruments_test","type":"test","section":"s3","items":[1012841,1012842,1012843,1012844,1012846,1012848,1012855],"pass":{"score":0.7}}
+]

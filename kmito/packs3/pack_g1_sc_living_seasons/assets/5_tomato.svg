@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180">
+  <g id="soil"><rect x="20" y="134" width="200" height="42" rx="8" fill="#a16207" stroke="#64748b" stroke-width="2.5"/>
+    <path d="M20 138 Q120 130 220 138" fill="none" stroke="#854d0e" stroke-width="2"/></g>
+  <g id="root" fill="none" stroke="#fde68a" stroke-width="5" stroke-linecap="round"><rect x="90" y="138" width="62" height="34" fill="#000" fill-opacity="0" stroke="none"/>
+    <path d="M120 136 L120 170"/><path d="M120 144 Q104 152 94 168"/><path d="M120 144 Q138 152 148 168"/></g>
+  <g id="stem" fill="none" stroke-linecap="round">
+    <path d="M120 136 L120 34 M120 100 L86 74 M120 80 L154 56" stroke="#64748b" stroke-width="14"/>
+    <path d="M120 136 L120 34 M120 100 L86 74 M120 80 L154 56" stroke="#16a34a" stroke-width="10"/></g>
+  <g id="leaf" fill="#22c55e" stroke="#64748b" stroke-width="2.5">
+    <path d="M120 120 Q94 106 74 118 Q96 134 120 120 Z"/>
+    <path d="M120 114 Q146 100 166 112 Q144 128 120 114 Z"/>
+    <path d="M120 60 Q98 44 86 54 Q102 70 120 60 Z"/></g>
+  <g id="flower" fill="#facc15" stroke="#64748b" stroke-width="2"><circle cx="158.0" cy="42.0" r="6"/><circle cx="165.6" cy="47.5" r="6"/><circle cx="162.7" cy="56.5" r="6"/><circle cx="153.3" cy="56.5" r="6"/><circle cx="150.4" cy="47.5" r="6"/><circle cx="158" cy="50" r="4" fill="#ca8a04"/><circle cx="120.0" cy="18.0" r="6"/><circle cx="127.6" cy="23.5" r="6"/><circle cx="124.7" cy="32.5" r="6"/><circle cx="115.3" cy="32.5" r="6"/><circle cx="112.4" cy="23.5" r="6"/><circle cx="120" cy="26" r="4" fill="#ca8a04"/></g>
+  <g id="fruit"><circle cx="82" cy="90" r="16" fill="#ef4444" stroke="#64748b" stroke-width="2.5"/>
+    <path d="M74 76 L82 80 L90 76 L86 82 L82 80 L78 82 Z" fill="#16a34a" stroke="#64748b" stroke-width="1.5"/>
+    <ellipse cx="76" cy="86" rx="3" ry="5" fill="#fca5a5"/></g>
+</svg>

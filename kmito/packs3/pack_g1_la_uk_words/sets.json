@@ -1,0 +1,7 @@
+[
+{"set":"taste","type":"taste","items":[1011201,1011241,1011281]},
+{"set":"alphabet_quest","type":"quest","section":"s4","items":[1011261,1011273,1011274,1011276,1011277],"time":{"perItem":25}},
+{"set":"letters_quest","type":"quest","section":"s1","items":[1011202,1011209,1011210,1011213,1011217],"time":{"perItem":25}},
+{"set":"words_check","type":"test","section":"s3","items":[1011241,1011242,1011253,1011254,1011255,1011257,1011258],"pass":{"score":0.7}},
+{"set":"rules_check","type":"test","section":"s5","items":[1011281,1011282,1011287,1011288,1011289,1011293,1011295,1011297],"pass":{"score":0.7}}
+]

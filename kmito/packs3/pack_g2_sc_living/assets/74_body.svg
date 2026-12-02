@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180">
+  <g stroke="#64748b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M98 50 L70 96 L80 100 L104 66 Z" fill="#fde2c4"/>
+    <path d="M142 50 L170 96 L160 100 L136 66 Z" fill="#fde2c4"/>
+    <g id="part-leg" fill="#93c5fd">
+      <path d="M102 122 L100 174 L116 174 L119 124 Z"/>
+      <path d="M138 122 L140 174 L124 174 L121 124 Z"/>
+    </g>
+    <path id="part-belly" d="M100 92 L140 92 L142 124 L98 124 Z" fill="#fcd34d"/>
+    <path id="part-chest" d="M96 48 Q120 42 144 48 L140 92 L100 92 Z" fill="#fbbf24"/>
+    <rect x="113" y="36" width="14" height="10" fill="#fde2c4"/>
+    <circle id="part-head" cx="120" cy="22" r="17" fill="#fde2c4"/>
+  </g>
+</svg>

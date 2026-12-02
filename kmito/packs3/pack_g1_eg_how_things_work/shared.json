@@ -1,0 +1,16 @@
+{
+ "paper_folds": {
+  "type": "reading",
+  "text": "Mia has a few sheets of paper. A flat sheet is thin and bends easily. Mia folds the paper in different ways to make it stiff and strong.",
+  "translations": {
+   "uk": "У Мії є кілька аркушів паперу. Плаский аркуш тонкий і легко гнеться. Мія складає папір по-різному, щоб зробити його жорстким і міцним."
+  }
+ },
+ "paper_boat": {
+  "type": "reading",
+  "text": "Sam folds a boat from a sheet of paper. He wants it to float in a bowl of water for a long time.",
+  "translations": {
+   "uk": "Сашко складає кораблик з аркуша паперу. Він хоче, щоб кораблик довго плавав у мисці з водою."
+  }
+ }
+}

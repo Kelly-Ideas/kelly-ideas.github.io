@@ -1,0 +1,16 @@
+{
+ "pond_story": {
+  "type": "reading",
+  "text": "Mia and Tom walk to the frozen pond with Mia's dog. The ice looks hard and white. Tom wants to slide on it, but Mia says: \"Grandpa told me ice can be thick in one spot and thin a few steps away. We stay on the shore.\"",
+  "translations": {
+   "uk": "Мія й Том ідуть до замерзлого ставка з Міїним псом. Лід здається твердим і білим. Том хоче на ньому ковзатися, але Мія каже: «Дідусь казав, що лід буває товстим в одному місці й тонким за кілька кроків. Залишаймося на березі»."
+  }
+ },
+ "check_story": {
+  "type": "reading",
+  "text": "Ira hears a surprising fact from a friend and wants to tell the whole class. Then she remembers her teacher's words: \"Check a surprising fact before you share it. Look for a second place that says it.\"",
+  "translations": {
+   "uk": "Іра почула від друга дивовижний факт і хоче розповісти його всьому класу. Аж тут вона згадує слова вчительки: «Перш ніж ділитися дивовижним фактом, перевір його. Пошукай друге місце, де про це кажуть»."
+  }
+ }
+}

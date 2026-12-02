@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120">
+<g stroke="#64748b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+<line x1="4" y1="112" x2="236" y2="112" stroke="#94a3b8" stroke-width="3"/>
+<polygon points="149,77.3 172.7,77.2 159,94.7" fill="#f2c9a0"/>
+<polygon points="167.6,79.6 172.7,77.2 170.3,82.3" fill="#334155" stroke-width="1"/>
+<polygon points="115,93.3 149,77.3 164,86 159,94.7 125,110.7 130,102" fill="#f5c542"/>
+<line x1="125" y1="93.3" x2="159" y2="77.3" stroke-width="1.5"/>
+<polygon points="130,102 125,110.7 115,110.7 110,102 115,93.3 125,93.3" fill="#fbe08a"/>
+<circle cx="120" cy="102" r="4.4" fill="#f2c9a0" stroke-width="1.5"/>
+<circle cx="120" cy="102" r="1.6" fill="#334155" stroke="none"/>
+<g transform="translate(120 91.5) rotate(-7)">
+<rect x="-112" y="-11" width="224" height="11" rx="2" fill="#fde68a"/>
+<line x1="-105.3" y1="-11" x2="-105.3" y2="-5" stroke-width="1.5"/>
+<line x1="-92.1" y1="-11" x2="-92.1" y2="-7.5" stroke-width="1.5"/>
+<line x1="-79" y1="-11" x2="-79" y2="-5" stroke-width="1.5"/>
+<line x1="-65.8" y1="-11" x2="-65.8" y2="-7.5" stroke-width="1.5"/>
+<line x1="-52.6" y1="-11" x2="-52.6" y2="-5" stroke-width="1.5"/>
+<line x1="-39.5" y1="-11" x2="-39.5" y2="-7.5" stroke-width="1.5"/>
+<line x1="-26.3" y1="-11" x2="-26.3" y2="-5" stroke-width="1.5"/>
+<line x1="-13.2" y1="-11" x2="-13.2" y2="-7.5" stroke-width="1.5"/>
+<line x1="0" y1="-11" x2="0" y2="-3" stroke-width="1.5"/>
+<line x1="13.2" y1="-11" x2="13.2" y2="-7.5" stroke-width="1.5"/>
+<line x1="26.3" y1="-11" x2="26.3" y2="-5" stroke-width="1.5"/>
+<line x1="39.5" y1="-11" x2="39.5" y2="-7.5" stroke-width="1.5"/>
+<line x1="52.6" y1="-11" x2="52.6" y2="-5" stroke-width="1.5"/>
+<line x1="65.8" y1="-11" x2="65.8" y2="-7.5" stroke-width="1.5"/>
+<line x1="79" y1="-11" x2="79" y2="-5" stroke-width="1.5"/>
+<line x1="92.1" y1="-11" x2="92.1" y2="-7.5" stroke-width="1.5"/>
+<line x1="105.3" y1="-11" x2="105.3" y2="-5" stroke-width="1.5"/>
+<g transform="translate(-52.6 -11)" stroke-width="2.50">
+<path d="M-13 -7 L-13 -1 A13 4.5 0 0 0 13 -1 L13 -7 Z" fill="#d9a520" stroke-width="1.8"/>
+<path d="M-13 -13 L-13 -7 A13 4.5 0 0 0 13 -7 L13 -13 Z" fill="#d9a520" stroke-width="1.8"/>
+<ellipse cx="0" cy="-13" rx="13" ry="4.5" fill="#f5c542" stroke-width="1.8"/>
+</g>
+<g transform="translate(26.3 -11)" stroke-width="2.50">
+<path d="M-13 -7 L-13 -1 A13 4.5 0 0 0 13 -1 L13 -7 Z" fill="#d9a520" stroke-width="1.8"/>
+<ellipse cx="0" cy="-7" rx="13" ry="4.5" fill="#f5c542" stroke-width="1.8"/>
+</g>
+</g>
+</g>
+</svg>

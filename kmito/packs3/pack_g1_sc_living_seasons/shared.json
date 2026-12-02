@@ -1,0 +1,16 @@
+{
+ "winter_animals_note": {
+  "type": "reading",
+  "text": "Winter is cold, and there is little food. A hedgehog makes a nest of leaves and sleeps all winter. Many birds that eat flying bugs fly away to warm lands. The coat of some hares turns white for winter, like the snow.",
+  "translations": {
+   "uk": "Зима холодна, і їжі мало. Їжак робить гніздо з листя і спить усю зиму. Багато птахів, що їдять мушок, відлітають у теплі краї. Шубка деяких зайців на зиму стає білою, як сніг."
+  }
+ },
+ "plant_needs_note": {
+  "type": "reading",
+  "text": "A plant needs water, light and warmth. A seed waits in the soil until it is warm and wet, and then it sprouts. A green plant turns its leaves to the light.",
+  "translations": {
+   "uk": "Рослині потрібні вода, світло й тепло. Насінина чекає в ґрунті, доки стане тепло й волого, а тоді проростає. Зелена рослина повертає листя до світла."
+  }
+ }
+}

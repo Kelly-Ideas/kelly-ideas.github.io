@@ -1,0 +1,10 @@
+[
+{"set":"taste","type":"taste","items":[1012601,1012626,1012661]},
+{"set":"planet_quest","type":"quest","section":"s4","items":[1012661,1012662,1012663,1012665,1012667],"time":{"perItem":25}},
+{"set":"plan_quest","type":"quest","section":"s2","items":[1012626,1012627,1012633,1012634,1012638],"time":{"perItem":25}},
+{"set":"then_now_check","type":"test","section":"s5","items":[1012681,1012686,1012687,1012690,1012694,1012697],"pass":{"score":0.7}},
+{"set":"town_check","type":"test","section":"s3","items":[1012641,1012642,1012643,1012650,1012651,1012654,1012655,1012658],"pass":{"score":0.7}},
+{"set":"street_group","type":"group","section":"s3","items":[1012648,1012652,1012656],"stimulus":"mia_street","order":"fixed"},
+{"set":"gran_group","type":"group","section":"s5","items":[1012686,1012694,1012696],"stimulus":"gran_story","order":"fixed"},
+{"set":"globe_group","type":"group","section":"s4","items":[1012676,1012677,1012679],"stimulus":"globe_note","order":"fixed"}
+]

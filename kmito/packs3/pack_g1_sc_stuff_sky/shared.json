@@ -1,0 +1,16 @@
+{
+ "sound_note": {
+  "type": "reading",
+  "text": "Sound is made by something that shakes. A big shake makes a loud sound. A fast shake makes a high sound. In empty space there is no sound.",
+  "translations": {
+   "uk": "Звук робить те, що тремтить. Велике тремтіння дає гучний звук. Швидке тремтіння дає високий звук. У порожньому космосі звуку немає."
+  }
+ },
+ "sky_note": {
+  "type": "reading",
+  "text": "The Moon goes round the Earth. It has no light of its own: it bounces the light of the Sun. We can sometimes see it in the day. Stars are in the sky in the day too, but the bright sky hides them.",
+  "translations": {
+   "uk": "Місяць обертається навколо Землі. У нього немає свого світла: він відбиває світло Сонця. Іноді його видно вдень. Зорі на небі і вдень, але яскраве небо їх ховає."
+  }
+ }
+}

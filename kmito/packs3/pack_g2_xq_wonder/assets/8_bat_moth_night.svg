@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180">
+<g stroke="#64748b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M122 12 A18 18 0 1 0 122 48 A13.5 18 0 1 1 122 12 Z" fill="#fde68a"/>
+<polygon points="30,18 31.6,21.8 35.7,22.1 32.6,24.8 33.5,28.9 30,26.7 26.5,28.9 27.4,24.8 24.3,22.1 28.4,21.8" fill="#fcd34d" stroke-width="1.5"/><polygon points="210,24 211.6,27.8 215.7,28.1 212.6,30.8 213.5,34.9 210,32.7 206.5,34.9 207.4,30.8 204.3,28.1 208.4,27.8" fill="#fcd34d" stroke-width="1.5"/><polygon points="176,155 177.3,158.2 180.8,158.5 178.1,160.7 178.9,164 176,162.2 173.1,164 173.9,160.7 171.2,158.5 174.7,158.2" fill="#fcd34d" stroke-width="1.5"/><polygon points="36,155 37.3,158.2 40.8,158.5 38.1,160.7 38.9,164 36,162.2 33.1,164 33.9,160.7 31.2,158.5 34.7,158.2" fill="#fcd34d" stroke-width="1.5"/>
+<path d="M70 86 Q46 60 10 66 Q20 80 16 92 Q30 88 34 102 Q46 94 52 110 Q60 100 68 106 Z" fill="#6b5b95"/>
+<path d="M90 86 Q114 60 150 66 Q140 80 144 92 Q130 88 126 102 Q114 94 108 110 Q100 100 92 106 Z" fill="#6b5b95"/>
+<ellipse cx="80" cy="100" rx="13" ry="18" fill="#6b5b95"/>
+<path d="M70 80 L68 62 L77 74 Z M90 80 L92 62 L83 74 Z" fill="#6b5b95"/>
+<circle cx="80" cy="82" r="11" fill="#6b5b95"/>
+<circle cx="75.5" cy="80" r="2.6" fill="#f8fafc" stroke="none"/><circle cx="84.5" cy="80" r="2.6" fill="#f8fafc" stroke="none"/>
+<path d="M76 87 Q80 90 84 87" fill="none" stroke="#f8fafc" stroke-width="1.5"/>
+<path d="M196 98 Q178 76 168 90 Q170 104 194 106 Z M204 98 Q222 76 232 90 Q230 104 206 106 Z" fill="#e7d3b0"/>
+<path d="M194 108 Q176 112 180 126 Q192 128 198 112 Z M206 108 Q224 112 220 126 Q208 128 202 112 Z" fill="#d6a467"/>
+<ellipse cx="200" cy="106" rx="5" ry="15" fill="#8d5a3b"/>
+<path d="M198 92 Q192 80 186 78 M202 92 Q208 80 214 78" fill="none" stroke-width="1.5"/>
+<circle cx="180" cy="92" r="3" fill="#c0843e" stroke="none"/><circle cx="220" cy="92" r="3" fill="#c0843e" stroke="none"/>
+</g>
+</svg>

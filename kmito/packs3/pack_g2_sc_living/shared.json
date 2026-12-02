@@ -1,0 +1,16 @@
+{
+ "seed_sprout_note": {
+  "type": "reading",
+  "text": "A seed has a little store of food inside it. To sprout, it needs water and warmth. It does not need light yet: the young sprout needs light later, when its leaves come up.",
+  "translations": {
+   "uk": "У насінині є невеликий запас їжі. Щоб прорости, їй потрібні вода й тепло. Світло їй ще не потрібне: його потребує паросток пізніше, коли з'являться листки."
+  }
+ },
+ "seeds_travel_note": {
+  "type": "reading",
+  "text": "A plant cannot walk, but its seeds can travel. Some have fluffy parachutes and fly on the wind. Some have tiny hooks and ride on fur and socks. Some hide in berries: a bird eats a berry, and later the seed drops out far away.",
+  "translations": {
+   "uk": "Рослина не вміє ходити, але її насіння мандрує. Одне має пухнасті парашутики, і його несе вітер. Інше має крихітні гачки й їде на хутрі чи шкарпетках. А ще інше ховається в ягодах: птах з'їдає ягоду, і згодом насінина випадає далеко звідти."
+  }
+ }
+}

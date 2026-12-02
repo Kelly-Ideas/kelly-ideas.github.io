@@ -1,0 +1,8 @@
+[
+{"set":"taste","type":"taste","items":[1031613,1031615,1031616]},
+{"set":"plants_group","type":"group","section":"s1","items":[1031613,1031615,1031616],"stimulus":"plants_water_note","order":"fixed"},
+{"set":"food_chain_quest","type":"quest","section":"s3","items":[1031646,1031651,1031653,1031654,1031655],"time":{"perItem":25}},
+{"set":"animals_check","type":"test","section":"s2","items":[1031621,1031623,1031627,1031629,1031639,1031641,1031642,1031643],"pass":{"score":0.7}},
+{"set":"fossils_group","type":"group","section":"s5","items":[1031685,1031687,1031688],"stimulus":"fossil_clues_note","order":"fixed"},
+{"set":"muscles_group","type":"group","section":"s4","items":[1031673,1031674,1031675],"stimulus":"bones_muscles_note","order":"fixed"}
+]

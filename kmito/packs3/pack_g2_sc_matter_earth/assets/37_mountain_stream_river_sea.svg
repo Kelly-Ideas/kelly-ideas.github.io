@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180">
+<g stroke="#64748b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M0 150 Q80 140 160 146 L176 146 L176 178 L0 178 Z" fill="#86efac"/>
+<path d="M168 134 Q190 128 204 132 Q220 126 240 130 L240 178 L160 178 Q172 156 168 134 Z" fill="#3b82f6"/>
+<path d="M186 146 Q192 142 198 146 M212 156 Q218 152 224 156" fill="none" stroke="#bfdbfe" stroke-width="2"/>
+<path d="M4 154 L58 52 L118 154 Z" fill="#a8a29e"/>
+<path d="M44 78 L58 52 L72 78 L65 74 L58 80 L51 74 Z" fill="#f8fafc"/>
+<path d="M64 84 Q78 100 74 114 Q70 128 92 140 Q104 147 112 150" fill="none" stroke="#3b82f6" stroke-width="3"/>
+<path d="M108 146 Q140 142 170 136 L172 150 Q140 156 110 156 Z" fill="#60a5fa"/>
+<path d="M27.4 36.8 Q16.6 36.8 20.2 26 Q22 15.2 36.4 17 Q41.8 2.6 58 6.2 Q72.4 -1 81.4 15.2 Q97.6 15.2 95.8 27.8 Q95.8 36.8 86.8 36.8 Z" fill="#cbd5e1"/>
+<line x1="34" y1="42" x2="29" y2="56" stroke="#60a5fa" stroke-width="2.2"/>
+<line x1="48" y1="42" x2="43" y2="56" stroke="#60a5fa" stroke-width="2.2"/>
+<line x1="62" y1="42" x2="57" y2="56" stroke="#60a5fa" stroke-width="2.2"/>
+<line x1="76" y1="42" x2="71" y2="56" stroke="#60a5fa" stroke-width="2.2"/>
+</g>
+</svg>

@@ -1,0 +1,7 @@
+[
+{"set":"taste","type":"taste","items":[1033001,1033003,1033007]},
+{"set":"safety_quest","type":"quest","section":"s3","items":[1033044,1033045,1033047,1033049,1033051],"time":{"perItem":20}},
+{"set":"money_test","type":"test","section":"s1","items":[1033001,1033003,1033006,1033008,1033009,1033015,1033018],"pass":{"score":0.7}},
+{"set":"pond_group","type":"group","section":"s3","items":[1033051,1033052,1033056],"stimulus":"pond_story","order":"fixed"},
+{"set":"check_group","type":"group","section":"s5","items":[1033088,1033089,1033090],"stimulus":"check_story","order":"fixed"}
+]

@@ -1,0 +1,16 @@
+{
+ "shop_story": {
+  "type": "reading",
+  "text": "Mia has 10 coins. She goes to the shop. A 🍎 costs 3 and a 🍌 costs 4.",
+  "translations": {
+   "uk": "У Міі є 10 монет. Вона йде до магазину. 🍎 коштує 3, а 🍌 коштує 4."
+  }
+ },
+ "tablet_story": {
+  "type": "reading",
+  "text": "Sam plays a game on a tablet. His grown-up set a timer ⏰. A pop-up says: You won a prize!",
+  "translations": {
+   "uk": "Сашко грає на планшеті. Дорослий поставив таймер ⏰. Спливає вікно: Ти виграв приз!"
+  }
+ }
+}

@@ -1,0 +1,8 @@
+[
+{"set":"taste","type":"taste","items":[1012402,1012451,1012463]},
+{"set":"order_quest","type":"quest","section":"s1","items":[1012401,1012402,1012404,1012407,1012410],"time":{"perItem":20}},
+{"set":"routes_quest","type":"quest","section":"s2","items":[1012435,1012436,1012437,1012438,1012439],"time":{"perItem":30}},
+{"set":"bugs_quest","type":"quest","section":"s3","items":[1012447,1012451,1012452,1012455,1012458],"time":{"perItem":25}},
+{"set":"repeat_check","type":"test","section":"s4","items":[1012461,1012463,1012465,1012467,1012468,1012469,1012475,1012478],"pass":{"score":0.7}},
+{"set":"sort_check","type":"test","section":"s5","items":[1012481,1012483,1012485,1012487,1012489,1012491,1012493,1012497],"pass":{"score":0.7}}
+]

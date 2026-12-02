@@ -1,0 +1,7 @@
+[
+{"set":"taste","type":"taste","items":[1021814,1021815,1021816]},
+{"set":"shadows_quest","type":"quest","section":"s5","items":[1021873,1021874,1021875,1021876,1021877],"time":{"perItem":25}},
+{"set":"water_check","type":"test","section":"s3","items":[1021843,1021844,1021845,1021846,1021847,1021848,1021852],"pass":{"score":0.7}},
+{"set":"moon_group","type":"group","section":"s5","items":[1021872,1021879,1021880],"stimulus":"moon_note","order":"fixed"},
+{"set":"magnet_group","type":"group","section":"s6","items":[1021889,1021895,1021896],"stimulus":"magnet_note","order":"fixed"}
+]

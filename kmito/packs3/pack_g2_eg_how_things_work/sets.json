@@ -1,0 +1,7 @@
+[
+{"set":"taste","type":"taste","items":[1022001,1022002,1022004]},
+{"set":"ramps_quest","type":"quest","section":"s3","items":[1022037,1022040,1022041,1022042,1022048],"time":{"perItem":25}},
+{"set":"shapes_check","type":"test","section":"s2","items":[1022019,1022021,1022023,1022026,1022028,1022029,1022032],"pass":{"score":0.7}},
+{"set":"flashlight_group","type":"group","section":"s4","items":[1022055,1022057,1022058,1022059],"stimulus":"flashlight_note","order":"fixed"},
+{"set":"bike_group","type":"group","section":"s6","items":[1022089,1022092,1022093],"stimulus":"bike_story","order":"fixed"}
+]

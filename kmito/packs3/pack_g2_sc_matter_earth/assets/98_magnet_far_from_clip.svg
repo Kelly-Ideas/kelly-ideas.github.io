@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180">
+<g stroke="#64748b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+<rect x="22" y="148" width="10" height="30" fill="#c0843e"/><rect x="208" y="148" width="10" height="30" fill="#c0843e"/>
+<path d="M12 112 L228 112 L236 138 L4 138 Z" fill="#e7c9a0"/>
+<rect x="4" y="138" width="232" height="10" fill="#c0843e"/>
+<g transform="rotate(-90 52 104)"><path d="M24,110 V94 a28,28 0 0 1 56,0 V110 H64 V94 a12,12 0 0 0 -24,0 V110 z" fill="#ef4444"/><rect x="24" y="100" width="16" height="12" fill="#cbd5e1"/><rect x="64" y="100" width="16" height="12" fill="#cbd5e1"/></g>
+<path d="M195.6 128.4 L214.8 128.4 Q219.6 128.4 219.6 124.8 Q219.6 121.2 214.8 121.2 L190.8 121.2 Q186 121.2 186 126.6 Q186 132 190.8 132 L218.4 132 Q223.2 132 223.2 126.6 Q223.2 117.6 217.2 117.6 L200.4 117.6" fill="none" stroke="#64748b" stroke-width="5"/>
+<path d="M195.6 128.4 L214.8 128.4 Q219.6 128.4 219.6 124.8 Q219.6 121.2 214.8 121.2 L190.8 121.2 Q186 121.2 186 126.6 Q186 132 190.8 132 L218.4 132 Q223.2 132 223.2 126.6 Q223.2 117.6 217.2 117.6 L200.4 117.6" fill="none" stroke="#cbd5e1" stroke-width="2.4"/>
+</g>
+</svg>

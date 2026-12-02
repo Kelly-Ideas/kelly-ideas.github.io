@@ -1,0 +1,59 @@
+{
+  "format": 3,
+  "id": "pack_teens_14_17_iq_olympiad",
+  "version": "2.1.0",
+  "status": "live",
+  "inApp": true,
+  "subject": "MIX",
+  "audience": {
+    "age": "AGES_14_17"
+  },
+  "languages": {
+    "text": [
+      "en",
+      "de",
+      "uk"
+    ],
+    "fallback": true
+  },
+  "defaults": {
+    "kinds": [
+      "choice"
+    ],
+    "skill": "MATH",
+    "scoring": "all"
+  },
+  "sections": [
+    {
+      "id": "s1"
+    },
+    {
+      "id": "s2"
+    },
+    {
+      "id": "s3"
+    },
+    {
+      "id": "s4"
+    },
+    {
+      "id": "s5"
+    },
+    {
+      "id": "s6"
+    }
+  ],
+  "features": {
+    "taste": {
+      "set": "taste"
+    }
+  },
+  "look": {
+    "accent": "category/math",
+    "accentHex": "#8B5CF6",
+    "icon": "math"
+  },
+  "credits": {
+    "author": "Kmito Olympiad Prep"
+  }
+}

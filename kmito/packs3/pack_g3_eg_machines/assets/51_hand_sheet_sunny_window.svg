@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180">
+<g stroke="#64748b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+<rect x="20" y="6" width="200" height="150" rx="4" fill="#e2e8f0"/>
+<rect x="30" y="16" width="85" height="60" fill="#bae6fd"/><rect x="125" y="16" width="85" height="60" fill="#bae6fd"/>
+<rect x="30" y="86" width="85" height="60" fill="#bae6fd"/><rect x="125" y="86" width="85" height="60" fill="#bae6fd"/>
+<circle cx="180" cy="42" r="14" fill="#facc15"/>
+<path d="M180 20 L180 15 M180 64 L180 69 M158 42 L153 42 M202 42 L207 42 M165 27 L161 23 M195 27 L199 23 M165 57 L161 61 M195 57 L199 61" stroke="#eab308" stroke-width="2.5"/>
+<path d="M44 62 Q44 52 54 54 Q58 44 68 50 Q78 48 78 58 Q86 60 82 66 L46 66 Q40 66 44 62 Z" fill="#f8fafc" stroke-width="2"/>
+<rect x="20" y="156" width="200" height="8" rx="2" fill="#cbd5e1"/>
+<polygon points="70,52 166,46 172,140 76,146" fill="#fef9c3"/>
+<line x1="120.5" y1="49" x2="124" y2="143" stroke="#e5dca0" stroke-width="2"/>
+<line x1="73" y1="98" x2="169" y2="92" stroke="#e5dca0" stroke-width="2"/>
+<line x1="124" y1="170" x2="126" y2="178" stroke="#64748b" stroke-width="27"/>
+<line x1="124" y1="170" x2="126" y2="178" stroke="#3e7bfa" stroke-width="22"/>
+<path d="M108 150 Q106 136 116 134 L134 134 Q144 136 142 150 L140 168 Q138 176 130 176 L118 176 Q110 176 109 168 Z" fill="#f2c9a0"/>
+<path d="M118 141 Q117 128 124 128 Q131 128 130 141 Z" fill="#f2c9a0" stroke-width="2"/>
+</g>
+</svg>

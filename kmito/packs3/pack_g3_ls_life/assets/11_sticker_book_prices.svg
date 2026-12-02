@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180">
+<g stroke="#64748b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+<line x1="4" y1="172" x2="236" y2="172" stroke-width="2"/>
+<path d="M16 76 L88 76 L88 131.2 L71.2 148 L16 148 Z" fill="#e0f2fe"/>
+<path d="M88 131.2 L73.6 133.6 L71.2 148 Z" fill="#bae6fd" stroke-width="2"/>
+<path d="M52 88 L59.1 104.7 L77.1 106.2 L63.4 118.1 L67.5 135.8 L52 126.4 L36.5 135.8 L40.6 118.1 L26.9 106.2 L44.9 104.7 Z" fill="#fde047"/>
+<path d="M42.9 32 L52 76" fill="none" stroke-width="1.5"/>
+<path d="M34.9 32 L45.9 18 L66.1 18 Q69.1 18 69.1 21 L69.1 43 Q69.1 46 66.1 46 L45.9 46 Z" fill="#fef9c3"/>
+<circle cx="42.9" cy="32" r="2.3" fill="#f8fafc" stroke-width="1.5"/>
+<path d="M53.3 28.2 C53.7 23.8 60.7 23.8 60.7 29.0 C60.7 32.8 55.4 35.0 53.0 39.5 L61.1 39.5" fill="none" stroke="#334155" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="132" y="66" width="84" height="106" rx="4" fill="#f8fafc"/>
+<rect x="132" y="66" width="78" height="106" rx="4" fill="#22c55e"/>
+<rect x="132" y="66" width="13.4" height="106" rx="3" fill="#15803d"/>
+<rect x="158.9" y="85.1" width="38.6" height="27.6" rx="3" fill="#fde68a" stroke-width="2"/>
+<path d="M158.9 131.7 L197.5 131.7 M158.9 142.3 L189.1 142.3" fill="none" stroke="#bfdbfe" stroke-width="3"/>
+<path d="M158.9 30 L174 66" fill="none" stroke-width="1.5"/>
+<path d="M150.9 30 L161.9 16 L194.1 16 Q197.1 16 197.1 19 L197.1 41 Q197.1 44 194.1 44 L161.9 44 Z" fill="#fef9c3"/>
+<circle cx="158.9" cy="30" r="2.3" fill="#f8fafc" stroke-width="1.5"/>
+<path d="M169.3 24.3 C171.3 21.8 176.7 22.2 176.5 26.2 C176.3 29.2 173.8 29.7 172.2 29.7 C174.7 29.7 177.1 30.8 177.1 33.8 C177.1 37.8 171.3 38.2 169.0 35.7 M187.9 23.2 C183.8 21.8 180.9 26.2 180.9 32.2 C180.9 36.0 182.5 37.5 185.0 37.5 C187.9 37.5 189.1 35.2 189.1 32.2 C189.1 28.8 187.5 27.4 185.2 27.4 C182.9 27.4 181.3 29.2 181.0 31.5" fill="none" stroke="#334155" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+
+</g>
+</svg>

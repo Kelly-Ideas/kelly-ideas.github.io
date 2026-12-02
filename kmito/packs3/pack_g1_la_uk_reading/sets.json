@@ -1,0 +1,9 @@
+[
+{"set":"taste","type":"taste","items":[1011401,1011421,1011482]},
+{"set":"word_cards_quest","type":"quest","section":"s1","items":[1011402,1011404,1011409,1011410,1011415],"time":{"perItem":25}},
+{"set":"riddles_quest","type":"quest","section":"s4","items":[1011469,1011470,1011471,1011472,1011474],"time":{"perItem":25}},
+{"set":"sentences_check","type":"test","section":"s2","items":[1011422,1011424,1011426,1011431,1011432,1011434,1011436],"pass":{"score":0.7}},
+{"set":"reading_check","type":"test","section":"s3","items":[1011441,1011442,1011444,1011446,1011449,1011455,1011458],"pass":{"score":0.7}},
+{"set":"sentence_group","type":"group","section":"s2","items":[1011431,1011432,1011436,1011437],"stimulus":"sentence_note","order":"fixed"},
+{"set":"who_where_group","type":"group","section":"s3","items":[1011441,1011442,1011443,1011444],"stimulus":"who_where_note","order":"fixed"}
+]

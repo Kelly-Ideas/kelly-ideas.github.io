@@ -1,0 +1,5 @@
+[
+{"set":"taste","type":"taste","items":[1020201,1020202,1020204]},
+{"set":"twos_fives_tens_quest","type":"quest","section":"s2","items":[1020219,1020220,1020221,1020223,1020225],"time":{"perItem":25}},
+{"set":"threes_fours_test","type":"test","section":"s3","items":[1020241,1020242,1020243,1020245,1020251,1020252,1020255,1020258],"pass":{"score":0.7}}
+]

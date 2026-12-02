@@ -1,0 +1,7 @@
+[
+{"set":"taste","type":"taste","items":[1042002,1042057,1042086]},
+{"set":"loop_quest","type":"quest","section":"s1","items":[1042002,1042005,1042013,1042019,1042022],"time":{"perItem":25}},
+{"set":"magnets_test","type":"test","section":"s2","items":[1042025,1042027,1042029,1042033,1042036,1042037,1042039],"pass":{"score":0.7}},
+{"set":"power_cut_group","type":"group","section":"s4","items":[1042067,1042068,1042069],"stimulus":"power_cut_note","order":"fixed"},
+{"set":"alarm_group","type":"group","section":"s5","items":[1042086,1042087,1042088],"stimulus":"door_alarm_note","order":"fixed"}
+]

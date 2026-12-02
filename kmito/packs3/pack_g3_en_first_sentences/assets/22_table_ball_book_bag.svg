@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180">
+<g stroke="#64748b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+<line x1="4" y1="172" x2="236" y2="172" stroke-width="2"/>
+<rect x="28" y="102" width="9" height="70" fill="#c0843e"/>
+<rect x="133" y="102" width="9" height="70" fill="#c0843e"/>
+<rect x="20" y="92" width="130" height="11" rx="3" fill="#d9a066"/>
+<g id="part-ball">
+<circle cx="84" cy="76" r="15" fill="#ffffff"/>
+</g>
+<path d="M84 69 L90.7 73.8 L88.1 81.7 L79.9 81.7 L77.3 73.8 Z" fill="#26282c" stroke-width="1.5"/>
+<path d="M84 69 L84 61 M90.7 73.8 L98 71 M88.1 81.7 L93 89 M79.9 81.7 L75 89 M77.3 73.8 L70 71" fill="none" stroke-width="1.5"/>
+<g id="part-book">
+<rect x="58" y="150" width="54" height="22" rx="2" fill="#ffffff"/>
+<rect x="56" y="144" width="58" height="8" rx="2" fill="#e5484d"/>
+<rect x="56" y="152" width="6" height="20" fill="#e5484d"/>
+</g>
+<path d="M66 158 L108 158 M66 164 L108 164" fill="none" stroke-width="1.5"/>
+<path d="M178 118 Q198 84 218 118" fill="none" stroke="#8d5a3b" stroke-width="5"/>
+<g id="part-pencil">
+<rect x="178" y="58" width="34" height="62" fill="#000" fill-opacity="0" stroke="none"/>
+<path d="M188 124 L192 78 L202 79 L198 125 Z" fill="#f5c400"/>
+<path d="M192 78 L198 62 L202 79 Z" fill="#f3dcc0"/>
+</g>
+<path d="M196.4 68 L198 62 L199.7 68.2 Z" fill="#26282c" stroke-width="1.2"/>
+<path d="M166 118 L230 118 L224 172 L172 172 Z" fill="#8e4ec6"/>
+<path d="M180 132 L216 132" fill="none" stroke="#ffffff" stroke-width="2"/>
+</g>
+</svg>

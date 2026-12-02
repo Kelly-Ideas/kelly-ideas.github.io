@@ -1,0 +1,16 @@
+{
+ "bike_note": {
+  "type": "reading",
+  "text": "A bike turns the push of your feet into rolling. The pedals turn a toothed front gear. A chain carries the turn to a toothed gear at the back, and the back wheel turns with it. To stop, a brake lever pulls a cable, and rubber pads press on the wheel rim.",
+  "translations": {
+   "uk": "Велосипед перетворює силу твоїх ніг на рух. Педалі крутять передню зірочку із зубцями. Ланцюг передає оберт задній зірочці, і заднє колесо крутиться разом із нею. Щоб зупинитися, ручка гальма тягне трос, і гумові колодки притискаються до обода колеса."
+  }
+ },
+ "design_loop": {
+  "type": "reading",
+  "text": "Engineers solve a problem in a loop. First they find the need: who needs what. Then they think of ideas, build one and test it. A test that fails is useful: it shows what to fix. Then they test again.",
+  "translations": {
+   "uk": "Інженери розв'язують задачу по колу. Спершу з'ясовують потребу: кому що потрібно. Далі придумують ідеї, будують одну й випробовують. Невдале випробування корисне: воно показує, що виправити. Потім випробовують знову."
+  }
+ }
+}

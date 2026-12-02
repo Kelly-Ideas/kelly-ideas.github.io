@@ -1,0 +1,6 @@
+[
+{"set":"taste","type":"taste","items":[1060621,1060631,1060661]},
+{"set":"mate_quest","type":"quest","section":"s2","items":[1060622,1060625,1060629,1060632,1060636],"time":{"perItem":25}},
+{"set":"tactics_test","type":"test","section":"s3","items":[1060642,1060645,1060648,1060651,1060654,1060657,1060659],"pass":{"score":0.7}},
+{"set":"mate2_test","type":"test","section":"s4","items":[1060661,1060664,1060667,1060670,1060673,1060676,1060679],"pass":{"score":0.7}}
+]

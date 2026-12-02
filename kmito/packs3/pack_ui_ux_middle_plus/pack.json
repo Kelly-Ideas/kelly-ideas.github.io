@@ -1,0 +1,36 @@
+{
+  "format": 3,
+  "id": "pack_ui_ux_middle_plus",
+  "version": "1.0.3",
+  "status": "live",
+  "inApp": true,
+  "subject": "DESIGN",
+  "audience": {
+    "age": "ADULTS_PRO"
+  },
+  "languages": {
+    "text": [
+      "en",
+      "uk"
+    ],
+    "card": [
+      "de"
+    ],
+    "fallback": true
+  },
+  "defaults": {
+    "kinds": [
+      "choice"
+    ],
+    "skill": "DESIGN",
+    "scoring": "all"
+  },
+  "look": {
+    "accent": "category/coding",
+    "accentHex": "#0EA5E9",
+    "icon": "palette"
+  },
+  "credits": {
+    "author": "Kmito Product Design Lab"
+  }
+}

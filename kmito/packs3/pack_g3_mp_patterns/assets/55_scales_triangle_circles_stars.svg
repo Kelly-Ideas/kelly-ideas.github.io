@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180">
+<g stroke="#64748b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+<line x1="72" y1="88" x2="168" y2="88" stroke-width="2"/>
+<polygon points="88.8,88 151.2,88 137.2,81.7 102.8,81.7" fill="#94a3b8"/>
+<rect x="116.4" y="63" width="7.2" height="18.7" fill="#cbd5e1"/>
+<polygon points="58.8,66 181.2,66 181.2,60 58.8,60" fill="#94a3b8"/>
+<circle cx="120" cy="63" r="3.9" fill="#fbbf24"/>
+<line x1="58.8" y1="63" x2="58.8" y2="59.4"/>
+<path d="M6 56.2 L111.6 56.2 Q107.6 59.4 97.6 59.4 L20 59.4 Q10 59.4 6 56.2 Z" fill="#e2e8f0"/>
+<polygon points="58.8,29.1 72.3,55.5 45.3,55.5" fill="#ef4444" stroke="#64748b" stroke-width="2.5"/>
+<line x1="181.2" y1="63" x2="181.2" y2="59.4"/>
+<path d="M128.4 56.2 L234 56.2 Q230 59.4 220 59.4 L142.4 59.4 Q132.4 59.4 128.4 56.2 Z" fill="#e2e8f0"/>
+<circle cx="168.3" cy="44.5" r="11.6" fill="#3b82f6" stroke="#64748b" stroke-width="2.5"/>
+<circle cx="194.1" cy="44.5" r="11.6" fill="#3b82f6" stroke="#64748b" stroke-width="2.5"/>
+<line x1="72" y1="178" x2="168" y2="178" stroke-width="2"/>
+<polygon points="88.8,178 151.2,178 137.2,171.7 102.8,171.7" fill="#94a3b8"/>
+<rect x="116.4" y="153" width="7.2" height="18.7" fill="#cbd5e1"/>
+<polygon points="58.8,156 181.2,156 181.2,150 58.8,150" fill="#94a3b8"/>
+<circle cx="120" cy="153" r="3.9" fill="#fbbf24"/>
+<line x1="58.8" y1="153" x2="58.8" y2="149.4"/>
+<path d="M6 146.2 L111.6 146.2 Q107.6 149.4 97.6 149.4 L20 149.4 Q10 149.4 6 146.2 Z" fill="#e2e8f0"/>
+<circle cx="58.8" cy="134.5" r="11.6" fill="#3b82f6" stroke="#64748b" stroke-width="2.5"/>
+<line x1="181.2" y1="153" x2="181.2" y2="149.4"/>
+<path d="M128.4 146.2 L234 146.2 Q230 149.4 220 149.4 L142.4 149.4 Q132.4 149.4 128.4 146.2 Z" fill="#e2e8f0"/>
+<polygon points="147.3,116.2 151.3,126.5 162.5,127 153.8,133.9 156.7,144.5 147.3,138.5 138,144.5 140.9,133.9 132.2,127 143.3,126.5" fill="#facc15" stroke="#64748b" stroke-width="2.2"/>
+<polygon points="181.2,116.2 185.2,126.5 196.4,127 187.6,133.9 190.6,144.5 181.2,138.5 171.8,144.5 174.8,133.9 166,127 177.2,126.5" fill="#facc15" stroke="#64748b" stroke-width="2.2"/>
+<polygon points="215.1,116.2 219.1,126.5 230.2,127 221.5,133.9 224.4,144.5 215.1,138.5 205.7,144.5 208.6,133.9 199.9,127 211.1,126.5" fill="#facc15" stroke="#64748b" stroke-width="2.2"/>
+</g></svg>

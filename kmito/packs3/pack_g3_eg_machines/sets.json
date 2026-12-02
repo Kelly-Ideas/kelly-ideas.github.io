@@ -1,0 +1,7 @@
+[
+{"set":"taste","type":"taste","items":[1032001,1032006,1032007]},
+{"set":"materials_quest","type":"quest","section":"s3","items":[1032049,1032050,1032052,1032054,1032058],"time":{"perItem":25}},
+{"set":"structures_test","type":"test","section":"s2","items":[1032022,1032024,1032025,1032027,1032034,1032036,1032038],"pass":{"score":0.7}},
+{"set":"bike_group","type":"group","section":"s4","items":[1032062,1032064,1032065,1032066],"stimulus":"bike_note","order":"fixed"},
+{"set":"loop_group","type":"group","section":"s5","items":[1032092,1032093,1032096],"stimulus":"design_loop","order":"fixed"}
+]

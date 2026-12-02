@@ -1,0 +1,7 @@
+[
+{"set":"taste","type":"taste","items":[1020001,1020003,1020004]},
+{"set":"tens_quest","type":"quest","section":"s1","items":[1020003,1020014,1020015,1020016],"time":{"perItem":25}},
+{"set":"tens_check","type":"test","section":"s1","items":[1020001,1020003,1020014,1020015,1020016],"pass":{"score":0.7}},
+{"set":"crossing_quest","type":"quest","section":"s4","items":[1020055,1020059,1020067,1020068,1020057],"time":{"perItem":30}},
+{"set":"crossing_check","type":"test","section":"s4","items":[1020056,1020058,1020060,1020062,1020066,1020069,1020071,1020073],"pass":{"score":0.7}}
+]

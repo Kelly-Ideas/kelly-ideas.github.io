@@ -1,0 +1,5 @@
+[
+{"set":"taste","type":"taste","items":[1020401,1020404,1020407]},
+{"set":"money_quest","type":"quest","section":"s3","items":[1020439,1020441,1020442,1020451,1020454],"time":{"perItem":25}},
+{"set":"time_check","type":"test","section":"s2","items":[1020421,1020422,1020430,1020431,1020434,1020437,1020438],"pass":{"score":0.7}}
+]

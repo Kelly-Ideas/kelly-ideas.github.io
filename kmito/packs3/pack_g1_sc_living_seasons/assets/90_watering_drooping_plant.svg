@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180">
+<g stroke="#64748b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M4 172L236 172" fill="none" stroke-width="2"/>
+<path d="M150 124Q146 66 162 44Q176 30 184 56" fill="none" stroke="#5a8f3a" stroke-width="4"/>
+<path d="M149 92Q139 86 133 94" fill="none" stroke="#5a8f3a"/>
+<path d="M133 94Q117.6 106.1 126.8 123.3Q142.2 111.3 133 94Z" fill="#a3b85a" stroke-width="1.5"/>
+<path d="M149 92Q159 86 165 94" fill="none" stroke="#5a8f3a"/>
+<path d="M165 94Q155.8 111.3 171.2 123.3Q180.4 106.1 165 94Z" fill="#a3b85a" stroke-width="1.5"/>
+<path d="M153 66Q143 60 137 68" fill="none" stroke="#5a8f3a"/>
+<path d="M137 68Q121.6 80.1 130.8 97.3Q146.2 85.3 137 68Z" fill="#a3b85a" stroke-width="1.5"/>
+<path d="M153 66Q163 60 169 68" fill="none" stroke="#5a8f3a"/>
+<path d="M169 68Q159.8 85.3 175.2 97.3Q184.4 80.1 169 68Z" fill="#a3b85a" stroke-width="1.5"/>
+<path d="M184 56Q172.7 66.9 181.5 79.9Q192.8 69 184 56Z" fill="#a3b85a" stroke-width="1.5"/>
+<path d="M124 136L176 136L170 172L130 172Z" fill="#d97745"/>
+<rect x="118" y="126" width="64" height="14" rx="3" fill="#e08a58"/>
+<path d="M122 126Q150 112 178 126Z" fill="#d6b98c" stroke-width="2"/>
+<path d="M126 125L132 121L138 123L142 119M158 119L163 123L169 121L174 125" fill="none" stroke="#8d5a3b" stroke-width="1.8"/>
+<path d="M34 54L84 40L94 82L44 96Z" fill="#3b82f6"/>
+<path d="M84 50L130 22L134 28L90 62Z" fill="#3b82f6"/>
+<path d="M128 16L140 24L134 32L124 26Z" fill="#2563eb" stroke-width="2"/>
+<path d="M44 52Q40 26 66 24Q82 24 82 42" fill="none" stroke-width="7"/>
+<path d="M44 52Q40 26 66 24Q82 24 82 42" fill="none" stroke="#3b82f6" stroke-width="3"/>
+<path d="M138 42Q135 47 138 49Q141 47 138 42Z" fill="#93c5fd" stroke-width="1.2"/>
+<path d="M144 56Q141 61 144 63Q147 61 144 56Z" fill="#93c5fd" stroke-width="1.2"/>
+<path d="M136 64Q133 69 136 71Q139 69 136 64Z" fill="#93c5fd" stroke-width="1.2"/>
+<path d="M146 74Q143 79 146 81Q149 79 146 74Z" fill="#93c5fd" stroke-width="1.2"/>
+<path d="M140 86Q137 91 140 93Q143 91 140 86Z" fill="#93c5fd" stroke-width="1.2"/>
+</g>
+</svg>

@@ -1,0 +1,7 @@
+[
+{"set":"taste","type":"taste","items":[1011801,1011802,1011803]},
+{"set":"senses_quest","type":"quest","section":"s3","items":[1011853,1011855,1011856,1011857,1011858],"time":{"perItem":25}},
+{"set":"seasons_check","type":"test","section":"s4","items":[1011861,1011862,1011867,1011869,1011873,1011874,1011876,1011879],"pass":{"score":0.7}},
+{"set":"winter_group","type":"group","section":"s4","items":[1011873,1011874,1011875],"stimulus":"winter_animals_note","order":"fixed"},
+{"set":"plants_group","type":"group","section":"s5","items":[1011894,1011895,1011896,1011898],"stimulus":"plant_needs_note","order":"fixed"}
+]

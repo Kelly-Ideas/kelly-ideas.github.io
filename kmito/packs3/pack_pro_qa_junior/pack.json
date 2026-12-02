@@ -1,0 +1,49 @@
+{
+  "format": 3,
+  "id": "pack_pro_qa_junior",
+  "version": "1.1.1",
+  "status": "live",
+  "inApp": true,
+  "subject": "CODING",
+  "audience": {
+    "age": "ADULTS_PRO"
+  },
+  "languages": {
+    "text": [
+      "en",
+      "uk"
+    ],
+    "fallback": false
+  },
+  "defaults": {
+    "skill": "CODING",
+    "scoring": "all"
+  },
+  "sections": [
+    {
+      "id": "s1"
+    },
+    {
+      "id": "s2"
+    },
+    {
+      "id": "s3"
+    },
+    {
+      "id": "s4"
+    },
+    {
+      "id": "s5"
+    },
+    {
+      "id": "s6"
+    }
+  ],
+  "look": {
+    "accent": "category/coding",
+    "icon": "coding"
+  },
+  "credits": {
+    "author": "Kmito library"
+  }
+}

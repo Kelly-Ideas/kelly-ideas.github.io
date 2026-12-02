@@ -1,0 +1,16 @@
+{
+ "power_cut_note": {
+  "type": "reading",
+  "text": "One windy evening, the power goes off in the whole street for a few hours. Everything that takes electricity from the wires stops. Things with their own store of energy, such as batteries or a wound spring, keep going for a while.",
+  "translations": {
+   "uk": "Одного вітряного вечора на всій вулиці на кілька годин зникає електрика. Усе, що бере електрику з дротів, зупиняється. А речі з власним запасом енергії, як-от батарейками чи закрученою пружиною, ще якийсь час працюють."
+  }
+ },
+ "door_alarm_note": {
+  "type": "reading",
+  "text": "Sasha builds a door alarm. A magnet goes on the door, and a magnet switch on the frame right next to it. While the door is shut, the magnet holds the switch open. When the door opens, the magnet moves away, the switch closes the loop, and a buzzer sounds.",
+  "translations": {
+   "uk": "Сашко збирає сигналізацію для дверей. Магніт кріпиться на дверях, а магнітний вимикач — на рамі поруч із ним. Поки двері зачинені, магніт тримає вимикач розімкненим. Коли двері відчиняються, магніт відходить, вимикач замикає коло, і звучить зумер."
+  }
+ }
+}

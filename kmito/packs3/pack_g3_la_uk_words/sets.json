@@ -1,0 +1,5 @@
+[
+{"set":"taste","type":"taste","items":[1031217,1031220,1031229]},
+{"set":"spelling_quest","type":"quest","section":"s3","items":[1031247,1031250,1031252,1031256,1031260],"time":{"perItem":25}},
+{"set":"structure_test","type":"test","section":"s1","items":[1031207,1031208,1031210,1031211,1031213,1031215,1031218],"pass":{"score":0.7}}
+]

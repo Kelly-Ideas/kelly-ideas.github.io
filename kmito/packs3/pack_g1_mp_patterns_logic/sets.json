@@ -1,0 +1,8 @@
+[
+{"set":"taste","type":"taste","items":[1010611,1010627,1010655]},
+{"set":"growing_quest","type":"quest","section":"s1","items":[1010611,1010612,1010613,1010614,1010615],"time":{"perItem":20}},
+{"set":"line_quest","type":"quest","section":"s3","items":[1010649,1010650,1010651,1010655,1010656],"time":{"perItem":25}},
+{"set":"route_quest","type":"quest","section":"s5","items":[1010696,1010697,1010698,1010699,1010700],"time":{"perItem":30}},
+{"set":"odd_check","type":"test","section":"s2","items":[1010621,1010622,1010627,1010628,1010629,1010633,1010634,1010635],"pass":{"score":0.7}},
+{"set":"rules_check","type":"test","section":"s4","items":[1010661,1010662,1010667,1010668,1010671,1010672,1010675,1010676],"pass":{"score":0.7}}
+]

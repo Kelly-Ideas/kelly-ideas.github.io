@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+<g stroke="#64748b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+<rect x="4" y="12" width="232" height="136" rx="10" fill="#e8c39e"/>
+<path d="M25 54 L14 45 L14 63 Z" fill="#f472b6"/>
+<path d="M47 54 L58 45 L58 63 Z" fill="#f472b6"/>
+<ellipse cx="36" cy="54" rx="13" ry="10" fill="#f472b6"/>
+<path d="M32 45 Q39 54 32 63 M40 45 Q47 54 40 63" fill="none" stroke="#fbcfe8" stroke-width="2.6"/>
+<path d="M81 54 L70 45 L70 63 Z" fill="#f472b6"/>
+<path d="M103 54 L114 45 L114 63 Z" fill="#f472b6"/>
+<ellipse cx="92" cy="54" rx="13" ry="10" fill="#f472b6"/>
+<path d="M88 45 Q95 54 88 63 M96 45 Q103 54 96 63" fill="none" stroke="#fbcfe8" stroke-width="2.6"/>
+<path d="M137 54 L126 45 L126 63 Z" fill="#f472b6"/>
+<path d="M159 54 L170 45 L170 63 Z" fill="#f472b6"/>
+<ellipse cx="148" cy="54" rx="13" ry="10" fill="#f472b6"/>
+<path d="M144 45 Q151 54 144 63 M152 45 Q159 54 152 63" fill="none" stroke="#fbcfe8" stroke-width="2.6"/>
+<path d="M193 54 L182 45 L182 63 Z" fill="#f472b6"/>
+<path d="M215 54 L226 45 L226 63 Z" fill="#f472b6"/>
+<ellipse cx="204" cy="54" rx="13" ry="10" fill="#f472b6"/>
+<path d="M200 45 Q207 54 200 63 M208 45 Q215 54 208 63" fill="none" stroke="#fbcfe8" stroke-width="2.6"/>
+<path d="M25 106 L14 97 L14 115 Z" fill="#f472b6"/>
+<path d="M47 106 L58 97 L58 115 Z" fill="#f472b6"/>
+<ellipse cx="36" cy="106" rx="13" ry="10" fill="#f472b6"/>
+<path d="M32 97 Q39 106 32 115 M40 97 Q47 106 40 115" fill="none" stroke="#fbcfe8" stroke-width="2.6"/>
+<path d="M81 106 L70 97 L70 115 Z" fill="#f472b6"/>
+<path d="M103 106 L114 97 L114 115 Z" fill="#f472b6"/>
+<ellipse cx="92" cy="106" rx="13" ry="10" fill="#f472b6"/>
+<path d="M88 97 Q95 106 88 115 M96 97 Q103 106 96 115" fill="none" stroke="#fbcfe8" stroke-width="2.6"/>
+<path d="M137 106 L126 97 L126 115 Z" fill="#f472b6"/>
+<path d="M159 106 L170 97 L170 115 Z" fill="#f472b6"/>
+<ellipse cx="148" cy="106" rx="13" ry="10" fill="#f472b6"/>
+<path d="M144 97 Q151 106 144 115 M152 97 Q159 106 152 115" fill="none" stroke="#fbcfe8" stroke-width="2.6"/>
+</g>
+</svg>

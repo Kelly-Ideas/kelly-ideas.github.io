@@ -1,0 +1,16 @@
+{
+ "park_note": {
+  "type": "reading",
+  "text": "It is midday in the park. The sun is high and hot. Time to play!",
+  "translations": {
+   "uk": "Полудень у парку. Сонце стоїть високо й пече. Час гратися!"
+  }
+ },
+ "kite_note": {
+  "type": "reading",
+  "text": "Ivy wants a 🪁 kite. She keeps a jar just for the kite, and each Sunday she puts a coin of 5 in it.",
+  "translations": {
+   "uk": "Іра хоче 🪁 повітряного змія. Вона має окрему банку на змія і щонеділі кладе туди монету 5."
+  }
+ }
+}

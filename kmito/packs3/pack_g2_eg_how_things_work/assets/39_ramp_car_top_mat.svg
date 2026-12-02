@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120">
+<g stroke="#64748b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+<line x1="2" y1="112" x2="238" y2="112" stroke="#94a3b8" stroke-width="3"/>
+<rect x="10" y="92" width="22" height="20" rx="2" fill="#3e7bfa"/>
+<rect x="10" y="72" width="22" height="20" rx="2" fill="#f5c542"/>
+<polygon points="14,67 127.1,107 125.5,111.7 12.3,71.7" fill="#d9a066"/>
+<rect x="168" y="106" width="58" height="6" rx="2" fill="#30a46c"/>
+<path d="M176 106 L176 112 M186 106 L186 112 M196 106 L196 112 M206 106 L206 112 M216 106 L216 112" stroke="#a7e0bf" stroke-width="1.5"/>
+<g transform="translate(31 73) rotate(19.5) scale(0.850)" stroke-width="2.94">
+<path d="M-20 -8 L-20 -15 Q-20 -18 -16 -18 L-9 -18 L-5 -27 L8 -27 L13 -18 L18 -18 Q22 -18 22 -14 L22 -8 Z" fill="#e5484d"/>
+<path d="M-5 -19 L-2.5 -24.5 L4 -24.5 L4 -19 Z M6.5 -19 L6.5 -24.5 L7.5 -24.5 L10.5 -19 Z" fill="#bfe3f7" stroke-width="1.5"/>
+<circle cx="-11" cy="-6" r="6" fill="#475569"/><circle cx="-11" cy="-6" r="2.2" fill="#cbd5e1" stroke-width="1.2"/>
+<circle cx="12" cy="-6" r="6" fill="#475569"/><circle cx="12" cy="-6" r="2.2" fill="#cbd5e1" stroke-width="1.2"/>
+</g>
+</g>
+</svg>

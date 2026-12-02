@@ -1,0 +1,23 @@
+{
+ "mia_street": {
+  "type": "reading",
+  "text": "Mia walks home from school. She lives on Green Street.",
+  "translations": {
+   "uk": "Мія йде зі школи додому. Вона живе на Зеленій вулиці."
+  }
+ },
+ "gran_story": {
+  "type": "reading",
+  "text": "Gran was a child long ago. At night she read by the light of a candle. Now Gran has an electric lamp.",
+  "translations": {
+   "uk": "Бабуся була дитиною давно. Уночі вона читала при світлі свічки. Тепер у бабусі є електрична лампа."
+  }
+ },
+ "globe_note": {
+  "type": "reading",
+  "text": "Look at a globe and spin it slowly. Some parts are blue and some are green and brown.",
+  "translations": {
+   "uk": "Подивися на глобус і повільно покрути його. Одні частини сині, а інші зелені й коричневі."
+  }
+ }
+}

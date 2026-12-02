@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+<g stroke="#64748b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+<line x1="2" y1="150" x2="238" y2="150" stroke="#94a3b8" stroke-width="3"/>
+<path d="M65 150 Q65 125 75.5 122 Q80 121 86 123 Q95 126 95 150 Z" fill="#94a3b8"/>
+<polygon points="44.1,131 223.6,86.2 225.3,93 45.8,137.7" fill="#c0843e"/>
+<rect x="14.1" y="85" width="52" height="46" rx="3" fill="#b0503a"/>
+<line x1="14.1" y1="100" x2="66.1" y2="100" stroke="#f1d5c8" stroke-width="2"/>
+<line x1="14.1" y1="115" x2="66.1" y2="115" stroke="#f1d5c8" stroke-width="2"/>
+<line x1="34.1" y1="86" x2="34.1" y2="99" stroke="#f1d5c8" stroke-width="2"/>
+<line x1="50.1" y1="101" x2="50.1" y2="114" stroke="#f1d5c8" stroke-width="2"/>
+<line x1="26.1" y1="101" x2="26.1" y2="114" stroke="#f1d5c8" stroke-width="2"/>
+<line x1="38.1" y1="116" x2="38.1" y2="129" stroke="#f1d5c8" stroke-width="2"/>
+<rect x="14.1" y="85" width="52" height="46" rx="3" fill="none"/>
+<g transform="translate(115.9 112) rotate(14)">
+<line x1="0" y1="-14" x2="0" y2="-90" stroke="#64748b" stroke-width="20"/>
+<line x1="0" y1="-14" x2="0" y2="-90" stroke="#3e7bfa" stroke-width="15"/>
+<path d="M-15 -4 Q-16 -20 -2 -21 L8 -21 Q16 -20 16 -10 L16 -4 Q16 0 12 0 L-11 0 Q-15 0 -15 -4 Z" fill="#f2c9a0"/>
+<path d="M-8 -9 L-8 -1 M-1 -9 L-1 -1 M6 -9 L6 -1" stroke-width="1.5"/>
+</g>
+</g>
+</svg>

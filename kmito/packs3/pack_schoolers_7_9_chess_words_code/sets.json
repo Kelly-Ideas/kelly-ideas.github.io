@@ -1,0 +1,5 @@
+[
+{"set":"taste","type":"taste","items":[2630,2653,2620]},
+{"set":"loops_quest","type":"quest","section":"s5","items":[2601,2676,2623,2689,2695],"time":{"perItem":25}},
+{"set":"pieces_check","type":"test","section":"s1","items":[2603,2606,2637,2638,2639,2640,2643,2645],"pass":{"score":0.7}}
+]

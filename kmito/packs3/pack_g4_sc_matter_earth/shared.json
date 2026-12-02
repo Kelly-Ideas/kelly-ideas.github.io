@@ -1,0 +1,16 @@
+{
+ "weather_station_note": {
+  "type": "reading",
+  "text": "A school weather station has four tools. A rain gauge catches rain and shows it in millimeters. A thermometer hangs in the shade. A weather vane points to where the wind comes from. A cup anemometer spins faster when the wind is stronger.",
+  "translations": {
+   "uk": "Шкільна метеостанція має чотири прилади. Дощомір ловить дощ і показує його в міліметрах. Термометр висить у тіні. Флюгер показує, звідки дме вітер. Чашковий анемометр крутиться швидше, коли вітер сильніший."
+  }
+ },
+ "rock_layers_note": {
+  "type": "reading",
+  "text": "Mud, sand and shells settle at the bottom of seas and lakes, layer on layer. Over a very long time the layers turn into rock. A dead animal buried in such a layer can become a fossil. If nothing turns the layers over, the lowest one is the oldest.",
+  "translations": {
+   "uk": "Мул, пісок і мушлі осідають на дні морів та озер шар за шаром. За дуже довгий час шари стають каменем. Мертва тварина, засипана в такому шарі, може стати скам'янілістю. Якщо шари ніщо не перевертало, найнижчий — найстаріший."
+  }
+ }
+}

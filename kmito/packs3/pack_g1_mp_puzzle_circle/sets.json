@@ -1,0 +1,8 @@
+[
+{"set":"taste","type":"taste","items":[1010804,1010835,1010883]},
+{"set":"counting_quest","type":"quest","section":"s1","items":[1010801,1010803,1010804,1010809,1010813],"time":{"perItem":20}},
+{"set":"cuts_quest","type":"quest","section":"s3","items":[1010841,1010842,1010844,1010847,1010849],"time":{"perItem":30}},
+{"set":"games_quest","type":"quest","section":"s5","items":[1010881,1010882,1010885,1010886,1010888],"time":{"perItem":30}},
+{"set":"weigh_check","type":"test","section":"s2","items":[1010831,1010832,1010833,1010834,1010835,1010836,1010837,1010838],"pass":{"score":0.7}},
+{"set":"sticks_check","type":"test","section":"s4","items":[1010861,1010862,1010863,1010866,1010868,1010870,1010872],"pass":{"score":0.7}}
+]

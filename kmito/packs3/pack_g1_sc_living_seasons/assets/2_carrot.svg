@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180">
+  <g id="soil"><rect x="20" y="78" width="200" height="96" rx="8" fill="#a16207" stroke="#64748b" stroke-width="2.5"/>
+    <path d="M20 82 Q120 74 220 82" fill="none" stroke="#854d0e" stroke-width="2"/></g>
+  <g id="root"><path d="M100 80 Q120 74 140 80 Q132 120 122 166 Q120 170 118 166 Q108 120 100 80 Z" fill="#f97316" stroke="#64748b" stroke-width="2.5"/>
+    <g stroke="#c2410c" stroke-width="2" stroke-linecap="round"><path d="M106 100 L114 101"/><path d="M128 114 L134 113"/><path d="M110 130 L117 131"/><path d="M124 146 L129 145"/></g></g>
+  <g id="leaf" fill="#22c55e" stroke="#64748b" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M118 78 Q100 46 78 22 Q96 26 106 40 Q100 26 104 12 Q114 34 120 76 Z"/>
+    <path d="M122 78 Q140 46 162 22 Q144 26 134 40 Q140 26 136 12 Q126 34 120 76 Z"/>
+    <path d="M119 78 Q114 44 120 8 Q126 44 121 78 Z"/></g>
+</svg>

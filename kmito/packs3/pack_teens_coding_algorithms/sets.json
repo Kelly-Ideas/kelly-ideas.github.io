@@ -1,0 +1,6 @@
+[
+{"set":"taste","type":"taste","items":[1060007,1060004,1060021]},
+{"set":"trace_quest","type":"quest","section":"s1","items":[1060005,1060007,1060011,1060013,1060018],"time":{"perItem":30}},
+{"set":"search_test","type":"test","section":"s3","items":[1060041,1060045,1060046,1060049,1060051,1060054,1060058],"pass":{"score":0.7}},
+{"set":"recursion_test","type":"test","section":"s5","items":[1060081,1060082,1060086,1060087,1060088,1060095,1060099],"pass":{"score":0.7}}
+]

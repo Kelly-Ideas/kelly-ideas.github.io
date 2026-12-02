@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180">
+<g stroke="#64748b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+<line x1="4" y1="168" x2="236" y2="168" stroke="#94a3b8" stroke-width="3"/>
+<polygon points="120,138 100,168 140,168" fill="#94a3b8"/>
+<polygon points="14.4,154.5 225.6,109.5 227.3,117.4 16,162.3" fill="#d9a066"/>
+<g transform="translate(84.8 139.5)" stroke-width="2.50">
+<ellipse cx="0" cy="-22" rx="19" ry="22" fill="#b7793e"/>
+<ellipse cx="0" cy="-19" rx="10" ry="13" fill="#e6c49a" stroke-width="1.5"/>
+<ellipse cx="-10" cy="-3" rx="8" ry="4.5" fill="#b7793e"/><ellipse cx="10" cy="-3" rx="8" ry="4.5" fill="#b7793e"/>
+<circle cx="0" cy="-54" r="16" fill="#b7793e"/>
+<path d="M-14 -64 Q-26 -60 -22 -42 Q-15 -40 -13 -52 Z" fill="#7a4a26"/>
+<path d="M14 -64 Q26 -60 22 -42 Q15 -40 13 -52 Z" fill="#7a4a26"/>
+<ellipse cx="0" cy="-46" rx="8" ry="6" fill="#e6c49a" stroke-width="1.5"/>
+<ellipse cx="0" cy="-49" rx="3.2" ry="2.4" fill="#334155" stroke="none"/>
+<circle cx="-6" cy="-58" r="2" fill="#334155" stroke="none"/><circle cx="6" cy="-58" r="2" fill="#334155" stroke="none"/>
+</g>
+<g transform="translate(155.2 124.5) scale(0.620)" stroke-width="4.03">
+<path d="M12 -6 Q28 -6 27 -22 Q26 -30 21 -32" fill="none" stroke="#64748b" stroke-width="7"/>
+<path d="M12 -6 Q28 -6 27 -22 Q26 -30 21 -32" fill="none" stroke="#f2a541" stroke-width="3.5"/>
+<ellipse cx="0" cy="-17" rx="14" ry="17" fill="#f2a541"/>
+<path d="M-13 -46 L-12 -62 L-3 -55 Z M13 -46 L12 -62 L3 -55 Z" fill="#f2a541"/>
+<circle cx="0" cy="-45" r="13" fill="#f2a541"/>
+<path d="M-11 -50 L-11 -59 L-5 -54" fill="#f4b6c8" stroke="none"/><path d="M11 -50 L11 -59 L5 -54" fill="#f4b6c8" stroke="none"/>
+<circle cx="-5" cy="-47" r="1.8" fill="#334155" stroke="none"/><circle cx="5" cy="-47" r="1.8" fill="#334155" stroke="none"/>
+<path d="M-2 -42 L2 -42 L0 -40 Z" fill="#e8a0b4" stroke-width="1"/>
+<path d="M-4 -41 L-14 -43 M-4 -39.5 L-14 -38 M4 -41 L14 -43 M4 -39.5 L14 -38" stroke-width="1"/>
+<path d="M-7 -1 L-7 -8 M7 -1 L7 -8" stroke-width="1.5"/>
+</g>
+</g>
+</svg>

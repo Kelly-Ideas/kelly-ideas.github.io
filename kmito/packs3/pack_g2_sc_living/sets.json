@@ -1,0 +1,7 @@
+[
+{"set":"taste","type":"taste","items":[1021601,1021605,1021607]},
+{"set":"seed_sprout_group","type":"group","section":"s1","items":[1021605,1021607,1021608],"stimulus":"seed_sprout_note","order":"fixed"},
+{"set":"animal_homes_check","type":"test","section":"s2","items":[1021619,1021621,1021623,1021627,1021629,1021631,1021633,1021637],"pass":{"score":0.7}},
+{"set":"seeds_travel_group","type":"group","section":"s3","items":[1021649,1021651,1021652,1021653],"stimulus":"seeds_travel_note","order":"fixed"},
+{"set":"life_cycle_quest","type":"quest","section":"s4","items":[1021655,1021657,1021659,1021663,1021665],"time":{"perItem":25}}
+]

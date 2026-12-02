@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180">
+<g stroke="#64748b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+<line x1="72" y1="178" x2="168" y2="178" stroke-width="2"/>
+<polygon points="88.8,178 151.2,178 137.2,165.4 102.8,165.4" fill="#94a3b8"/>
+<rect x="116.4" y="129.6" width="7.2" height="35.8" fill="#cbd5e1"/>
+<polygon points="58.8,135 181.2,135 181.2,124.2 58.8,124.2" fill="#94a3b8"/>
+<circle cx="120" cy="129.6" r="7" fill="#fbbf24"/>
+<line x1="58.8" y1="129.6" x2="58.8" y2="122.4"/>
+<path d="M6 116.1 L111.6 116.1 Q107.6 122.4 97.6 122.4 L20 122.4 Q10 122.4 6 116.1 Z" fill="#e2e8f0"/>
+<path d="M 21.8 74.8 C 21.8 64.3 45 64.3 45 74.8" fill="none" stroke="#64748b" stroke-width="4.6"/>
+<path d="M 12.5 115.4 L 54.3 115.4 L 48.5 74.8 L 18.3 74.8 Z" fill="#cbd5e1" stroke="#64748b" stroke-width="2.2"/>
+<path d="M37.2 88.0 C31.8 86.0 28.0 91.9 28.0 99.8 C28.0 104.7 30.1 106.7 33.4 106.7 C37.2 106.7 38.8 103.8 38.8 99.8 C38.8 95.3 36.7 93.5 33.6 93.5 C30.7 93.5 28.5 95.9 28.2 98.8" fill="none" stroke="#334155" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 72.6 74.8 C 72.6 64.3 95.8 64.3 95.8 74.8" fill="none" stroke="#64748b" stroke-width="4.6"/>
+<path d="M 63.3 115.4 L 105.1 115.4 L 99.3 74.8 L 69.1 74.8 Z" fill="#cbd5e1" stroke="#64748b" stroke-width="2.2"/>
+<path d="M86.9 106.7 L86.9 87.0 L78.8 100.4 L89.6 100.4" fill="none" stroke="#334155" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="181.2" y1="129.6" x2="181.2" y2="122.4"/>
+<path d="M128.4 116.1 L234 116.1 Q230 122.4 220 122.4 L142.4 122.4 Q132.4 122.4 128.4 116.1 Z" fill="#e2e8f0"/>
+<path d="M 146.4 74.8 C 146.4 64.3 169.7 64.3 169.7 74.8" fill="none" stroke="#64748b" stroke-width="4.6"/>
+<path d="M 137.2 115.4 L 179 115.4 L 173.2 74.8 L 143 74.8 Z" fill="#cbd5e1" stroke="#64748b" stroke-width="2.2"/>
+<path d="M153.2 89.3 C155.9 86.0 163.0 86.6 162.6 91.9 C162.4 95.9 159.2 96.5 157.0 96.5 C160.2 96.5 163.5 97.8 163.5 101.8 C163.5 107.1 155.9 107.7 152.9 104.4" fill="none" stroke="#334155" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="200.5" cy="75.7" rx="6.6" ry="4.4" fill="#facc15" stroke="#64748b" stroke-width="1.5"/>
+<ellipse cx="212.7" cy="75.7" rx="6.6" ry="4.4" fill="#facc15" stroke="#64748b" stroke-width="1.5"/>
+<rect x="186.7" y="85.6" width="39.8" height="29.9" fill="#ef4444" stroke="#64748b" stroke-width="2.2"/>
+<rect x="184.5" y="79" width="44.3" height="7.7" rx="1.1" fill="#f87171" stroke="#64748b" stroke-width="2.2"/>
+<rect x="203.3" y="79" width="6.6" height="36.5" fill="#facc15" stroke="#64748b" stroke-width="1.5"/>
+<circle cx="206.6" cy="77.9" r="2.8" fill="#facc15" stroke="#64748b" stroke-width="1.5"/>
+</g></svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180">
+<g stroke="#64748b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+<line x1="4" y1="172" x2="236" y2="172" stroke-width="2"/>
+<path d="M12 148 L12 76.7 Q12 69.8 18.9 69.8 L46.5 69.8 Q53.4 69.8 53.4 76.7 L53.4 108.9 Q85.6 111.2 94.8 127.3 Q99.4 138.8 94.8 148 Z" fill="#8b5cf6"/>
+<path d="M9.7 148 L97.1 148 L97.1 154.9 L9.7 154.9 Z" fill="#cbd5e1" stroke-width="2"/>
+<path d="M55.7 111.2 L64.9 102 M64.9 120.4 L75.2 112.3 M53.4 90.5 L44.2 90.5 M53.4 99.7 L44.2 99.7" fill="none" stroke="#f8fafc" stroke-width="2.5"/>
+<circle cx="23.5" cy="165.2" r="10.3" fill="#fde047"/>
+<circle cx="23.5" cy="165.2" r="3.4" fill="#f8fafc" stroke-width="1.5"/>
+<circle cx="78.7" cy="165.2" r="10.3" fill="#fde047"/>
+<circle cx="78.7" cy="165.2" r="3.4" fill="#f8fafc" stroke-width="1.5"/>
+<path d="M122 148 L122 76.7 Q122 69.8 128.9 69.8 L156.5 69.8 Q163.4 69.8 163.4 76.7 L163.4 108.9 Q195.6 111.2 204.8 127.3 Q209.4 138.8 204.8 148 Z" fill="#a78bfa"/>
+<path d="M119.7 148 L207.1 148 L207.1 154.9 L119.7 154.9 Z" fill="#cbd5e1" stroke-width="2"/>
+<path d="M165.7 111.2 L174.9 102 M174.9 120.4 L185.2 112.3 M163.4 90.5 L154.2 90.5 M163.4 99.7 L154.2 99.7" fill="none" stroke="#f8fafc" stroke-width="2.5"/>
+<circle cx="133.5" cy="165.2" r="10.3" fill="#fde047"/>
+<circle cx="133.5" cy="165.2" r="3.4" fill="#f8fafc" stroke-width="1.5"/>
+<circle cx="188.7" cy="165.2" r="10.3" fill="#fde047"/>
+<circle cx="188.7" cy="165.2" r="3.4" fill="#f8fafc" stroke-width="1.5"/>
+<path d="M180.9 40 L154 70" fill="none" stroke-width="1.5"/>
+<path d="M172.9 40 L183.9 26 L216.1 26 Q219.1 26 219.1 29 L219.1 51 Q219.1 54 216.1 54 L183.9 54 Z" fill="#fef9c3"/>
+<circle cx="180.9" cy="40" r="2.3" fill="#f8fafc" stroke-width="1.5"/>
+<path d="M197.9 33.2 C193.8 31.8 190.9 36.2 190.9 42.2 C190.9 46.0 192.5 47.5 195.0 47.5 C197.9 47.5 199.1 45.2 199.1 42.2 C199.1 38.8 197.5 37.5 195.2 37.5 C192.9 37.5 191.3 39.2 191.0 41.5 M207.0 32.5 C203.3 32.5 202.9 36.2 202.9 40.0 C202.9 43.8 203.3 47.5 207.0 47.5 C210.7 47.5 211.1 43.8 211.1 40.0 C211.1 36.2 210.7 32.5 207.0 32.5 Z" fill="none" stroke="#334155" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+
+</g>
+</svg>

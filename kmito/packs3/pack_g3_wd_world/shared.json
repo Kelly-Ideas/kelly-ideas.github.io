@@ -1,0 +1,16 @@
+{
+ "first_farmers": {
+  "type": "reading",
+  "text": "Long ago, people hunted animals and gathered plants. They moved from place to place after their food. More than 10,000 years ago, some people began to sow seeds and keep sheep and goats. Fields need work all year, so these farmers built houses near their fields, and villages grew. To make bread, they cut the ripe grain, crushed it between two stones into flour and baked it.",
+  "translations": {
+   "uk": "Колись давно люди полювали на тварин і збирали рослини. Вони переходили з місця на місце слідом за їжею. Понад 10 000 років тому деякі люди почали сіяти зерно й тримати овець і кіз. Поле потребує праці цілий рік, тож ці хлібороби будували хати біля своїх полів, і так виростали села. Щоб мати хліб, вони жали стиглі колоски, розтирали зерно між двома каменями на борошно і пекли з нього хліб."
+  }
+ },
+ "town_money": {
+  "type": "reading",
+  "text": "Mia’s town has a new playground. Who paid for it? Mia’s mom works at a bakery, and her dad drives a bus. Each month, a part of their pay goes to the town and the country. So does a part of the pay of every grown-up who works. All this money together pays for things that everyone uses: schools, roads, street lights and parks.",
+  "translations": {
+   "uk": "У Міїному місті з'явився новий майданчик. Хто за нього заплатив? Мама Мії працює в пекарні, а тато водить автобус. Щомісяця частина їхнього заробітку йде громаді й країні. Так само йде частина заробітку кожного дорослого, який працює. Усі ці гроші разом оплачують те, чим користуються всі: школи, дороги, вуличні ліхтарі й парки."
+  }
+ }
+}

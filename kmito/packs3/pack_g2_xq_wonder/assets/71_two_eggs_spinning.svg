@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180">
+<g stroke="#64748b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+<polygon points="22,96 218,96 236,138 4,138" fill="#e7c79a"/>
+<rect x="4" y="138" width="232" height="12" rx="2" fill="#c0843e"/>
+<rect x="16" y="150" width="12" height="26" fill="#c0843e"/><rect x="212" y="150" width="12" height="26" fill="#c0843e"/>
+<path d="M28 106 A42 12 0 0 1 112 106" fill="none" stroke="#3e7bfa" stroke-width="3"/><ellipse cx="70" cy="104" rx="28" ry="19" fill="#fdf1dc"/><ellipse cx="60" cy="97" rx="7" ry="4" fill="#f8fafc" stroke="none"/><path d="M112 106 A42 12 0 0 1 32 111" fill="none" stroke="#3e7bfa" stroke-width="3"/><path d="M36 103 L30 111 L39 116" fill="none" stroke="#3e7bfa" stroke-width="3"/>
+<path d="M128 106 A42 12 0 0 1 212 106" fill="none" stroke="#3e7bfa" stroke-width="3"/><ellipse cx="170" cy="104" rx="28" ry="19" fill="#fdf1dc"/><ellipse cx="160" cy="97" rx="7" ry="4" fill="#f8fafc" stroke="none"/><path d="M212 106 A42 12 0 0 1 132 111" fill="none" stroke="#3e7bfa" stroke-width="3"/><path d="M136 103 L130 111 L139 116" fill="none" stroke="#3e7bfa" stroke-width="3"/>
+</g>
+</svg>
