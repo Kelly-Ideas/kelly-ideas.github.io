@@ -1,0 +1,34 @@
+{
+  "format": 3,
+  "id": "pack_astrophysics_quantum",
+  "version": "1.3.2",
+  "status": "live",
+  "inApp": true,
+  "subject": "SCIENCE",
+  "audience": {
+    "age": "ADULTS_PRO"
+  },
+  "languages": {
+    "text": [
+      "en",
+      "de",
+      "uk"
+    ],
+    "fallback": true
+  },
+  "defaults": {
+    "kinds": [
+      "choice"
+    ],
+    "skill": "PHYSICS",
+    "scoring": "all"
+  },
+  "look": {
+    "accent": "category/physics",
+    "accentHex": "#06B6D4",
+    "icon": "physics"
+  },
+  "credits": {
+    "author": "CERN Open Curricula"
+  }
+}

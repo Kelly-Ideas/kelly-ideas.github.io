@@ -1,0 +1,52 @@
+{
+  "format": 3,
+  "id": "pack_g3_en_first_sentences",
+  "version": "1.2.0",
+  "status": "live",
+  "inApp": true,
+  "subject": "ENGLISH",
+  "audience": {
+    "age": "AGES_7_9",
+    "grade": 3
+  },
+  "languages": {
+    "text": [
+      "en",
+      "uk"
+    ],
+    "fallback": false
+  },
+  "defaults": {
+    "skill": "VOCABULARY",
+    "scoring": "all"
+  },
+  "sections": [
+    {
+      "id": "s1"
+    },
+    {
+      "id": "s2"
+    },
+    {
+      "id": "s3"
+    },
+    {
+      "id": "s4"
+    },
+    {
+      "id": "s5"
+    }
+  ],
+  "features": {
+    "taste": {
+      "set": "taste"
+    }
+  },
+  "look": {
+    "accent": "category/vocabulary",
+    "icon": "vocabulary"
+  },
+  "credits": {
+    "author": "Kmito library"
+  }
+}

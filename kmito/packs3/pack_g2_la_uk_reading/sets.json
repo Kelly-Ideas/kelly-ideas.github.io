@@ -1,0 +1,7 @@
+[
+{"set":"taste","type":"taste","items":[1021201,1021202,1021203]},
+{"set":"words_quest","type":"quest","section":"s1","items":[1021204,1021205,1021206,1021209,1021210],"time":{"perItem":25}},
+{"set":"names_check","type":"test","section":"s3","items":[1021235,1021238,1021242,1021245,1021247,1021248,1021250,1021251],"pass":{"score":0.7}},
+{"set":"end_marks_group","type":"group","section":"s2","items":[1021231,1021232,1021233,1021234],"stimulus":"end_marks_note","order":"fixed"},
+{"set":"meanings_group","type":"group","section":"s4","items":[1021258,1021259,1021260,1021266],"stimulus":"many_meanings_note","order":"fixed"}
+]

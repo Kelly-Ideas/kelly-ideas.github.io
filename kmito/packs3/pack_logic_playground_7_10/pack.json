@@ -1,0 +1,61 @@
+{
+  "format": 3,
+  "id": "pack_logic_playground_7_10",
+  "version": "1.3.0",
+  "status": "live",
+  "inApp": true,
+  "builtBy": "scripts/make_logic_pack.py",
+  "subject": "LOGIC",
+  "audience": {
+    "age": "AGES_7_9"
+  },
+  "languages": {
+    "text": [
+      "en",
+      "de",
+      "uk"
+    ],
+    "fallback": true
+  },
+  "defaults": {
+    "kinds": [
+      "choice"
+    ],
+    "skill": "LOGIC",
+    "scoring": "all"
+  },
+  "sections": [
+    {
+      "id": "s1"
+    },
+    {
+      "id": "s2"
+    },
+    {
+      "id": "s3"
+    },
+    {
+      "id": "s4"
+    },
+    {
+      "id": "s5"
+    },
+    {
+      "id": "s6"
+    }
+  ],
+  "features": {
+    "swap": {},
+    "taste": {
+      "set": "taste"
+    }
+  },
+  "look": {
+    "accent": "category/logic",
+    "accentHex": "#F59E0B",
+    "icon": "logic"
+  },
+  "credits": {
+    "author": "Kmito Junior Academy"
+  }
+}

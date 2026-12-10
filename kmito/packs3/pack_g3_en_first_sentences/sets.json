@@ -1,0 +1,7 @@
+[
+{"set":"taste","type":"taste","items":[1031409,1031410,1031413]},
+{"set":"days_quest","type":"quest","section":"s3","items":[1031452,1031453,1031454,1031457,1031460],"time":{"perItem":25}},
+{"set":"family_test","type":"test","section":"s1","items":[1031403,1031409,1031411,1031413,1031414,1031415,1031416],"pass":{"score":0.7}},
+{"set":"school_week","type":"group","items":[1031450,1031453,1031454,1031499],"stimulus":"school_week","order":"fixed"},
+{"set":"lunch_time","type":"group","items":[1031477,1031478,1031494],"stimulus":"lunch_time","order":"fixed"}
+]

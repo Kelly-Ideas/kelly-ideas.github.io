@@ -1,0 +1,16 @@
+{
+ "sea_note": {
+  "type": "reading",
+  "text": "Water covers about 7 of every 10 parts of the Earth, and most of it is in the seas and oceans. Sea water is salty. When it dries in the Sun, the water goes up into the air and the salt stays behind.",
+  "translations": {
+   "uk": "Вода вкриває приблизно 7 з кожних 10 частин Землі, і найбільше її в морях та океанах. Морська вода солона. Коли морська вода висихає на сонці, вона піднімається в повітря, а сіль лишається."
+  }
+ },
+ "travel_note": {
+  "type": "reading",
+  "text": "Long ago people walked or rode horses, and sailing ships carried people and letters across the sea. A ship took many weeks to cross a big ocean. Engines came much later: first steam trains, then cars and planes.",
+  "translations": {
+   "uk": "Колись давно люди ходили пішки або їздили верхи на конях, а вітрильники возили людей і листи через море. Корабель перепливав великий океан за багато тижнів. Двигуни з'явилися значно пізніше: спершу паротяги, а тоді автомобілі й літаки."
+  }
+ }
+}

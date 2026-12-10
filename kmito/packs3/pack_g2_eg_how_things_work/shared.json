@@ -1,0 +1,16 @@
+{
+ "flashlight_note": {
+  "type": "reading",
+  "text": "A flashlight has batteries, a switch, a bulb and a shiny cup. When you press the switch, the batteries send power to the bulb, and it lights up. The bulb shines every way, so the shiny cup behind it turns the light forward into one strong beam.",
+  "translations": {
+   "uk": "У ліхтарику є батарейки, вимикач, лампочка й блискуча чашечка. Коли натискаєш вимикач, батарейки дають струм лампочці, і вона засвічується. Лампочка світить на всі боки, тож блискуча чашечка позаду спрямовує світло вперед, і виходить один сильний промінь."
+  }
+ },
+ "bike_story": {
+  "type": "reading",
+  "text": "The first bicycle rolled in 1817. It was made mostly of wood, and it had no pedals: the rider sat on it and pushed the ground with the feet. About 50 years later bikes got pedals, but their wheels had iron tires. On stony roads these bikes shook the rider so hard that people called them boneshakers. Later came rubber tires, and then tires filled with air.",
+  "translations": {
+   "uk": "Перший велосипед покотився 1817 року. Він був переважно дерев'яний і без педалей: велосипедист сидів на ньому й відштовхувався ногами від землі. Приблизно через 50 років у велосипедів з'явилися педалі, але колеса мали залізні шини. На кам'янистих дорогах такі велосипеди так трусили велосипедиста, що їх прозвали «кістотрясами». Згодом з'явилися гумові шини, а потім — шини, накачані повітрям."
+  }
+ }
+}

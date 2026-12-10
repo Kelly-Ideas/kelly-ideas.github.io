@@ -1,0 +1,5 @@
+[
+{"set":"taste","type":"taste","items":[3201,3274,3289]},
+{"set":"geometry_quest","type":"quest","section":"s2","items":[3201,3213,3223,3237,3244],"time":{"perItem":25}},
+{"set":"code_test","type":"test","section":"s5","items":[3205,3215,3229,3283,3285,3286,3288,3291],"pass":{"score":0.7}}
+]

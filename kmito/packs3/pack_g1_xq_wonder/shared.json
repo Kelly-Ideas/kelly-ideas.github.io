@@ -1,0 +1,16 @@
+{
+ "sky_note": {
+  "type": "reading",
+  "text": "The Moon is made of rock. You can often see it in the daytime. A cloud is made of tiny drops of water or tiny bits of ice.",
+  "translations": {
+   "uk": "Місяць із каменю. Його часто видно вдень. Хмара складається з крихітних крапель води або крихітних крижинок."
+  }
+ },
+ "shadow_note": {
+  "type": "reading",
+  "text": "A shadow falls on the side away from the light. When the Sun is low, shadows are long. When the Sun is high, shadows are short. A lamp close to a thing makes a bigger shadow.",
+  "translations": {
+   "uk": "Тінь падає з того боку, що далеко від світла. Коли Сонце низько, тіні довгі. Коли Сонце високо, тіні короткі. Лампа близько до речі дає більшу тінь."
+  }
+ }
+}

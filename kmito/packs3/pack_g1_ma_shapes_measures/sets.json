@@ -1,0 +1,6 @@
+[
+{"set":"taste","type":"taste","items":[1010401,1010441,1010461]},
+{"set":"shapes_quest","type":"quest","section":"s1","items":[1010401,1010402,1010403,1010404,1010417],"time":{"perItem":20}},
+{"set":"clock_quest","type":"quest","section":"s3","items":[1010441,1010442,1010444,1010451,1010452],"time":{"perItem":25}},
+{"set":"coins_test","type":"test","section":"s4","items":[1010462,1010463,1010464,1010467,1010472,1010473,1010474],"pass":{"score":0.7}}
+]

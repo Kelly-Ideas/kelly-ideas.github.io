@@ -1,0 +1,5 @@
+[
+{"set":"taste","type":"taste","items":[1010001,1010002,1010003]},
+{"set":"hops_quest","type":"quest","section":"s4","items":[1010071,1010075,1010076,1010078,1010080],"time":{"perItem":25}},
+{"set":"tens_check","type":"test","section":"s5","items":[1010081,1010082,1010087,1010089,1010090,1010092,1010096],"pass":{"score":0.7}}
+]

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180">
+<defs><linearGradient id="wd2_sea" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#38bdf8"/><stop offset="55%" stop-color="#3b82f6"/><stop offset="100%" stop-color="#1d4ed8"/></linearGradient><linearGradient id="wd2_land" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#a3d977"/><stop offset="100%" stop-color="#4d8b31"/></linearGradient><radialGradient id="wd2_lake" cx="0.4" cy="0.38" r="0.65"><stop offset="0%" stop-color="#93c5fd"/><stop offset="100%" stop-color="#1d4ed8"/></radialGradient></defs>
+<g id="part-sea">
+  <path d="M128,4 H230 Q236,4 236,10 V170 Q236,176 230,176 H110 C130,150 98,120 118,95 C140,70 108,40 128,4 Z" fill="url(#wd2_sea)" stroke="var(--k-outline, #64748b)" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M132,6 C108,40 140,70 118,95 C98,120 130,150 110,176" fill="none" stroke="#bae6fd" stroke-opacity="0.42" stroke-width="8" stroke-linecap="round"/>
+  <path d="M148 30 Q162 26 176 30 M190 122 Q204 118 218 122 M140 152 Q156 148 170 152" fill="none" stroke="#dbeafe" stroke-opacity="0.6" stroke-width="2" stroke-linecap="round"/>
+  <path d="M168 142 L182 142 L179 147 L171 147 Z" fill="#92400e" stroke="var(--k-outline, #64748b)" stroke-width="1"/>
+  <path d="M175 130 L175 142 L183 141 Z" fill="#f8fafc" stroke="var(--k-outline, #64748b)" stroke-width="0.9"/>
+</g>
+<g id="part-land">
+  <path d="M10,4 H128 C108,40 140,70 118,95 C98,120 130,150 110,176 H10 Q4,176 4,170 V10 Q4,4 10,4 Z" fill="url(#wd2_land)" stroke="var(--k-outline, #64748b)" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M124,6 C108,40 140,70 118,95 C98,120 130,150 110,176" fill="none" stroke="#fde68a" stroke-opacity="0.8" stroke-width="5" stroke-linecap="round"/>
+  <path d="M14 26 L24 12 L34 26 Z M26 26 L35 15 L44 26 Z" fill="var(--k-quiet, #94a3b8)" stroke="var(--k-outline, #64748b)" stroke-width="1.2" stroke-linejoin="round"/>
+  <path d="M21 16 L24 12 L27 16 Z" fill="#f8fafc" stroke="none"/>
+  <polygon points="88,28 82,40 94,40" fill="#15803d"/><polygon points="96,34 91,44 101,44" fill="#16a34a"/>
+  <polygon points="24,86 18,98 30,98" fill="#15803d"/><polygon points="32,92 27,102 37,102" fill="#16a34a"/>
+</g>
+<g id="part-lake">
+  <ellipse cx="52" cy="50" rx="28" ry="18" fill="#e7e5e4" fill-opacity="0.45" stroke="none"/>
+  <path d="M26 48 C26 35, 52 29, 72 37 C80 41, 80 56, 68 62 C52 68, 26 62, 26 48 Z" fill="url(#wd2_lake)" stroke="var(--k-outline, #64748b)" stroke-width="2.4"/>
+  <path d="M36 45 Q50 40 64 45" fill="none" stroke="#e0f2fe" stroke-opacity="0.65" stroke-width="1.8" stroke-linecap="round"/>
+</g>
+<g id="part-river">
+  <path d="M28,150 C50,136 66,152 86,132 S102,114 114,111" fill="none" stroke="var(--k-outline, #64748b)" stroke-width="17" stroke-linecap="butt"/>
+  <circle cx="28" cy="150" r="8.5" fill="var(--k-outline, #64748b)"/>
+  <path d="M28,150 C50,136 66,152 86,132 S102,114 114,111 L130,107" fill="none" stroke="#38bdf8" stroke-width="12.5" stroke-linecap="butt"/>
+  <circle cx="28" cy="150" r="6" fill="#38bdf8"/>
+  <path d="M112 104 Q124 104 132 100 L132 115 Q122 112 112 114 Z" fill="#38bdf8" stroke="none"/>
+  <path d="M30,150 C50,137 66,151 86,132 S102,114 122,108" fill="none" stroke="#e0f2fe" stroke-opacity="0.65" stroke-width="2.2" stroke-linecap="round"/>
+</g>
+<g id="part-island">
+  <ellipse cx="186" cy="61" rx="27" ry="21" fill="#7dd3fc" fill-opacity="0.45" stroke="none"/>
+  <ellipse cx="186" cy="60" rx="23" ry="17" fill="#fde68a" fill-opacity="0.85" stroke="none"/>
+  <path d="M166,58 C168,45 196,42 205,52 C212,61 203,74 188,74 C173,75 164,68 166,58 Z" fill="url(#wd2_land)" stroke="var(--k-outline, #64748b)" stroke-width="2.3" stroke-linejoin="round"/>
+  <path d="M182 59 Q184 51 180 48 M192 61 Q194 54 198 51" fill="none" stroke="#78350f" stroke-width="1.6"/>
+  <circle cx="180" cy="48" r="3.6" fill="#15803d"/><circle cx="198" cy="51" r="3.2" fill="#16a34a"/>
+</g>
+</svg>

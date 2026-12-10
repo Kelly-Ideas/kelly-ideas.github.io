@@ -1,0 +1,7 @@
+[
+{"set":"taste","type":"taste","items":[1022401,1022403,1022405]},
+{"set":"compass_quest","type":"quest","section":"s2","items":[1022417,1022418,1022420,1022427,1022428],"time":{"perItem":25}},
+{"set":"land_water_check","type":"test","section":"s3","items":[1022435,1022436,1022437,1022438,1022441,1022444,1022447],"pass":{"score":0.7}},
+{"set":"sea_group","type":"group","section":"s3","items":[1022439,1022440,1022451,1022452],"stimulus":"sea_note","order":"fixed"},
+{"set":"travel_group","type":"group","section":"s5","items":[1022475,1022484,1022476,1022477],"stimulus":"travel_note","order":"fixed"}
+]

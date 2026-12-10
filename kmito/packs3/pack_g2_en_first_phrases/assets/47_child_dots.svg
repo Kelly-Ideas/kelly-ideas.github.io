@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" fill="none">
+<defs><radialGradient id="en_sk" cx="0.38" cy="0.34" r="0.66"><stop offset="0%" stop-color="#fde4cb"/><stop offset="100%" stop-color="#e59e6d"/></radialGradient><linearGradient id="en_sh" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#c4b5fd"/><stop offset="100%" stop-color="#7c3aed"/></linearGradient><linearGradient id="en_pt" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#7dd3fc"/><stop offset="100%" stop-color="#0284c7"/></linearGradient><linearGradient id="en_shoe" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#b45309"/><stop offset="100%" stop-color="#5c2808"/></linearGradient></defs><ellipse cx="120.0" cy="172.0" rx="34.0" ry="5.0" fill="#1e293b" fill-opacity="0.22" stroke="none"/><g stroke="var(--k-outline, #64748b)" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round">
+<g id="part-arms">
+<path d="M98 70 Q80 82 62 92" fill="none" stroke="var(--k-outline, #64748b)" stroke-width="12.5"/>
+<path d="M98 70 Q80 82 62 92" fill="none" stroke="#f4c095" stroke-width="7.8"/>
+<path d="M142 70 Q160 82 178 92" fill="none" stroke="var(--k-outline, #64748b)" stroke-width="12.5"/>
+<path d="M142 70 Q160 82 178 92" fill="none" stroke="#f4c095" stroke-width="7.8"/>
+</g>
+<g id="part-legs">
+<path d="M102 120 L103 158 L115 158 L116 120 Z" fill="url(#en_sk)"/>
+<path d="M124 120 L125 158 L137 158 L138 120 Z" fill="url(#en_sk)"/>
+<rect x="103" y="150" width="12" height="8" rx="1.5" fill="#f8fafc" stroke-width="1.8"/>
+<rect x="125" y="150" width="12" height="8" rx="1.5" fill="#f8fafc" stroke-width="1.8"/>
+</g>
+<g id="part-knees">
+<ellipse cx="109" cy="138" rx="8.5" ry="6.8" fill="url(#en_sk)"/>
+<path d="M105 137 Q109 135 113 137" stroke="#c87d4b" stroke-opacity="0.45" stroke-width="1.4" fill="none"/>
+<circle cx="109" cy="138" r="5.6" fill="#16a34a" stroke="#f8fafc" stroke-width="2"/><circle cx="107.5" cy="136.5" r="1.4" fill="#ffffff" fill-opacity="0.55" stroke="none"/>
+<ellipse cx="131" cy="138" rx="8.5" ry="6.8" fill="url(#en_sk)"/>
+<path d="M127 137 Q131 135 135 137" stroke="#c87d4b" stroke-opacity="0.45" stroke-width="1.4" fill="none"/>
+</g>
+<g id="part-feet">
+<path d="M92 166 C92 158, 114 156, 116 164 C116 170, 92 171, 92 166 Z" fill="url(#en_shoe)"/>
+<path d="M124 164 C126 156, 148 158, 148 166 C148 171, 124 170, 124 164 Z" fill="url(#en_shoe)"/>
+<path d="M92 166 Q104 169 116 166 M124 166 Q136 169 148 166" stroke="#f8fafc" stroke-width="2.0" fill="none"/>
+<circle cx="137" cy="165" r="5.6" fill="#facc15" stroke="#f8fafc" stroke-width="2"/><circle cx="135.5" cy="163.5" r="1.4" fill="#ffffff" fill-opacity="0.55" stroke="none"/>
+</g>
+<path d="M100 106 L140 106 L143 125 L122 125 L120 116 L118 125 L97 125 Z" fill="url(#en_pt)"/>
+<line x1="120" y1="107" x2="120" y2="116" stroke="#0369a1" stroke-width="1.4"/>
+<path d="M104 60 Q120 58 136 60 L149 74 L142 82 L138 77 L138 107 L102 107 L102 77 L98 82 L91 74 Z" fill="url(#en_sh)"/>
+<path d="M111 60 Q120 67 129 60" stroke="#f8fafc" stroke-opacity="0.75" stroke-width="2.0" fill="none"/>
+<rect x="114" y="51" width="12" height="10" rx="3" fill="url(#en_sk)"/>
+<g id="part-head">
+<circle cx="98" cy="36" r="4.2" fill="#eab58a"/><circle cx="142" cy="36" r="4.2" fill="#eab58a"/>
+<circle cx="120" cy="34" r="21" fill="url(#en_sk)"/>
+<path d="M98 32 C98 12, 142 12, 142 32 C136 22, 127 20, 120 22 C113 18, 104 22, 98 32 Z" fill="#7c3f1c"/>
+<path d="M106 16 Q118 12 132 16" stroke="#b46938" stroke-opacity="0.6" stroke-width="1.8" fill="none"/>
+<circle cx="112" cy="35" r="2.7" fill="#1e293b" stroke="none"/><circle cx="128" cy="35" r="2.7" fill="#1e293b" stroke="none"/>
+<circle cx="111.1" cy="34.1" r="0.9" fill="#f8fafc" stroke="none"/><circle cx="127.1" cy="34.1" r="0.9" fill="#f8fafc" stroke="none"/>
+<circle cx="107" cy="40" r="3.4" fill="#f43f5e" fill-opacity="0.30" stroke="none"/>
+<circle cx="133" cy="40" r="3.4" fill="#f43f5e" fill-opacity="0.30" stroke="none"/>
+<path d="M113 43 Q120 50 127 43" fill="none" stroke-width="2"/>
+<circle cx="120" cy="17" r="5.6" fill="#ef4444" stroke="#f8fafc" stroke-width="2"/><circle cx="118.5" cy="15.5" r="1.4" fill="#ffffff" fill-opacity="0.55" stroke="none"/>
+</g>
+<g id="part-hands">
+<circle cx="58" cy="94" r="8.5" fill="url(#en_sk)"/><circle cx="65" cy="90" r="3.2" fill="url(#en_sk)"/>
+<circle cx="182" cy="94" r="8.5" fill="url(#en_sk)"/><circle cx="175" cy="90" r="3.2" fill="url(#en_sk)"/>
+<circle cx="182" cy="94" r="5.6" fill="#2563eb" stroke="#f8fafc" stroke-width="2"/><circle cx="180.5" cy="92.5" r="1.4" fill="#ffffff" fill-opacity="0.55" stroke="none"/>
+</g>
+</g></svg>

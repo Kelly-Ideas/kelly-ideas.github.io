@@ -1,0 +1,5 @@
+[
+{"set":"taste","type":"taste","items":[4601,4617,4635]},
+{"set":"word_sprint","type":"quest","section":"s3","items":[4617,4618,4619,4620,4621],"time":{"perItem":20}},
+{"set":"meaning_check","type":"test","section":"s4","items":[4662,4663,4664,4665,4666,4667,4686],"pass":{"score":0.7}}
+]

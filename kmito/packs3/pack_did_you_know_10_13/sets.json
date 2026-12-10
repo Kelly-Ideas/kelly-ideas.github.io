@@ -1,0 +1,5 @@
+[
+{"set":"taste","type":"taste","items":[4804,4836,4851]},
+{"set":"myths_quest","type":"quest","section":"s4","items":[4851,4853,4855,4856,4857],"time":{"perItem":25}},
+{"set":"rough_test","type":"test","section":"s3","items":[4836,4837,4838,4840,4841,4843,4845,4850],"pass":{"score":0.7}}
+]

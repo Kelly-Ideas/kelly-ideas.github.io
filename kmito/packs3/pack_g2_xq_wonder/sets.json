@@ -1,0 +1,7 @@
+[
+{"set":"taste","type":"taste","items":[1023202,1023205,1023207]},
+{"set":"seeds_quest","type":"quest","section":"s4","items":[1023253,1023254,1023255,1023267,1023268],"time":{"perItem":25}},
+{"set":"space_check","type":"test","section":"s3","items":[1023237,1023239,1023241,1023243,1023245,1023247,1023252],"pass":{"score":0.7}},
+{"set":"heart_group","type":"group","section":"s2","items":[1023221,1023222,1023223,1023224],"stimulus":"heart_count","order":"fixed"},
+{"set":"moon_group","type":"group","section":"s3","items":[1023245,1023249,1023251,1023250],"stimulus":"moon_facts","order":"fixed"}
+]

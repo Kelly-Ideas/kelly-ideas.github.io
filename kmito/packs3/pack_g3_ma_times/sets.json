@@ -1,0 +1,5 @@
+[
+{"set":"taste","type":"taste","items":[1030201,1030202,1030205]},
+{"set":"division_quest","type":"quest","section":"s2","items":[1030227,1030228,1030231,1030234,1030240],"time":{"perItem":25}},
+{"set":"remainders_test","type":"test","section":"s3","items":[1030245,1030246,1030248,1030250,1030253,1030254,1030257,1030259],"pass":{"score":0.7}}
+]

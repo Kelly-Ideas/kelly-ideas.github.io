@@ -1,0 +1,6 @@
+[
+{"set":"taste","type":"taste","items":[2341,2379,2307]},
+{"set":"animals_quest","type":"quest","section":"s1","items":[2310,2334,2349,2357,2359],"time":{"perItem":25}},
+{"set":"space_test","type":"test","section":"s6","items":[2303,2306,2314,2317,2319,2370,2394,2395],"pass":{"score":0.7}},
+{"set":"body_test","type":"test","section":"s3","items":[2307,2309,2326,2350,2363,2364,2384],"pass":{"score":0.7}}
+]

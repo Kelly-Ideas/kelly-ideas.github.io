@@ -1,0 +1,7 @@
+[
+{"set":"taste","type":"taste","items":[1012001,1012005,1012021]},
+{"set":"water_quest","type":"quest","section":"s2","items":[1012033,1012034,1012035,1012036,1012038],"time":{"perItem":25}},
+{"set":"sky_check","type":"test","section":"s5","items":[1012081,1012083,1012088,1012090,1012093,1012094,1012095,1012098],"pass":{"score":0.7}},
+{"set":"sound_group","type":"group","section":"s3","items":[1012055,1012056,1012057,1012059],"stimulus":"sound_note","order":"fixed"},
+{"set":"sky_group","type":"group","section":"s5","items":[1012095,1012096,1012097,1012100],"stimulus":"sky_note","order":"fixed"}
+]

@@ -1,0 +1,7 @@
+[
+{"set":"taste","type":"taste","items":[1031814,1031817,1031820]},
+{"set":"forces_quest","type":"quest","section":"s2","items":[1031827,1031832,1031835,1031837,1031838],"time":{"perItem":25}},
+{"set":"weather_check","type":"test","section":"s4","items":[1031861,1031863,1031867,1031871,1031873,1031875,1031879],"pass":{"score":0.7}},
+{"set":"magnet_group","type":"group","section":"s2","items":[1031834,1031835,1031836,1031837],"stimulus":"magnet_note","order":"fixed"},
+{"set":"moon_group","type":"group","section":"s5","items":[1031883,1031887,1031888,1031890],"stimulus":"moon_note","order":"fixed"}
+]

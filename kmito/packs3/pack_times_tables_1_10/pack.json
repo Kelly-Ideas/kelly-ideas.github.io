@@ -1,0 +1,56 @@
+{
+  "format": 3,
+  "id": "pack_times_tables_1_10",
+  "version": "1.1.0",
+  "status": "live",
+  "inApp": true,
+  "subject": "MATHS",
+  "audience": {
+    "age": "AGES_7_9"
+  },
+  "languages": {
+    "text": [
+      "en",
+      "de",
+      "uk"
+    ],
+    "fallback": true
+  },
+  "defaults": {
+    "kinds": [
+      "choice"
+    ],
+    "skill": "MATH",
+    "scoring": "all"
+  },
+  "sections": [
+    {
+      "id": "s1"
+    },
+    {
+      "id": "s2"
+    },
+    {
+      "id": "s3"
+    },
+    {
+      "id": "s4"
+    },
+    {
+      "id": "s5"
+    }
+  ],
+  "features": {
+    "taste": {
+      "set": "taste"
+    }
+  },
+  "look": {
+    "accent": "category/math",
+    "accentHex": "#22C55E",
+    "icon": "math"
+  },
+  "credits": {
+    "author": "Kmito Junior Academy"
+  }
+}

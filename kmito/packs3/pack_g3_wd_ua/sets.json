@@ -1,0 +1,7 @@
+[
+{"set":"taste","type":"taste","items":[1032601,1032602,1032603]},
+{"set":"regions_test","type":"test","section":"s1","items":[1032601,1032602,1032603,1032604,1032609,1032610,1032613],"pass":{"score":0.7}},
+{"set":"rivers_quest","type":"quest","section":"s2","items":[1032619,1032620,1032622,1032623,1032635],"time":{"perItem":25}},
+{"set":"lands_group","type":"group","section":"s1","items":[1032614,1032618,1032610],"stimulus":"lands_note","order":"fixed"},
+{"set":"pysanka_group","type":"group","section":"s4","items":[1032654,1032655,1032656,1032664],"stimulus":"pysanka_note","order":"fixed"}
+]

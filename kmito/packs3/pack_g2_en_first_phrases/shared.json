@@ -1,0 +1,10 @@
+{
+ "my_room": {
+  "type": "reading",
+  "text": "This is my room. My cat is on the box. My dog is next to the box. My ball is under the chair."
+ },
+ "late_for_class": {
+  "type": "reading",
+  "text": "You are late for school. The classroom door is closed. You have got your bag, but you have got no pencil. Your teacher is kind."
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "lands_note": {
+  "type": "reading",
+  "text": "Назва краю часто підказує, де він або що там є. Полісся — край лісів і боліт на півночі України. Буковина — край довкола Чернівців: на її пагорбах ростуть букові ліси. Закарпаття лежить за Карпатськими горами, а його головне місто — Ужгород. Наддніпрянщина — землі над Дніпром.",
+  "translations": {
+   "en": "The name of a land often tells where it is or what is there. Polissia is a land of forests and marshes in the north of Ukraine. Bukovyna is the land around Chernivtsi: beech forests grow on its hills. Zakarpattia lies beyond the Carpathian Mountains, and its main city is Uzhhorod. Naddniprianshchyna is the land along the Dnipro."
+  }
+ },
+ "pysanka_note": {
+  "type": "reading",
+  "text": "Писанку «пишуть» на яйці розтопленим воском. Для цього є писачок — трубочка з воском. Майстриня малює воском лінії на білому яйці й опускає його у фарбу. Під воском фарба не пристає, тож там лишається той колір, що був. Фарбують від світлішої фарби до темнішої. Наприкінці віск знімають, і з'являється візерунок. Безконечник — лінія, що біжить довкола писанки без початку й кінця.",
+  "translations": {
+   "en": "A pysanka is \"written\" on an egg with melted wax. The tool for it is a pysachok, a little tube with wax. The craftswoman draws lines in wax on a white egg and dips it in dye. Dye does not stick under wax, so the color that was there stays. The dyes go from lighter to darker. At the end the wax is taken off, and the pattern appears. A bezkonechnyk is a line that runs around the pysanka with no start and no end."
+  }
+ }
+}

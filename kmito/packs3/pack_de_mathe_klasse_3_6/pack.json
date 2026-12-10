@@ -1,0 +1,59 @@
+{
+  "format": 3,
+  "id": "pack_de_mathe_klasse_3_6",
+  "version": "1.2.0",
+  "status": "live",
+  "inApp": true,
+  "subject": "MATHS",
+  "audience": {
+    "age": "AGES_10_13"
+  },
+  "languages": {
+    "text": [
+      "de",
+      "en",
+      "uk"
+    ],
+    "fallback": true
+  },
+  "defaults": {
+    "kinds": [
+      "choice"
+    ],
+    "skill": "MATH",
+    "scoring": "all"
+  },
+  "sections": [
+    {
+      "id": "s1"
+    },
+    {
+      "id": "s2"
+    },
+    {
+      "id": "s3"
+    },
+    {
+      "id": "s4"
+    },
+    {
+      "id": "s5"
+    },
+    {
+      "id": "s6"
+    }
+  ],
+  "features": {
+    "taste": {
+      "set": "taste"
+    }
+  },
+  "look": {
+    "accent": "category/math",
+    "accentHex": "#F59E0B",
+    "icon": "math"
+  },
+  "credits": {
+    "author": "Kmito Lernwerkstatt"
+  }
+}

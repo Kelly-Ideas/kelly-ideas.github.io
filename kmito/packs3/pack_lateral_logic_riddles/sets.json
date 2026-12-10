@@ -1,0 +1,5 @@
+[
+{"set":"taste","type":"taste","items":[1134,1135,1101]},
+{"set":"thinking_errors_quest","type":"quest","section":"s5","items":[1147,1148,1149,1150,1176],"time":{"perItem":25}},
+{"set":"deduction_check","type":"test","section":"s3","items":[1169,1185,1128,1170,1183,1153,1184],"pass":{"score":0.7}}
+]

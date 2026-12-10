@@ -1,0 +1,56 @@
+{
+  "format": 3,
+  "id": "pack_logic_tasks_7_9",
+  "version": "1.1.0",
+  "status": "live",
+  "inApp": true,
+  "subject": "LOGIC",
+  "audience": {
+    "age": "AGES_7_9"
+  },
+  "languages": {
+    "text": [
+      "en",
+      "de",
+      "uk"
+    ],
+    "fallback": true
+  },
+  "defaults": {
+    "kinds": [
+      "choice"
+    ],
+    "skill": "LOGIC",
+    "scoring": "all"
+  },
+  "sections": [
+    {
+      "id": "s1"
+    },
+    {
+      "id": "s2"
+    },
+    {
+      "id": "s3"
+    },
+    {
+      "id": "s4"
+    },
+    {
+      "id": "s5"
+    }
+  ],
+  "features": {
+    "taste": {
+      "set": "taste"
+    }
+  },
+  "look": {
+    "accent": "category/logic",
+    "accentHex": "#8B5CF6",
+    "icon": "logic"
+  },
+  "credits": {
+    "author": "Kmito Junior Academy"
+  }
+}

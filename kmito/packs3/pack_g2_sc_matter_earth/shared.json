@@ -1,0 +1,16 @@
+{
+ "moon_note": {
+  "type": "reading",
+  "text": "The Moon is a ball of rock. It makes no light of its own: the Sun lights one half of it. As the Moon goes around the Earth, we see more or less of its lit half, so its shape seems to change. Night by night it grows from a thin curve to a full circle, then shrinks again.",
+  "translations": {
+   "uk": "Місяць — це кам'яна куля. Власного світла він не має: Сонце освітлює одну його половину. Місяць рухається навколо Землі, і ми бачимо то більшу, то меншу частину освітленої половини, тож його форма ніби змінюється. Ніч за ніччю він росте від тонкого серпика до повного кола, а тоді знову меншає."
+  }
+ },
+ "magnet_note": {
+  "type": "reading",
+  "text": "A magnet pulls things made of iron or steel. It does not pull wood, plastic or glass, and it does not pull every metal: gold and aluminum stay where they are. A magnet's pull can reach across a small gap, even through glass or water, and it is strongest close up.",
+  "translations": {
+   "uk": "Магніт притягує речі із заліза чи сталі. Дерево, пластик і скло він не тягне, і не кожен метал теж: золото й алюміній лишаються на місці. Магніт тягне навіть через невеликий проміжок, крізь скло чи воду, і найсильніше — зблизька."
+  }
+ }
+}

@@ -1,0 +1,7 @@
+[
+{"set":"taste","type":"taste","items":[1041834,1041861,1041896]},
+{"set":"water_check","type":"test","section":"s1","items":[1041801,1041803,1041805,1041807,1041809,1041812,1041817,1041819],"pass":{"score":0.7}},
+{"set":"weather_quest","type":"quest","section":"s5","items":[1041881,1041883,1041885,1041887,1041889],"time":{"perItem":25}},
+{"set":"station_group","type":"group","section":"s5","items":[1041893,1041889,1041899,1041900],"stimulus":"weather_station_note","order":"fixed"},
+{"set":"layers_group","type":"group","section":"s3","items":[1041849,1041850,1041851,1041853],"stimulus":"rock_layers_note","order":"fixed"}
+]

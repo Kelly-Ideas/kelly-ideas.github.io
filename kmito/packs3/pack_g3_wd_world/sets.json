@@ -1,0 +1,7 @@
+[
+{"set":"taste","type":"taste","items":[1032401,1032403,1032408]},
+{"set":"oceans_quest","type":"quest","section":"s3","items":[1032441,1032442,1032444,1032445,1032446],"time":{"perItem":25}},
+{"set":"europe_test","type":"test","section":"s2","items":[1032421,1032424,1032425,1032427,1032429,1032433,1032436],"pass":{"score":0.7}},
+{"set":"farmers_group","type":"group","section":"s4","items":[1032468,1032474,1032473,1032465],"stimulus":"first_farmers","order":"fixed"},
+{"set":"town_money_group","type":"group","section":"s5","items":[1032490,1032491,1032492,1032493],"stimulus":"town_money","order":"fixed"}
+]

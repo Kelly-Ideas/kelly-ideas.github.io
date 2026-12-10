@@ -1,0 +1,66 @@
+{
+  "format": 3,
+  "id": "pack_quick_games_14_17",
+  "version": "1.0.0",
+  "status": "live",
+  "inApp": true,
+  "builtBy": "scripts/make_games_pack_teens.py",
+  "subject": "GAMES",
+  "audience": {
+    "age": "AGES_14_17"
+  },
+  "languages": {
+    "text": [
+      "en",
+      "uk"
+    ],
+    "fallback": true
+  },
+  "defaults": {
+    "kinds": [
+      "choice"
+    ],
+    "skill": "GAMES",
+    "scoring": "all"
+  },
+  "sections": [
+    {
+      "id": "s1"
+    },
+    {
+      "id": "s2"
+    },
+    {
+      "id": "s3"
+    },
+    {
+      "id": "s4"
+    },
+    {
+      "id": "s5"
+    },
+    {
+      "id": "s6"
+    },
+    {
+      "id": "s7"
+    },
+    {
+      "id": "s8"
+    },
+    {
+      "id": "s9"
+    }
+  ],
+  "features": {
+    "swap": {}
+  },
+  "look": {
+    "accent": "category/logic",
+    "accentHex": "#D2FF28",
+    "icon": "games"
+  },
+  "credits": {
+    "author": "Kmito Game Lab"
+  }
+}

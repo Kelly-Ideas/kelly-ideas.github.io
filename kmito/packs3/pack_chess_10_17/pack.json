@@ -1,0 +1,51 @@
+{
+  "format": 3,
+  "id": "pack_chess_10_17",
+  "version": "1.0.0",
+  "status": "live",
+  "inApp": true,
+  "subject": "CHESS",
+  "audience": {
+    "age": "AGES_10_13"
+  },
+  "languages": {
+    "text": [
+      "en",
+      "uk"
+    ],
+    "fallback": false
+  },
+  "defaults": {
+    "skill": "CHESS",
+    "scoring": "all"
+  },
+  "sections": [
+    {
+      "id": "s1"
+    },
+    {
+      "id": "s2"
+    },
+    {
+      "id": "s3"
+    },
+    {
+      "id": "s4"
+    },
+    {
+      "id": "s5"
+    }
+  ],
+  "features": {
+    "taste": {
+      "set": "taste"
+    }
+  },
+  "look": {
+    "accent": "category/chess",
+    "icon": "chess"
+  },
+  "credits": {
+    "author": "Kmito library"
+  }
+}

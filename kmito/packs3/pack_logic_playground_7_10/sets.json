@@ -1,0 +1,6 @@
+[
+{"set":"taste","type":"taste","items":[4206,4209,4203]},
+{"set":"count_quest","type":"quest","section":"s3","items":[4211,4216,4226,4210,4217],"time":{"perItem":30}},
+{"set":"places_check","type":"test","section":"s1","items":[4201,4206,4207,4221,4225,4231,4237,4238],"pass":{"score":0.7}},
+{"set":"clues_check","type":"test","section":"s4","items":[4212,4213,4215,4218,4224,4228,4229,4232],"pass":{"score":0.7}}
+]

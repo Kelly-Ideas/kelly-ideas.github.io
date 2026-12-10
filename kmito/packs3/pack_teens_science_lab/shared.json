@@ -1,0 +1,16 @@
+{
+ "pendulum_lab": {
+  "type": "reading",
+  "text": "Pendulum lab. A small heavy bob hangs on a string from a clamp. You pull it a little to one side, let go and time the swings. The period is the time for one full swing, there and back.",
+  "translations": {
+   "uk": "Лабораторна з маятником. Невеликий важкий тягарець висить на нитці, закріпленій у лапці штатива. Його трохи відводять убік, відпускають і вимірюють час коливань. Період — це час одного повного коливання, туди й назад."
+  }
+ },
+ "ramp_lab": {
+  "type": "reading",
+  "text": "Ramp lab. A board is propped up so its angle can be changed. Things are placed on it and released: a block that may slide, a toy car that rolls. You decide what to change, what to measure and what to keep the same.",
+  "translations": {
+   "uk": "Лабораторна з похилою площиною. Дошку підпирають так, щоб можна було змінювати її нахил. На неї ставлять і відпускають різні предмети: брусок, що може зісковзнути, іграшкову машинку, що скочується. Ти вирішуєш, що змінювати, що вимірювати, а що лишати незмінним."
+  }
+ }
+}

@@ -1,0 +1,5 @@
+[
+{"set":"taste","type":"taste","items":[1032201,1032202,1032207]},
+{"set":"lamps_quest","type":"quest","section":"s4","items":[1032265,1032266,1032267,1032268,1032269],"time":{"perItem":25}},
+{"set":"routes_test","type":"test","section":"s1","items":[1032201,1032202,1032210,1032213,1032214,1032218,1032220],"pass":{"score":0.7}}
+]

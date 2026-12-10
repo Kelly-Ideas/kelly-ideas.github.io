@@ -1,0 +1,34 @@
+{
+  "format": 3,
+  "id": "pack_quant_wallstreet_math",
+  "version": "2.1.1",
+  "status": "live",
+  "inApp": true,
+  "subject": "MATHS",
+  "audience": {
+    "age": "ADULTS_PRO"
+  },
+  "languages": {
+    "text": [
+      "en",
+      "de",
+      "uk"
+    ],
+    "fallback": true
+  },
+  "defaults": {
+    "kinds": [
+      "choice"
+    ],
+    "skill": "MATH",
+    "scoring": "all"
+  },
+  "look": {
+    "accent": "category/math",
+    "accentHex": "#6366F1",
+    "icon": "math"
+  },
+  "credits": {
+    "author": "Jane Street Prep Cohort"
+  }
+}

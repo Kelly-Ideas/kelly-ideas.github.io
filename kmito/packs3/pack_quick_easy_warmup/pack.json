@@ -1,0 +1,59 @@
+{
+  "format": 3,
+  "id": "pack_quick_easy_warmup",
+  "version": "2.1.0",
+  "status": "live",
+  "inApp": true,
+  "subject": "MIX",
+  "audience": {
+    "age": "AGES_7_9"
+  },
+  "languages": {
+    "text": [
+      "en",
+      "de",
+      "uk"
+    ],
+    "fallback": true
+  },
+  "defaults": {
+    "kinds": [
+      "choice"
+    ],
+    "skill": "MATH",
+    "scoring": "all"
+  },
+  "sections": [
+    {
+      "id": "s1"
+    },
+    {
+      "id": "s2"
+    },
+    {
+      "id": "s3"
+    },
+    {
+      "id": "s4"
+    },
+    {
+      "id": "s5"
+    },
+    {
+      "id": "s6"
+    }
+  ],
+  "features": {
+    "taste": {
+      "set": "taste"
+    }
+  },
+  "look": {
+    "accent": "category/logic",
+    "accentHex": "#10B981",
+    "icon": "logic"
+  },
+  "credits": {
+    "author": "Kmito Fast-Flow Lab"
+  }
+}

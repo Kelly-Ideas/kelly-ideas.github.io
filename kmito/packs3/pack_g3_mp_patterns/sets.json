@@ -1,0 +1,5 @@
+[
+{"set":"taste","type":"taste","items":[1030607,1030614,1030615]},
+{"set":"balance_quest","type":"quest","section":"s3","items":[1030642,1030643,1030649,1030650,1030653],"time":{"perItem":30}},
+{"set":"who_check","type":"test","section":"s2","items":[1030621,1030622,1030623,1030627,1030629,1030630,1030637],"pass":{"score":0.7}}
+]

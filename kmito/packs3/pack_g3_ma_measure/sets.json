@@ -1,0 +1,5 @@
+[
+{"set":"taste","type":"taste","items":[1030403,1030404,1030406]},
+{"set":"measures_quest","type":"quest","section":"s4","items":[1030462,1030465,1030469,1030471,1030475],"time":{"perItem":25}},
+{"set":"fractions_test","type":"test","section":"s1","items":[1030405,1030407,1030410,1030411,1030414,1030415,1030417,1030418],"pass":{"score":0.7}}
+]

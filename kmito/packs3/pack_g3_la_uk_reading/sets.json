@@ -1,0 +1,7 @@
+[
+{"set":"taste","type":"taste","items":[1031001,1031003,1031005]},
+{"set":"sayings_quest","type":"quest","section":"s4","items":[1031065,1031066,1031067,1031068,1031069],"time":{"perItem":30}},
+{"set":"tables_check","type":"test","section":"s3","items":[1031045,1031046,1031048,1031050,1031053,1031054,1031057],"pass":{"score":0.7}},
+{"set":"fable_group","type":"group","section":"s4","items":[1031061,1031062,1031064],"stimulus":"fable_note","order":"fixed"},
+{"set":"rhyme_group","type":"group","section":"s5","items":[1031081,1031082,1031085,1031095],"stimulus":"rhyme_note","order":"fixed"}
+]

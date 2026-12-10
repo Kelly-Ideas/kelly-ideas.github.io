@@ -1,0 +1,7 @@
+[
+{"set":"taste","type":"taste","items":[1033201,1033205,1033206]},
+{"set":"thousand_quest","type":"quest","section":"s4","items":[1033261,1033264,1033265,1033268,1033275],"time":{"perItem":25}},
+{"set":"sky_check","type":"test","section":"s3","items":[1033241,1033243,1033247,1033249,1033251,1033252,1033256],"pass":{"score":0.7}},
+{"set":"storm_group","type":"group","section":"s3","items":[1033249,1033250,1033252,1033251],"stimulus":"storm_count","order":"fixed"},
+{"set":"moon_group","type":"group","section":"s3","items":[1033246,1033247,1033248],"stimulus":"moon_neighbor","order":"fixed"}
+]

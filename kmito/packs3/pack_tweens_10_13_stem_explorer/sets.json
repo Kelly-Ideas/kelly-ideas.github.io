@@ -1,0 +1,6 @@
+[
+{"set":"taste","type":"taste","items":[3101,3160,3171]},
+{"set":"numbers_quest","type":"quest","section":"s1","items":[3101,3135,3138,3142,3119],"time":{"perItem":25}},
+{"set":"code_test","type":"test","section":"s6","items":[3106,3110,3121,3125,3130,3183,3186,3190],"pass":{"score":0.7}},
+{"set":"shapes_test","type":"test","section":"s2","items":[3109,3117,3124,3126,3136,3144,3149],"pass":{"score":0.7}}
+]

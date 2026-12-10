@@ -1,0 +1,5 @@
+[
+{"set":"taste","type":"taste","items":[1020611,1020613,1020617]},
+{"set":"pyramid_quest","type":"quest","section":"s2","items":[1020621,1020622,1020623,1020634,1020635],"time":{"perItem":30}},
+{"set":"queue_check","type":"test","section":"s3","items":[1020639,1020642,1020644,1020647,1020649,1020651,1020653,1020656],"pass":{"score":0.7}}
+]

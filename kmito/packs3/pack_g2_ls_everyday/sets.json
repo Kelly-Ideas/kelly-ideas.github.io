@@ -1,0 +1,7 @@
+[
+{"set":"taste","type":"taste","items":[1023007,1023011,1023013]},
+{"set":"coins_quest","type":"quest","section":"s4","items":[1023061,1023062,1023063,1023064,1023067],"time":{"perItem":30}},
+{"set":"safety_check","type":"test","section":"s2","items":[1023019,1023021,1023026,1023029,1023030,1023031,1023035,1023036],"pass":{"score":0.7}},
+{"set":"park_group","type":"group","section":"s2","items":[1023022,1023023,1023024,1023025],"stimulus":"park_note","order":"fixed"},
+{"set":"kite_group","type":"group","section":"s4","items":[1023060,1023061,1023065],"stimulus":"kite_note","order":"fixed"}
+]

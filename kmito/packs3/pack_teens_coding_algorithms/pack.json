@@ -1,0 +1,51 @@
+{
+  "format": 3,
+  "id": "pack_teens_coding_algorithms",
+  "version": "1.0.0",
+  "status": "live",
+  "inApp": true,
+  "subject": "CODING",
+  "audience": {
+    "age": "AGES_14_17"
+  },
+  "languages": {
+    "text": [
+      "en",
+      "uk"
+    ],
+    "fallback": false
+  },
+  "defaults": {
+    "skill": "CODING",
+    "scoring": "all"
+  },
+  "sections": [
+    {
+      "id": "s1"
+    },
+    {
+      "id": "s2"
+    },
+    {
+      "id": "s3"
+    },
+    {
+      "id": "s4"
+    },
+    {
+      "id": "s5"
+    }
+  ],
+  "features": {
+    "taste": {
+      "set": "taste"
+    }
+  },
+  "look": {
+    "accent": "category/coding",
+    "icon": "coding"
+  },
+  "credits": {
+    "author": "Kmito library"
+  }
+}

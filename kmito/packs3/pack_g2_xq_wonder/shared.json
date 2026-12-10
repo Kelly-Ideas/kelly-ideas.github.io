@@ -1,0 +1,16 @@
+{
+ "heart_count": {
+  "type": "reading",
+  "text": "Sit still and put two fingers on the side of your neck. Each soft tap you feel is one heartbeat. A doctor counts the taps for one minute. Hearts of different sizes beat at different speeds.",
+  "translations": {
+   "uk": "Сядь спокійно й приклади два пальці збоку до шиї. Кожен легенький поштовх, який ти відчуваєш, — це один удар серця. Лікар лічить ці поштовхи протягом однієї хвилини. Серця різного розміру б'ються з різною швидкістю."
+  }
+ },
+ "moon_facts": {
+  "type": "reading",
+  "text": "The Moon has no air and no water, so there is no wind, rain or weather there. Its ground is covered with gray dust of sharp, rough grains. The Moon makes no light of its own.",
+  "translations": {
+   "uk": "На Місяці немає ні повітря, ні води, тож там не буває ні вітру, ні дощу, ні погоди. Його ґрунт укритий сірим пилом із гострих шорстких піщинок. Місяць сам не світить."
+  }
+ }
+}

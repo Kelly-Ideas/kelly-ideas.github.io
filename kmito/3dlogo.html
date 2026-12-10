@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kmito 3D logo</title>
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="dark light">
+<link rel="icon" href="icon-192.png">
+<script>
+  /* Theme before first paint: the landing's saved choice, dark by default. */
+  var t = 'dark'; try { var saved = localStorage.getItem('kmito-theme'); if (saved === 'dark' || saved === 'light') t = saved; } catch (e) {}
+  document.documentElement.setAttribute('data-theme', t);
+</script>
+<style>
+/* Standalone experiment: the 3D Kmito logo you can play with. Colours are the landing's. */
+:root { --color-background: #0E0E0C; --color-on-surface: #F6F4EE; --color-muted: #A9A59A; --color-outline: #3A3933; }
+:root[data-theme="light"] { --color-background: #F7F5EE; --color-on-surface: #1E1E1B; --color-muted: #6B685E; --color-outline: #D9D5CA; }
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; background: var(--color-background); color: var(--color-on-surface); }
+body { min-height: 100svh; display: grid; grid-template-rows: auto 1fr auto; font: 15px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; }
+.bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 16px 24px; }
+.bar a { color: inherit; }
+.bar .actions { display: flex; gap: 8px; }
+button { font: inherit; color: inherit; background: transparent; border: 1px solid var(--color-outline); border-radius: 999px; padding: 8px 16px; cursor: pointer; min-height: 40px; }
+button:hover { border-color: var(--color-muted); }
+button:focus-visible { outline: 2px solid var(--color-on-surface); outline-offset: 2px; }
+.stage { position: relative; align-self: center; justify-self: center; width: min(100%, 1200px); height: clamp(11rem, min(60svh, 48vw), 40rem); }
+.stage canvas { position: absolute; inset: 0; display: block; width: 100%; height: 100%; touch-action: pan-y; opacity: 0; transition: opacity .4s ease; }
+.stage.is-on canvas { opacity: 1; }
+.stage.is-grab canvas { cursor: grab; }
+.stage.is-grabbing canvas { cursor: grabbing; }
+.hint { margin: 0; padding: 16px 24px 24px; text-align: center; color: var(--color-muted); }
+.wordmark { display: none; }
+</style>
+</head>
+<body>
+<header class="bar">
+  <a href="./">Kmito</a>
+  <div class="actions">
+    <button type="button" data-replay>Roll again</button>
+    <button type="button" data-theme-switch>Light / dark</button>
+  </div>
+</header>
+<!-- the canvas is a toy: screen readers get the word from the title and the hint -->
+<div class="stage" aria-hidden="true"><canvas></canvas></div>
+<p class="hint">Drag and throw the pieces.</p>
+<!-- the drawn wordmark: the letters are built from this outline -->
+<svg class="wordmark" viewBox="0 0 74.07 21" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M0 0L3 0L3 6.41L4.2 6.41C7.74 6.41 10.61 3.54 10.61 0L13.61 0C13.61 3.32 11.86 6.4 9 8.09L9 9.41C9 13.91 12.64 17.55 17.14 17.55L17.14 20.55C10.99 20.55 6 15.56 6 9.41L3 9.41L3 20.55L0 20.55L0 0ZM19.54 20.55L19.54 11.53C19.54 9.37 20.85 7.43 22.85 6.62C24.84 5.81 27.14 6.29 28.64 7.84C30.14 6.29 32.44 5.81 34.43 6.62C36.43 7.43 37.74 9.37 37.74 11.53L37.74 20.55L34.74 20.55L34.74 11.53C34.74 10.26 33.71 9.23 32.44 9.23C31.17 9.23 30.14 10.26 30.14 11.53L30.14 20.55L27.14 20.55L27.14 11.53C27.14 10.26 26.11 9.23 24.84 9.23C23.57 9.23 22.54 10.26 22.54 11.53L22.54 20.55L19.54 20.55ZM43.92 6.42L43.92 20.56L40.94 20.56L40.94 6.42L43.92 6.42ZM42.49 0.42C43.04 0.42 43.52 0.62 43.9 1.01L43.91 1.02C43.91 1.02 43.91 1.02 43.92 1.03L43.92 1.03C44.31 1.41 44.51 1.89 44.51 2.44C44.51 2.99 44.3 3.48 43.91 3.87C43.52 4.26 43.04 4.46 42.49 4.46C42.01 4.46 41.57 4.31 41.21 4.01L41.06 3.88L41.04 3.87C40.66 3.47 40.47 2.99 40.47 2.44C40.47 1.89 40.67 1.41 41.05 1.02C41.45 0.62 41.93 0.42 42.49 0.42ZM49.06 0L52.06 0L52.06 6.41L57.06 6.41L57.06 9.41L52.06 9.41L52.06 13.48C52.06 15.73 53.88 17.55 56.13 17.55L58.61 17.55L58.61 20.55L56.13 20.55C52.22 20.55 49.06 17.39 49.06 13.48L49.06 9.41L46.56 9.41L46.56 6.41L49.06 6.41L49.06 0ZM66.81 6.23C68.14 6.23 69.36 6.56 70.47 7.21C71.42 7.79 72.22 8.53 72.83 9.45L73.09 9.85L73.32 10.28C73.82 11.26 74.07 12.34 74.07 13.49C74.07 14.83 73.75 16.05 73.09 17.15C72.44 18.24 71.56 19.12 70.47 19.77C69.37 20.43 68.14 20.75 66.81 20.75C65.48 20.75 64.26 20.43 63.15 19.77C62.06 19.12 61.19 18.24 60.53 17.15C59.88 16.05 59.55 14.83 59.55 13.49C59.55 12.17 59.88 10.95 60.53 9.85L60.79 9.45C61.41 8.53 62.2 7.79 63.15 7.21C64.26 6.56 65.48 6.23 66.81 6.23ZM66.81 9.21C66.02 9.21 65.31 9.4 64.66 9.79C64.01 10.17 63.49 10.69 63.11 11.35L63.1 11.37L63.09 11.38C62.72 12.01 62.53 12.71 62.53 13.49C62.53 14.28 62.72 15 63.1 15.65L63.1 15.65C63.49 16.3 64.01 16.81 64.66 17.2L64.66 17.2C65.31 17.58 66.02 17.77 66.81 17.77C67.59 17.77 68.29 17.58 68.93 17.21L68.94 17.21L68.95 17.2C69.61 16.81 70.13 16.29 70.52 15.65L70.52 15.65C70.9 15 71.09 14.28 71.09 13.49C71.09 12.71 70.9 12.01 70.53 11.38L70.53 11.37L70.52 11.35L70.36 11.11C70 10.57 69.53 10.13 68.95 9.79L68.94 9.78L68.93 9.78C68.3 9.4 67.59 9.21 66.81 9.21Z"/></svg>
+<script src="3dlogo-assets/three-3dlogo.js"></script>
+<script src="3dlogo-assets/planck.min.js"></script>
+<script>
+  document.querySelector('[data-theme-switch]').addEventListener('click', () => {
+    const next = document.documentElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', next);
+    try { localStorage.setItem('kmito-theme', next); } catch (e) {}
+  });
+</script>
+<script>
+// 3D logo: the Kmito logo stands on the ground; the mark rolls in and knocks the K. Every piece can be
+// dragged and thrown. Physics is planck.js (Box2D) in the stage's plane (pixels, y down) with collision
+// shapes taken from each piece's real outline; three.js draws them as soft 3D. Runs only while the stage
+// is on screen and the tab is visible; stops when every piece is at rest.
+(() => {
+  const host = document.querySelector('.stage');
+  const canvas = host && host.querySelector('canvas');
+  const WORD = document.querySelector('.wordmark path');
+  if (!canvas || !WORD) return;
+  const root = document.documentElement;
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+  let T, P, renderer, scene, camera, sun, hemi, floorShadow, wallShadow, world, pieces = [], drag = null, raf = 0, last = 0, acc = 0;
+  let W = 0, H = 0, U = 4, C = 28, floorY = 0, dark = true, onScreen = false, ready = false, calmFrames = 0;
+  const TILT = 0.06;                                  // a hint of lean; the camera above does the rest
+  const LIFT = 0.42;                                  // how far above the stage the camera looks from (share of H)
+
+  /* ---------- colours: the wordmark in the text colour, the mark in volt ---------- */
+  // dark theme: a quiet warm grey for the word and softer light, so the logo glows less than the page
+  const COLOURS = { word: { dark: '#A9A59A', light: '#1E1E1B' }, mark: { dark: '#C2EC25', light: '#D2FF28' } };
+  const readTheme = () => {
+    const bg = getComputedStyle(root).getPropertyValue('--color-background').trim();
+    const m = /^#?([0-9a-f]{2})([0-9a-f]{2})([0-9a-f]{2})/i.exec(bg);
+    dark = m ? (parseInt(m[1], 16) + parseInt(m[2], 16) + parseInt(m[3], 16)) / 3 < 128 : true;
+  };
+  const mats = {};
+  const mat = role => mats[role] || (mats[role] = new T.MeshStandardMaterial({ roughness: role === 'word' ? 0.38 : 0.3, metalness: 0, envMapIntensity: role === 'word' && !dark ? 0.7 : 0.5 }));
+  const recolour = () => {
+    Object.keys(mats).forEach(role => mats[role].color.set(COLOURS[role][dark ? 'dark' : 'light']).convertSRGBToLinear());
+    sun.intensity = dark ? 0.75 : 1.1; hemi.intensity = dark ? 0.16 : 0.25;
+    Object.values(mats).forEach(m => { m.envMapIntensity = dark ? 0.32 : (m === mats.word ? 0.7 : 0.5); });
+    floorShadow.material.opacity = dark ? 0.5 : 0.22;
+    wallShadow.material.opacity = dark ? 0.28 : 0.1;
+  };
+
+  /* ---------- outlines ---------- */
+  const extrude = (shapes, depth, bevel) => {
+    // bevelOffset = -bevel: the rounded edge grows inward, so the outline (and the collision shape) stays exact
+    const g = new T.ExtrudeGeometry(shapes, { depth, bevelEnabled: true, bevelThickness: bevel, bevelSize: bevel, bevelOffset: -bevel, bevelSegments: 6, curveSegments: 14 });
+    g.translate(0, 0, -depth / 2);
+    return creased(g);
+  };
+  // Extruded geometry comes flat-shaded: every facet of a curved wall catches light on its own. Average
+  // the normals of faces that meet at a point and differ by less than ~35 degrees: curves and bevels turn
+  // smooth, real corners stay crisp.
+  const creased = (g, cosLimit = 0.82) => {
+    const pos = g.attributes.position.array, nrm = g.attributes.normal.array, n = pos.length / 3;
+    const face = new Float32Array(n * 3), unit = new Float32Array(n * 3);
+    for (let i = 0; i < n; i += 3) {
+      const a = i * 3, b = a + 3, c = a + 6;
+      const ux = pos[b] - pos[a], uy = pos[b + 1] - pos[a + 1], uz = pos[b + 2] - pos[a + 2];
+      const vx = pos[c] - pos[a], vy = pos[c + 1] - pos[a + 1], vz = pos[c + 2] - pos[a + 2];
+      const x = uy * vz - uz * vy, y = uz * vx - ux * vz, z = ux * vy - uy * vx, l = Math.hypot(x, y, z) || 1;
+      for (let k = 0; k < 3; k++) { face.set([x, y, z], a + k * 3); unit.set([x / l, y / l, z / l], a + k * 3); }
+    }
+    const groups = new Map();
+    for (let i = 0; i < n; i++) {
+      const key = Math.round(pos[i * 3] * 64) + ',' + Math.round(pos[i * 3 + 1] * 64) + ',' + Math.round(pos[i * 3 + 2] * 64);
+      const list = groups.get(key); if (list) list.push(i); else groups.set(key, [i]);
+    }
+    groups.forEach(list => list.forEach(i => {
+      let x = 0, y = 0, z = 0;
+      for (const j of list) {
+        if (unit[i * 3] * unit[j * 3] + unit[i * 3 + 1] * unit[j * 3 + 1] + unit[i * 3 + 2] * unit[j * 3 + 2] < cosLimit) continue;
+        x += face[j * 3]; y += face[j * 3 + 1]; z += face[j * 3 + 2];
+      }
+      const l = Math.hypot(x, y, z) || 1;
+      nrm[i * 3] = x / l; nrm[i * 3 + 1] = y / l; nrm[i * 3 + 2] = z / l;
+    }));
+    g.attributes.normal.needsUpdate = true;
+    return g;
+  };
+  // an SVG path as three.js shapes in local pixels: (x, y) of the path -> (x * s - ox, y * s - oy), y flipped for three.js
+  const svgShapes = (d, s, ox, oy) => {
+    const data = new T.SVGLoader().parse(`<svg xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="${d}"/></svg>`);
+    const out = [];
+    data.paths.forEach(p => T.SVGLoader.createShapes(p).forEach(sh => {   // curves arrive as 12-step polylines
+      const ex = sh.extractPoints(1);
+      const map = pts => pts.map(v => new T.Vector2(v.x * s - ox, -(v.y * s - oy)));
+      const shape = new T.Shape(map(ex.shape));
+      ex.holes.forEach(h => shape.holes.push(new T.Path(map(h))));
+      out.push({ shape, cx: ex.shape.reduce((a, v) => a + v.x, 0) / ex.shape.length });
+    }));
+    return out;
+  };
+  // Exact collision: simplify the outline (at most 0.4 px off), triangulate it (holes too), then merge
+  // neighbouring triangles while the result stays convex. Each convex polygon is one part of the body.
+  const cross = (o, a, b) => (a.x - o.x) * (b.y - o.y) - (a.y - o.y) * (b.x - o.x);
+  const simplify = (ring, tol) => {                 // Douglas-Peucker on a closed ring
+    const pts = ring.concat([ring[0]]), keep = new Uint8Array(pts.length);
+    keep[0] = keep[pts.length - 1] = 1;
+    const stack = [[0, pts.length - 1]];
+    while (stack.length) {
+      const [i0, i1] = stack.pop(), a = pts[i0], b = pts[i1];
+      const len = Math.hypot(b.x - a.x, b.y - a.y);   // 0 on the first split (start = end): then plain distance
+      let far = -1, fd = tol;
+      for (let i = i0 + 1; i < i1; i++) {
+        const d = len > 1e-9 ? Math.abs((b.x - a.x) * (a.y - pts[i].y) - (a.x - pts[i].x) * (b.y - a.y)) / len : Math.hypot(pts[i].x - a.x, pts[i].y - a.y);
+        if (d > fd) { fd = d; far = i; }
+      }
+      if (far >= 0) { keep[far] = 1; stack.push([i0, far], [far, i1]); }
+    }
+    const out = pts.filter((_, i) => keep[i]); out.pop();
+    return out.length >= 3 ? out : ring;
+  };
+  const convexMerge = (pts, faces) => {
+    let polys = faces.map(([a, b, c]) => (cross(pts[a], pts[b], pts[c]) < 0 ? [a, c, b] : [a, b, c]))
+      .filter(f => Math.abs(cross(pts[f[0]], pts[f[1]], pts[f[2]])) > 0.02);   // drop slivers
+    const convex = poly => {
+      for (let i = 0; i < poly.length; i++) {
+        if (cross(pts[poly[i]], pts[poly[(i + 1) % poly.length]], pts[poly[(i + 2) % poly.length]]) < 0) return false;   // strict: no flat corners
+      }
+      return true;
+    };
+    for (let merged = true; merged;) {
+      merged = false;
+      search: for (let i = 0; i < polys.length; i++) {
+        const P = polys[i];
+        for (let k = 0; k < P.length; k++) {
+          const a = P[k], b = P[(k + 1) % P.length];
+          for (let j = i + 1; j < polys.length; j++) {
+            const Q = polys[j], m = Q.indexOf(b);
+            if (m < 0 || Q[(m + 1) % Q.length] !== a) continue;
+            const R = [];
+            for (let t = 0; t < P.length; t++) R.push(P[(k + 1 + t) % P.length]);      // b ... a
+            for (let t = 2; t < Q.length; t++) R.push(Q[(m + t) % Q.length]);          // after a, before b
+            if (convex(R)) { polys[i] = R; polys.splice(j, 1); merged = true; break search; }
+          }
+        }
+      }
+    }
+    return polys.map(f => f.map(i => pts[i]));
+  };
+  const polyParts = shapes => {
+    const parts = [];
+    shapes.forEach(sh => {
+      const ex = sh.extractPoints(1);
+      const contour = simplify(ex.shape, 0.4), holes = ex.holes.map(h => simplify(h, 0.4));
+      const faces = T.ShapeUtils.triangulateShape(contour, holes);       // trims repeated end points in place
+      const pts = contour.concat(...holes).map(v => ({ x: v.x, y: -v.y })); // back to y down
+      convexMerge(pts, faces).forEach(poly => parts.push(poly));
+    });
+    return parts;
+  };
+
+  /* ---------- pieces (local pixels, y down; the mesh and the parts share the same origin) ---------- */
+  // the drawn wordmark, letter by letter (viewBox units, y down): each letter is the subpaths whose middle
+  // falls in its x range
+  const LETTERS = [{ ch: 'K', x: [0, 17.2] }, { ch: 'm', x: [19.5, 37.8] }, { ch: 'i', x: [40.4, 44.6] }, { ch: 't', x: [46.5, 58.7] }, { ch: 'o', x: [59.5, 74.1] }];
+  const WORD_W = 74.07, MID_Y = 10.5;
+  const letter = L => {
+    const cx = (L.x[0] + L.x[1]) / 2;
+    const shapes = svgShapes(WORD.getAttribute('d'), U, cx * U, MID_Y * U).filter(o => o.cx >= L.x[0] - 0.2 && o.cx <= L.x[1] + 0.2).map(o => o.shape);
+    const parts = polyParts(shapes);
+    // how far below its middle the letter reaches: it stands there on the ground
+    return { mesh: new T.Mesh(extrude(shapes, C * 0.56, C * 0.07), mat('word')), parts, bottom: Math.max(...parts.flat().map(q => q.y)) };
+  };
+  // The logo mark, built from its geometry (scripts/make_logo_mark.py in the app repo): a ring split into
+  // four arcs with notches, two dots on the ring's middle line, and a core ring. Units of the 108 grid.
+  const RING_OUT = 26.56, RING_IN = 20.42, RING_MID = (RING_OUT + RING_IN) / 2, DOT = 5.38, SIDE_NOTCH = 9.73, CORE_OUT = 11.49, CORE_IN = 5.41;
+  // Same scale as in the header: there the mark's 512 box is 32.81 px beside the 21 px wordmark, and the
+  // ring's outer radius is 200 of those 512.
+  const MARK_BOX = 32.81, MARK_R = MARK_BOX * 200 / 512;           // wordmark units
+  // the whole logo as in the header: the mark's box, a 5.54 gap, then the wordmark; the mark's visible
+  // left edge (its left dot) is 2.47 inside its box
+  const GAP = 5.54, MARK_INSET = MARK_BOX * (256 - 217.39) / 512, LOGO_W = MARK_BOX - MARK_INSET + GAP + WORD_W;
+  const mark = () => {
+    const k = MARK_R * U / RING_OUT;                                  // px per 108-grid unit
+    const deg = Math.PI / 180, P = (r, a) => ({ x: r * Math.cos(a) * k, y: r * Math.sin(a) * k });   // y down
+    const arcPts = (cx, cy, r, a0, a1, n) => { const out = []; for (let i = 0; i <= n; i++) { const a = a0 + (a1 - a0) * i / n; out.push({ x: (cx + r * Math.cos(a)) * k, y: (cy + r * Math.sin(a)) * k }); } return out; };
+    const half = (r, notch) => Math.acos((r * r + RING_MID * RING_MID - notch * notch) / (2 * r * RING_MID));
+    // the short way round a notch circle (centre on the middle line at angle a) from point p to point q
+    const notchPts = (a, n, p, q) => {
+      const cx = RING_MID * Math.cos(a), cy = RING_MID * Math.sin(a);
+      const t0 = Math.atan2(p.y / k - cy, p.x / k - cx); let t1 = Math.atan2(q.y / k - cy, q.x / k - cx);
+      while (t1 - t0 > Math.PI) t1 -= 2 * Math.PI; while (t0 - t1 > Math.PI) t1 += 2 * Math.PI;
+      return arcPts(cx, cy, n, t0, t1, 28).slice(1, -1);
+    };
+    const arc = (a0, n0, a1, n1) => {                                  // one ring arc, clockwise on screen
+      a0 *= deg; a1 *= deg;
+      const outer = arcPts(0, 0, RING_OUT, a0 + half(RING_OUT, n0), a1 - half(RING_OUT, n1), 96);
+      const inner = arcPts(0, 0, RING_IN, a1 - half(RING_IN, n1), a0 + half(RING_IN, n0), 80);
+      return [...outer, ...notchPts(a1, n1, outer[outer.length - 1], inner[0]), ...inner, ...notchPts(a0, n0, inner[inner.length - 1], outer[0])];
+    };
+    const circle = (cx, r, n) => arcPts(cx, 0, r, 0, 2 * Math.PI * (n - 1) / n, n - 1);
+    // Round the sharp corners (where a notch meets the ring) by rf px: an inward bevel cannot fold over
+    // itself at a corner that is rounder than the bevel. The corner becomes a quadratic curve between the
+    // points rf before and rf after it along the outline.
+    const rf = C * 0.07 * 1.8;
+    const fillet = ring => {
+      const n = ring.length, turn = i => {
+        const a = ring[(i - 1 + n) % n], b = ring[i], c = ring[(i + 1) % n];
+        const u = Math.atan2(b.y - a.y, b.x - a.x), v = Math.atan2(c.y - b.y, c.x - b.x);
+        return Math.abs(Math.atan2(Math.sin(v - u), Math.cos(v - u)));
+      };
+      const walk = (i, dir) => {                     // the point rf away from vertex i along the outline
+        let left = rf, j = i;
+        for (let guard = 0; guard < n; guard++) {
+          const k = (j + dir + n) % n, seg = Math.hypot(ring[k].x - ring[j].x, ring[k].y - ring[j].y);
+          if (seg >= left) { const t = left / seg; return { idx: k, p: { x: ring[j].x + (ring[k].x - ring[j].x) * t, y: ring[j].y + (ring[k].y - ring[j].y) * t } }; }
+          left -= seg; j = k;
+        }
+        return { idx: i, p: ring[i] };
+      };
+      const corners = []; for (let i = 0; i < n; i++) if (turn(i) > 0.5) corners.push(i);
+      if (!corners.length) return ring;
+      const drop = new Set(), insert = new Map();
+      corners.forEach(i => {
+        const before = walk(i, -1), after = walk(i, 1), curve = [];
+        for (let j = (before.idx + 1) % n; j !== after.idx; j = (j + 1) % n) drop.add(j);   // the points the curve replaces
+        for (let t = 0; t <= 1.0001; t += 1 / 12) {
+          const a = 1 - t;
+          curve.push({ x: a * a * before.p.x + 2 * a * t * ring[i].x + t * t * after.p.x, y: a * a * before.p.y + 2 * a * t * ring[i].y + t * t * after.p.y });
+        }
+        insert.set(i, curve);
+      });
+      const out = [];
+      for (let i = 0; i < n; i++) { if (insert.has(i)) out.push(...insert.get(i)); else if (!drop.has(i)) out.push(ring[i]); }
+      return out;
+    };
+    const shape = (ring, holes = []) => {
+      const v = pts => pts.map(q => new T.Vector2(q.x, -q.y));
+      const sh = new T.Shape(v(ring)); holes.forEach(h => sh.holes.push(new T.Path(v(h).reverse()))); return sh;
+    };
+    const S = DOT, B = SIDE_NOTCH;
+    const shapes = [
+      shape(fillet(arc(-90, S, 0, B))), shape(fillet(arc(0, B, 90, S))), shape(fillet(arc(90, S, 180, B))), shape(fillet(arc(180, B, 270, S))),
+      shape(circle(-RING_MID, DOT, 96)), shape(circle(RING_MID, DOT, 96)),
+      shape(circle(0, CORE_OUT, 160), [circle(0, CORE_IN, 96)]),
+    ];
+    return { mesh: new T.Mesh(extrude(shapes, C * 0.56, C * 0.07), mat('mark')), parts: polyParts(shapes) };
+  };
+
+  /* ---------- world: planck.js (Box2D) in metres; the page works in px ---------- */
+  // Box2D keeps contact forces from frame to frame (warm starting), so resting pieces stay still and
+  // compound shapes do not jitter. PPM ties metres to the logo's size: a letter is always 2.6 m tall, so
+  // it falls and tumbles the same on a phone and on a wide screen.
+  let PPM = 40, ground = null;
+  const GRAVITY = 20, STEP = 1 / 120;
+  const v2 = (x, y) => new P.Vec2(x / PPM, y / PPM);
+  const FIX = { density: 1, friction: 0.6, restitution: 0.04 };
+  // a convex part as Box2D polygons: at most 8 corners each (a fan from the first corner), no slivers
+  const polygons = poly => {
+    const pts = [];
+    poly.forEach(q => { const l = pts[pts.length - 1]; if (!l || Math.hypot(q.x - l.x, q.y - l.y) > 0.3) pts.push(q); });
+    if (pts.length > 3 && Math.hypot(pts[0].x - pts[pts.length - 1].x, pts[0].y - pts[pts.length - 1].y) <= 0.3) pts.pop();
+    const out = [];
+    for (let i = 1; i + 1 < pts.length; i += 6) {
+      const fan = [pts[0], ...pts.slice(i, Math.min(pts.length, i + 7))];
+      let area = 0;
+      for (let k = 0; k < fan.length; k++) { const a = fan[k], b = fan[(k + 1) % fan.length]; area += a.x * b.y - b.x * a.y; }
+      if (Math.abs(area) / 2 > 0.6) out.push(fan);
+    }
+    return out;
+  };
+  const makeBody = (parts, x, y, angle = 0) => {
+    const body = world.createBody({ type: 'dynamic', position: v2(x, y), angle, allowSleep: true, linearDamping: 0.1, angularDamping: 0.4 });
+    parts.forEach(poly => polygons(poly).forEach(fan => body.createFixture(Object.assign({ shape: new P.Polygon(fan.map(q => v2(q.x, q.y))) }, FIX))));
+    return body;
+  };
+  // A weighted base, like a roly-poly toy: the letter's centre of mass sits low, right above the middle
+  // of what it stands on, so gravity itself stands it back up (the wordmark's t would tip over otherwise).
+  const weightBase = (body, parts, bottom) => {
+    const pts = parts.flat(), foot = pts.filter(q => q.y >= bottom - 0.8);
+    const cx = (Math.min(...foot.map(q => q.x)) + Math.max(...foot.map(q => q.x))) / 2;
+    const top = Math.min(...pts.map(q => q.y)), cy = bottom - (bottom - top) * 0.14;
+    const md = { mass: 0, center: new P.Vec2(0, 0), I: 0 };
+    body.getMassData(md);
+    const iCentre = md.I - md.mass * md.center.lengthSquared(), c = v2(cx, cy);
+    body.setMassData({ mass: md.mass, center: c, I: iCentre + md.mass * c.lengthSquared() });
+  };
+  const pose = b => { const p = b.getPosition(); return { x: p.x * PPM, y: p.y * PPM, a: b.getAngle() }; };
+  // draw a piece between its last two physics states (alpha 0..1), so motion is smooth at any refresh rate
+  const place = (pc, alpha = 1) => {
+    const a = pc.prev, b = pc.cur;
+    pc.outer.position.set(a.x + (b.x - a.x) * alpha, -(a.y + (b.y - a.y) * alpha), 0);
+    pc.outer.rotation.set(TILT, 0, -(a.a + (b.a - a.a) * alpha));
+  };
+  // letters stand themselves back up: a critically damped pull toward upright (no overshoot, no sway);
+  // none while a letter is held, so it can still be swung and thrown
+  const STAND = 4;                                     // rad/s: a gentle helper; the low weight does most of it
+  const tick = () => {
+    pieces.forEach(pc => {
+      const b = pc.body;
+      if (!b) return;
+      pc.prev = pc.cur;
+      if (!pc.letter || (drag && drag.body === b)) return;
+      const th = Math.atan2(Math.sin(b.getAngle()), Math.cos(b.getAngle()));
+      if (!b.isAwake()) return;                       // asleep: leave it be (it wakes when something touches it)
+      // near upright and slow: hands off, so Box2D can put it to sleep (any spin we set keeps it awake)
+      if (Math.abs(Math.atan2(Math.sin(b.getAngle()), Math.cos(b.getAngle()))) < 0.02 && Math.abs(b.getAngularVelocity()) < 0.05) return;
+      const w = b.getAngularVelocity();
+      b.setAngularVelocity(w + STEP * (-STAND * STAND * th - 2.4 * STAND * w));
+    });
+    world.step(STEP, 10, 6);
+    pieces.forEach(pc => { if (pc.body) pc.cur = pose(pc.body); });
+  };
+  const add = (built, x, y, withBody = true) => {
+    const outer = new T.Group();
+    built.mesh.castShadow = true;
+    outer.add(built.mesh); scene.add(outer);
+    const pc = { outer, parts: built.parts, letter: !!built.bottom, body: null, cur: { x, y, a: 0 } };
+    if (withBody) {
+      pc.body = makeBody(built.parts, x, y);
+      if (pc.letter) weightBase(pc.body, built.parts, built.bottom);
+      pc.body.setAwake(false);                        // still until something hits it
+    }
+    pc.prev = pc.cur;
+    pieces.push(pc); place(pc);
+    return pc;
+  };
+  const setWalls = () => {
+    if (ground) world.destroyBody(ground);
+    ground = world.createBody();
+    const t = 200;
+    ground.createFixture({ shape: new P.Box(W / PPM, t / 2 / PPM, v2(W / 2, floorY + t / 2), 0), friction: 0.8 });
+    // side walls a little inside the edges: perspective pushes a piece's front face outward near them
+    ground.createFixture({ shape: new P.Box(t / 2 / PPM, H * 3 / PPM, v2(C * 0.3 - t / 2, H / 2 - H * 2), 0), friction: 0.3 });
+    ground.createFixture({ shape: new P.Box(t / 2 / PPM, H * 3 / PPM, v2(W - C * 0.3 + t / 2, H / 2 - H * 2), 0), friction: 0.3 });
+  };
+  const clearPieces = () => {
+    if (drag) { world.destroyJoint(drag.joint); drag = null; }
+    pieces.forEach(pc => { if (pc.body) world.destroyBody(pc.body); scene.remove(pc.outer); pc.outer.traverse(o => { if (o.geometry) o.geometry.dispose(); }); });
+    pieces = []; host.classList.remove('is-grabbing');
+  };
+  const size = () => {
+    const r = host.getBoundingClientRect();
+    W = Math.max(1, Math.round(r.width)); H = Math.max(1, Math.round(r.height));
+    // px per wordmark unit: the whole logo fills most of the width, and the rolling mark fits the height
+    U = Math.min(W * 0.86 / LOGO_W, H * 0.7 / (MARK_R * 2.2));
+    C = U * 7;                                        // depth, bevels and margins follow the letters' size
+    floorY = H - C * 0.16;                            // a little above the stage's bottom edge
+    renderer.setSize(W, H, false);
+    // Off-axis view: the camera sits LIFT * H above the stage's middle and looks straight ahead; the view
+    // offset keeps the plane z = 0 at exactly 1 px per unit, so physics, pointer and picture line up.
+    const dy = H * LIFT, fullH = H + 2 * dy, fov = 26;
+    const dist = (fullH / 2) / Math.tan(fov * Math.PI / 360);
+    camera.fov = fov; camera.aspect = W / H; camera.near = Math.max(1, dist - 1200); camera.far = dist + 1200;
+    camera.position.set(W / 2, -H / 2 + dy, dist);
+    camera.setViewOffset(W, fullH, 0, 2 * dy, W, H);
+    camera.updateProjectionMatrix();
+    // light from the upper left front; its shadow lands on the floor and on a wall just behind the pieces
+    sun.position.set(W * 0.3, H * 0.9, H * 1.4); sun.target.position.set(W * 0.55, -H, 0); sun.target.updateMatrixWorld();
+    const sc = sun.shadow.camera, span = Math.max(W, H * 2);
+    sc.left = -span; sc.right = span; sc.top = span; sc.bottom = -span; sc.near = 1; sc.far = span * 4; sc.updateProjectionMatrix();
+    floorShadow.scale.set(W * 2, C * 8, 1); floorShadow.position.set(W / 2, -floorY, 0);
+    wallShadow.scale.set(W * 2, H * 2, 1); wallShadow.position.set(W / 2, -floorY + H, -C * 0.7);
+  };
+  // The mark rolls in from the left edge like a wheel: a drawn roll without slipping, its centre lifting as
+  // the dots pass under it. It reaches its place upright but still rolling; there it gets its body and the
+  // same speed, rolls on into the K and knocks it.
+  const rollIn = (pc, targetX) => {
+    const N = 360, verts = pc.parts.flat();
+    const low = th => { let m = -1e9; for (const v of verts) m = Math.max(m, v.x * Math.sin(th) + v.y * Math.cos(th)); return m; };
+    const h = [], d = [0];
+    for (let i = 0; i <= N; i++) h.push(low(i / N * 2 * Math.PI));
+    for (let i = 1; i <= N; i++) d.push(d[i - 1] + (h[i - 1] + h[i]) / 2 * (2 * Math.PI / N));
+    const turn = d[N], reach = Math.max(...verts.map(v => Math.hypot(v.x, v.y)));
+    const turns = Math.max(1, Math.ceil((targetX + reach * 1.1) / turn));
+    const ms = 900 + 650 * turns, total = turns * 2 * Math.PI;
+    // speed at the hand-over: about 40 letter units a second, as a share of the mean speed of the roll
+    const endSlope = Math.max(0.1, Math.min(0.9, (40 * U / h[0]) * (ms / 1000) / total));
+    pc.roll = { t: 0, ms, turns, turn, h, d, N, x0: targetX - turns * turn, endSlope };
+    rollAt(pc, 0); pc.prev = pc.cur;
+  };
+  const rollAt = (pc, u) => {
+    // progress: a cubic that starts fast (slope 2.2) and ends still rolling (slope endSlope)
+    const r = pc.roll, a0 = 2.2, a1 = r.endSlope, s = (a0 + a1 - 2) * u * u * u + (3 - 2 * a0 - a1) * u * u + a0 * u;
+    const phi = s * r.turns * 2 * Math.PI, k = Math.floor(phi / (2 * Math.PI)), f = (phi / (2 * Math.PI) - k) * r.N;
+    const i = Math.min(r.N - 1, Math.floor(f)), t = f - i;
+    pc.cur = {
+      x: r.x0 + k * r.turn + r.d[i] + (r.d[i + 1] - r.d[i]) * t,
+      y: floorY - (r.h[i] + (r.h[i + 1] - r.h[i]) * t),
+      a: phi - r.turns * 2 * Math.PI,                                  // ends at 0: upright, dots level
+    };
+  };
+  const rollStep = dt => pieces.forEach(pc => {
+    if (!pc.roll) return;
+    pc.roll.t += dt;
+    const u = Math.min(1, pc.roll.t / pc.roll.ms);
+    pc.prev = pc.cur; rollAt(pc, u);
+    if (u >= 1) {
+      const r = pc.roll, spin = reduce.matches ? 0 : r.endSlope * r.turns * 2 * Math.PI / (r.ms / 1000);   // rad/s
+      pc.roll = null; pc.body = makeBody(pc.parts, pc.cur.x, pc.cur.y, 0); pc.prev = pc.cur;
+      if (spin) { pc.body.setAngularVelocity(spin); pc.body.setLinearVelocity(new P.Vec2(spin * r.h[0] / PPM, 0)); }
+      else pc.body.setAwake(false);
+    }
+  });
+  const rolling = () => pieces.some(pc => pc.roll);
+  // the whole logo, centred, standing on the ground exactly as in the header
+  const restart = () => {
+    clearPieces(); size(); PPM = U * 8; setWalls(); lastW = W;
+    const wordLeft = (W - LOGO_W * U) / 2 + (MARK_BOX - MARK_INSET + GAP) * U;
+    LETTERS.forEach(L => {
+      const built = letter(L);
+      add(built, wordLeft + (L.x[0] + L.x[1]) / 2 * U, floorY - built.bottom);
+    });
+    const markX = wordLeft - (GAP + MARK_BOX / 2) * U;
+    const m = add(mark(), markX, 0, false);
+    rollIn(m, markX);
+    if (reduce.matches) rollStep(Infinity);          // no rolling: the mark is already in place
+    pieces.forEach(pc => place(pc)); render();
+    if (!reduce.matches) wake();
+  };
+
+  /* ---------- loop ---------- */
+  const render = () => renderer.render(scene, camera);
+  const canRun = () => ready && onScreen && !document.hidden;
+  const step = now => {
+    raf = 0;
+    if (!canRun()) return;
+    const dt = Math.min(50, now - (last || now)); last = now;
+    let drawn = false;
+    if (rolling()) { rollStep(dt); drawn = true; }
+    acc += dt / 1000; let n = 0;
+    while (acc >= STEP && n < 8) { tick(); acc -= STEP; n++; }
+    if (n === 8) acc = 0;
+    pieces.forEach(pc => place(pc, pc.body ? acc / STEP : 1)); render();
+    // at rest when every body sleeps, or has barely moved for a second
+    const still = pieces.every(pc => !pc.body || !pc.body.isAwake() || (pc.body.getLinearVelocity().length() < 0.02 && Math.abs(pc.body.getAngularVelocity()) < 0.02));
+    calmFrames = still && !drag && !drawn ? calmFrames + 1 : 0;
+    const resting = !drag && !rolling() && (pieces.every(pc => !pc.body || !pc.body.isAwake()) || calmFrames > 60);
+    if (!resting) raf = requestAnimationFrame(step);
+  };
+  const wake = () => { if (!raf && canRun()) { last = 0; acc = 0; calmFrames = 0; raf = requestAnimationFrame(step); } };
+  const sync = () => { if (canRun()) wake(); else if (raf) { cancelAnimationFrame(raf); raf = 0; } };
+
+  /* ---------- drag and throw ---------- */
+  const at = e => { const r = canvas.getBoundingClientRect(); return { x: e.clientX - r.left, y: e.clientY - r.top }; };
+  const hit = p => {
+    const m = v2(p.x, p.y); let found = null;
+    world.queryAABB(new P.AABB(m, m), fx => { if (fx.getBody() !== ground && fx.testPoint(m)) { found = fx.getBody(); return false; } return true; });
+    return found;
+  };
+  const grab = (body, p) => {
+    body.setAwake(true);
+    const joint = world.createJoint(new P.MouseJoint({ maxForce: 400 * body.getMass(), frequencyHz: 6, dampingRatio: 0.9 }, ground, body, v2(p.x, p.y)));
+    drag = { joint, body };
+    host.classList.add('is-grabbing');
+    wake();
+  };
+  const drop = () => {
+    if (!drag) return;
+    world.destroyJoint(drag.joint); drag = null;
+    host.classList.remove('is-grabbing');
+  };
+  const bind = () => {
+    canvas.addEventListener('pointerdown', e => {
+      if (!ready || e.button > 0) return;
+      const p = at(e), b = hit(p);
+      if (!b) return;
+      try { canvas.setPointerCapture(e.pointerId); } catch (err) {}
+      grab(b, p);
+    });
+    canvas.addEventListener('pointermove', e => {
+      if (!ready) return;
+      const p = at(e);
+      if (drag) { drag.joint.setTarget(v2(p.x, p.y)); drag.body.setAwake(true); wake(); return; }
+      if (e.pointerType === 'mouse') host.classList.toggle('is-grab', !!hit(p));
+    });
+    ['pointerup', 'pointercancel', 'lostpointercapture'].forEach(t => canvas.addEventListener(t, drop));
+    // on touch screens a finger on a piece moves the piece, anywhere else it scrolls the page
+    canvas.addEventListener('touchstart', e => { if (ready && e.touches.length === 1 && hit(at(e.touches[0]))) e.preventDefault(); }, { passive: false });
+  };
+
+  /* ---------- start ---------- */
+  const init = () => {
+    T = window.THREE; P = window.planck;
+    try {
+      renderer = new T.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: 'low-power' });
+    } catch (err) { host.hidden = true; return; }
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+    renderer.outputEncoding = T.sRGBEncoding;   // no filmic tone mapping: it greys volt and ink
+    renderer.shadowMap.enabled = true; renderer.shadowMap.type = T.PCFSoftShadowMap;
+    scene = new T.Scene();
+    camera = new T.PerspectiveCamera(26, 1, 1, 4000);
+    const pmrem = new T.PMREMGenerator(renderer);
+    scene.environment = pmrem.fromScene(new T.RoomEnvironment(), 0.04).texture;   // soft studio reflections
+    pmrem.dispose();
+    hemi = new T.HemisphereLight(0xffffff, 0x4a463e, 0.25);
+    scene.add(hemi);
+    sun = new T.DirectionalLight(0xffffff, 1.1);
+    sun.castShadow = true;
+    sun.shadow.mapSize.set(innerWidth < 700 ? 1024 : 2048, innerWidth < 700 ? 1024 : 2048);
+    sun.shadow.radius = 6; sun.shadow.bias = -0.0005; sun.shadow.normalBias = 0.6;
+    scene.add(sun, sun.target);
+    // shadow catchers: see-through, they only darken where a piece blocks the light
+    const plane = new T.PlaneGeometry(1, 1);
+    floorShadow = new T.Mesh(plane, new T.ShadowMaterial({ opacity: 0.22 }));
+    floorShadow.rotation.x = -Math.PI / 2; floorShadow.receiveShadow = true;
+    wallShadow = new T.Mesh(plane, new T.ShadowMaterial({ opacity: 0.1 }));
+    wallShadow.receiveShadow = true;
+    scene.add(floorShadow, wallShadow);
+    world = new P.World({ gravity: new P.Vec2(0, GRAVITY) });
+    readTheme(); mat('word'); mat('mark'); recolour(); bind();
+    ready = true;
+    restart();
+    host.classList.add('is-on');
+    if (location.hash === '#debug') window.kmitoLogo = { pieces: () => pieces, world: () => world, ppm: () => PPM, wake };   // for checks only
+  };
+
+  if (!window.THREE || !window.planck || !('IntersectionObserver' in window)) { host.hidden = true; return; }
+  let rt = 0, lastW = 0;
+  init();
+  new IntersectionObserver(es => { onScreen = es[0].isIntersecting; sync(); }).observe(host);
+  document.addEventListener('visibilitychange', sync);
+  document.querySelector('[data-replay]').addEventListener('click', () => { if (ready) restart(); });
+  window.addEventListener('resize', () => {
+    clearTimeout(rt);
+    rt = setTimeout(() => {
+      if (!ready) return;
+      const w = Math.round(host.getBoundingClientRect().width);
+      if (Math.abs(w - lastW) < 40) { size(); setWalls(); render(); return; }
+      restart();
+    }, 200);
+  });
+  // a theme switch only repaints: the pieces stay where they are
+  const themeChanged = () => { if (ready) { readTheme(); recolour(); render(); } };
+  new MutationObserver(themeChanged).observe(root, { attributes: true, attributeFilter: ['data-theme'] });
+  window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', themeChanged);
+})();
+</script>
+</body>
+</html>

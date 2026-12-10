@@ -1,0 +1,60 @@
+{
+  "format": 3,
+  "id": "pack_did_you_know_10_13",
+  "version": "1.1.0",
+  "status": "live",
+  "inApp": true,
+  "subject": "MIX",
+  "audience": {
+    "age": "ALL_AGES"
+  },
+  "languages": {
+    "text": [
+      "en",
+      "de",
+      "uk"
+    ],
+    "fallback": true
+  },
+  "defaults": {
+    "kinds": [
+      "choice"
+    ],
+    "skill": "PHYSICS",
+    "scoring": "all"
+  },
+  "sections": [
+    {
+      "id": "s1"
+    },
+    {
+      "id": "s2"
+    },
+    {
+      "id": "s3"
+    },
+    {
+      "id": "s4"
+    },
+    {
+      "id": "s5"
+    },
+    {
+      "id": "s6"
+    }
+  ],
+  "features": {
+    "taste": {
+      "set": "taste"
+    },
+    "recall": {}
+  },
+  "look": {
+    "accent": "category/physics",
+    "accentHex": "#F59E0B",
+    "icon": "curiosity"
+  },
+  "credits": {
+    "author": "Kmito"
+  }
+}

@@ -1,0 +1,7 @@
+[
+{"set":"taste","type":"taste","items":[1011601,1011621,1011641]},
+{"set":"farm_quest","type":"quest","section":"s3","items":[1011645,1011646,1011648,1011655,1011656],"time":{"perItem":25}},
+{"set":"colours_check","type":"test","section":"s2","items":[1011621,1011622,1011625,1011626,1011631,1011633,1011635,1011639],"pass":{"score":0.7}},
+{"set":"farm_group","type":"group","section":"s3","items":[1011645,1011646,1011647],"stimulus":"farm_visit","order":"fixed"},
+{"set":"home_group","type":"group","section":"s4","items":[1011661,1011664,1011665],"stimulus":"mia_at_home","order":"fixed"}
+]

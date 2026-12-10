@@ -1,0 +1,7 @@
+[
+{"set":"taste","type":"taste","items":[1013201,1013221,1013241]},
+{"set":"guess_quest","type":"quest","section":"s2","items":[1013221,1013223,1013224,1013226,1013227],"time":{"perItem":25}},
+{"set":"kitchen_check","type":"test","section":"s4","items":[1013261,1013262,1013263,1013264,1013265,1013267,1013268,1013269],"pass":{"score":0.7}},
+{"set":"sky_group","type":"group","section":"s3","items":[1013257,1013258,1013260],"stimulus":"sky_note","order":"fixed"},
+{"set":"shadow_group","type":"group","section":"s5","items":[1013281,1013282,1013283],"stimulus":"shadow_note","order":"fixed"}
+]
