@@ -1,0 +1,22 @@
+User-agent: *
+Allow: /
+Disallow: /kmito/direct.html
+Disallow: /kmito/3dlogo.html
+
+# AI search and LLM crawlers
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://kelly-ideas.github.io/kmito/sitemap.xml
