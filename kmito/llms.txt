@@ -1,0 +1,25 @@
+# Kmito — Earn Your Screen Time
+
+> Kmito is an Android app by Kelly Ideas that turns screen time into something you earn by answering quick quiz questions, logic puzzles, mental math, chess tactics, language drills, and coding or design challenges.
+
+## Overview
+- **Developer:** Kelly Ideas
+- **Platform:** Android (Android 8.0+ / API 26+)
+- **Google Play:** https://play.google.com/store/apps/details?id=io.github.kellyideas.kmito
+- **Package ID:** `io.github.kellyideas.kmito`
+- **Website (EN):** https://kelly-ideas.github.io/kmito/
+- **Website (UA):** https://kelly-ideas.github.io/kmito/ua/
+- **Privacy Policy:** https://kelly-ideas.github.io/kmito/privacy/
+- **Price:** Free, no ads, no account required
+
+## How Kmito Works
+1. Choose distracting apps to pause (or lock on every unlock / when balance runs out).
+2. When time runs out, Kmito shows one quick question or puzzle.
+3. Answering correctly earns screen-time minutes into a phone-wide balance that drains only while the screen is unlocked and in use (pausing during calls, alarms, and when idle).
+4. Includes **Child Guard** (parent PIN, chores, per-app limits, always-free apps, activity log) and **Self-Improving** adult mode (commitment mode, Elo skill ratings, speed blitz, review deck).
+
+## Key Differentiators
+- **Phone-wide screen-on balance:** Earned minutes are tracked per second of active screen-on time rather than just per-app launch.
+- **Broad curriculum:** Over 80 packs for Kids (Grades 1–4, Games & Drills), Teens (10–17), and Adults (Languages, Professions, Chess, Physics, Algorithms, UI/UX & Typography Design).
+- **Multilingual:** UI and packs in English (EN), Ukrainian (UA), and German (DE).
+- **Privacy-first:** All progress, profiles, and quiz history stay on the device; no account or ads.
