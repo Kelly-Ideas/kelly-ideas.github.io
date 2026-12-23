@@ -21,3 +21,4 @@ Allow: /
 
 Sitemap: https://kelly-ideas.github.io/kmito/sitemap.xml
 Sitemap: https://kelly-ideas.github.io/merge-game-solo-web/sitemap.xml
+Sitemap: https://kelly-ideas.github.io/inorbit-web/sitemap.xml
