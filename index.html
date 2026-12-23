@@ -4,7 +4,42 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Kelly Ideas</title>
-  <link rel="icon" type="image/svg+xml" href="./kmito/favicon.svg" />
+  <meta name="description" content="Kelly Ideas makes small apps and games: Kmito for Android, and Inwater, a free ocean merge game you can play in the browser." />
+  <link rel="canonical" href="https://kelly-ideas.github.io/" />
+  <!-- Google shows one name and one icon for the whole host, and reads both from this page -->
+  <meta property="og:site_name" content="Kelly Ideas" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Kelly Ideas" />
+  <meta property="og:description" content="Kelly Ideas makes small apps and games: Kmito for Android, and Inwater, a free ocean merge game you can play in the browser." />
+  <meta property="og:url" content="https://kelly-ideas.github.io/" />
+  <meta property="og:image" content="https://kelly-ideas.github.io/icon-192.png" />
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" sizes="any" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://kelly-ideas.github.io/#website",
+        "name": "Kelly Ideas",
+        "alternateName": "kelly-ideas.github.io",
+        "url": "https://kelly-ideas.github.io/",
+        "publisher": {
+          "@id": "https://kelly-ideas.github.io/#organization"
+        }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://kelly-ideas.github.io/#organization",
+        "name": "Kelly Ideas",
+        "url": "https://kelly-ideas.github.io/",
+        "logo": "https://kelly-ideas.github.io/icon-192.png"
+      }
+    ]
+  }
+  </script>
   <style>
     :root { --bg: #0B0F17; --card: #131B2E; --border: rgba(255,255,255,0.09); --text: #F8FAFC; --muted: #94A3B8; --accent: #10B981; }
     * { box-sizing: border-box; }
@@ -13,6 +48,7 @@
     h1 { margin: 0 0 4px; font-size: 30px; }
     p.lead { margin: 0 0 24px; color: var(--muted); }
     .app { display: flex; gap: 16px; align-items: center; background: var(--card); border: 1px solid var(--border); border-radius: 20px; padding: 20px; }
+    .app + .app { margin-top: 12px; }
     .app img { width: 56px; height: 56px; border-radius: 14px; flex: none; }
     .app h2 { margin: 0; font-size: 20px; }
     .app h2 a { color: var(--text); text-decoration: none; }
@@ -23,13 +59,22 @@
 <body>
   <main class="container">
     <h1>Kelly Ideas</h1>
-    <p class="lead">Small Android apps.</p>
+    <p class="lead">Small apps and games.</p>
     <div class="app">
       <img src="./kmito/icon-192.png" alt="" />
       <div>
         <h2><a href="./kmito/">Kmito</a></h2>
         <div class="links">
           <a href="./kmito/">Download</a> · <a href="./kmito/privacy/">Privacy policy</a>
+        </div>
+      </div>
+    </div>
+    <div class="app">
+      <img src="./merge-game-solo-web/icons/icon-192.png" alt="" />
+      <div>
+        <h2><a href="./merge-game-solo-web/landing-en.html">Inwater</a></h2>
+        <div class="links">
+          <a href="./merge-game-solo-web/">Play in browser</a> · <a href="./merge-game-solo-web/landing-en.html">About</a> · <a href="./merge-game-solo-web/privacy.html">Privacy policy</a>
         </div>
       </div>
     </div>
