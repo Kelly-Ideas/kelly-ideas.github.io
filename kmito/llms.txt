@@ -20,6 +20,6 @@
 
 ## Key Differentiators
 - **Phone-wide screen-on balance:** Earned minutes are tracked per second of active screen-on time rather than just per-app launch.
-- **Broad curriculum:** Over 80 packs for Kids (Grades 1–4, Games & Drills), Teens (10–17), and Adults (Languages, Professions, Chess, Physics, Algorithms, UI/UX & Typography Design).
+- **Broad curriculum:** Over 100 packs for Kids (Grades 1–5, Games & Drills), Teens (10–17), and Adults (Languages, Professions, Chess, Physics, Algorithms, UI/UX & Typography Design).
 - **Multilingual:** UI and packs in English (EN), Ukrainian (UA), and German (DE).
 - **Privacy-first:** All progress, profiles, and quiz history stay on the device; no account or ads.
